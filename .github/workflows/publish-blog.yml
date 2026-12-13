@@ -1,0 +1,49 @@
+# Publishes one queued blog article a day (blog-queue/ -> blog/).
+# Vercel deploys the push to main automatically.
+# Stop it: delete this file, or Actions -> "Publish queued blog post" -> Disable workflow.
+name: Publish queued blog post
+
+on:
+  schedule:
+    - cron: '0 14 * * *'   # 14:00 UTC = 9:00 Toronto (EST)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-blog
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0   # build-seo.py reads git dates for sitemap lastmod
+
+      - name: Publish next article
+        id: publish
+        run: python3 tools/publish-next-post.py
+
+      - name: Commit and push
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "Nothing published"; exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A blog blog-queue assets/img/blog sitemap.xml llms.txt llms-full.txt
+          git commit -m "Publish queued blog post"
+          git push origin HEAD:main
+
+      - name: Tell Bing (IndexNow)
+        if: steps.publish.outputs.url != ''
+        continue-on-error: true
+        run: |
+          sleep 150   # give Vercel time to deploy
+          curl -s -o /dev/null -w "IndexNow HTTP %{http_code}\n" -X POST https://api.indexnow.org/indexnow \
+            -H 'Content-Type: application/json; charset=utf-8' \
+            -d '{"host":"www.drivee.ca","key":"befdffa8a5ce07944c5b2eb2a0b3cccc","keyLocation":"https://www.drivee.ca/befdffa8a5ce07944c5b2eb2a0b3cccc.txt","urlList":["${{ steps.publish.outputs.url }}","https://www.drivee.ca/blog/","https://www.drivee.ca/sitemap.xml"]}'

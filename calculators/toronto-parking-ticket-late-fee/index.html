@@ -1,0 +1,455 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Toronto Parking Ticket Late Fee Calculator (2026) - Drivee</title>
+<meta name="description" content="Free calculator: see what your unpaid Toronto parking ticket costs today, with the 2026 day 16, day 31 and day 60 fees, your dispute deadline and the dates."/>
+<link rel="canonical" href="https://www.drivee.ca/calculators/toronto-parking-ticket-late-fee/"/>
+
+<meta property="og:type" content="website"/>
+<meta property="og:site_name" content="Drivee"/>
+<meta property="og:title" content="Toronto Parking Ticket Late Fee Calculator (2026)"/>
+<meta property="og:description" content="Enter the fine and the ticket date. See today's total, every late fee by day, and how long you have left to dispute."/>
+<meta property="og:url" content="https://www.drivee.ca/calculators/toronto-parking-ticket-late-fee/"/>
+<meta property="og:image" content="https://www.drivee.ca/og-image.png"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta property="og:locale" content="en_CA"/>
+
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=IBM+Plex+Serif:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="/blog/blog.css"/>
+<style>
+.calc { background: var(--paper); border: 1px solid var(--line); border-radius: 16px; padding: 24px; margin: 28px 0; }
+.calc h2 { font-size: 20px; font-weight: 700; color: var(--ink); margin: 0 0 16px; }
+.calc .row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 16px; }
+.calc .field { min-width: 0; }
+.calc label, .calc legend { display: block; font-size: 14px; font-weight: 600; color: var(--ink); margin-bottom: 6px; }
+.calc fieldset { border: 0; margin: 0 0 16px; padding: 0; }
+.calc .choice { display: inline-flex; align-items: center; gap: 8px; font-weight: 500; margin: 0 18px 6px 0; font-size: 15px; color: var(--ink2); }
+.calc input[type=number], .calc input[type=date], .calc select {
+  width: 100%; font: inherit; font-size: 16px; color: var(--ink);
+  padding: 10px 12px; border: 1px solid rgba(11,20,48,0.18); border-radius: 10px; background: #fff;
+}
+.calc input[type=radio], .calc input[type=checkbox] { width: 18px; height: 18px; accent-color: var(--blue); margin: 0; }
+.calc input:focus-visible, .calc select:focus-visible, .calc button:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+.calc .hint { font-size: 13px; line-height: 1.45; color: var(--ink3); margin-top: 5px; }
+.calc button { font: inherit; font-weight: 700; font-size: 15px; background: var(--blue); color: #fff; border: 0; border-radius: 999px; padding: 12px 24px; cursor: pointer; }
+.calc button:hover { background: var(--blue-d); }
+.calc .err { color: var(--red); font-size: 14px; font-weight: 600; margin-top: 10px; }
+.result { margin-top: 22px; background: var(--blue-50); border-radius: 12px; padding: 20px 22px; }
+.result .label { font-size: 13px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: var(--ink2); }
+.result .big { font-family: var(--mono); font-size: 34px; font-weight: 800; color: var(--ink); letter-spacing: -1px; margin: 4px 0 6px; }
+.result p { font-size: 15px; line-height: 1.55; color: var(--ink2); margin: 6px 0 0; }
+.result p strong { color: var(--ink); }
+.tbl-wrap { overflow-x: auto; margin-top: 16px; }
+table.breakdown { width: 100%; border-collapse: collapse; font-size: 14px; background: var(--paper); border-radius: 10px; overflow: hidden; }
+table.breakdown th, table.breakdown td { padding: 10px 12px; text-align: left; border-bottom: 1px solid var(--line); vertical-align: top; color: var(--ink2); }
+table.breakdown th { font-size: 12px; font-weight: 700; letter-spacing: 0.5px; text-transform: uppercase; color: var(--ink3); }
+table.breakdown td.num { font-family: var(--mono); text-align: right; white-space: nowrap; color: var(--ink); }
+table.breakdown tr.done td { color: var(--ink); }
+table.breakdown tr.now td { background: rgba(232,155,34,0.10); }
+table.breakdown tr.total td { font-weight: 800; color: var(--ink); border-bottom: 0; }
+.disclaimer { font-size: 13px; line-height: 1.5; color: var(--ink3); margin-top: 14px; }
+@media (max-width: 600px) { .calc { padding: 18px; } .calc .row { grid-template-columns: 1fr; } .result .big { font-size: 28px; } }
+</style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Toronto Parking Ticket Late Fee Calculator",
+      "url": "https://www.drivee.ca/calculators/toronto-parking-ticket-late-fee/",
+      "description": "Calculates what an unpaid City of Toronto parking ticket costs on any day, with the day 16, day 31 and day 60 administrative fees set by By-law 1120-2026 and the 15-day dispute deadline.",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "Any",
+      "isAccessibleForFree": true,
+      "inLanguage": "en-CA",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "CAD"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Drivee",
+        "url": "https://www.drivee.ca/"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "When is a late fee added to a Toronto parking ticket?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "If you have not paid or asked for a screening review within 15 days, a $15.77 vehicle owner/address search fee is added on day 16. A $32.90 late payment fee is added on day 31, and a $32.90 plate denial enforcement fee on day 60. These amounts are set by City of Toronto By-law 1120-2026, in force since March 26, 2026."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does a $50 Toronto parking ticket cost after 60 days?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "$131.57 CAD. That is the $50.00 penalty plus the $15.77 address search fee, the $32.90 late payment fee and the $32.90 plate denial enforcement fee."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long do I have to dispute a Toronto parking ticket?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "15 days from the issue date to pay or request a screening review. After that you can ask for an extension of time to dispute up to 60 days from the issue date. After 30 days that request has to be made in person."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens on day 60 if a parking ticket is still unpaid?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The City adds the plate denial enforcement fee and refers the ticket to the Ministry of Transportation. Your Ontario plate will not be renewed, and no new plates will be issued to you, until the penalty and all fees are paid. From then on payment is accepted only at ServiceOntario."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Drivee",
+          "item": "https://www.drivee.ca/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Calculators",
+          "item": "https://www.drivee.ca/calculators/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Toronto parking ticket late fee calculator",
+          "item": "https://www.drivee.ca/calculators/toronto-parking-ticket-late-fee/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script src="/assets/js/dv-analytics.js"></script>
+</head>
+<body>
+
+<nav class="top">
+  <a href="/" class="brand" style="text-decoration:none">Drivee<span class="dot">.</span></a>
+  <div class="links">
+    <a href="/">Home</a>
+    <a href="/calculators/">Calculators</a>
+    <a href="/blog/">Blog</a>
+    <a href="/#app">Get the app</a>
+  </div>
+  <a href="/#scan" class="cta">Scan your ticket →</a>
+</nav>
+
+<article class="article-wrap">
+
+  <div class="crumbs">
+    <a href="/">Drivee</a><span class="sep">/</span><a href="/calculators/">Calculators</a><span class="sep">/</span>Parking
+  </div>
+
+  <h1 class="article-title">Toronto parking ticket late fee calculator</h1>
+
+  <div class="article-meta">
+    <span class="author">Mike, Drivee Editorial</span>
+    <span class="dot"></span>
+    <span>Rates last checked: December 2026</span>
+  </div>
+
+  <p class="lead">
+    An unpaid Toronto parking ticket grows on fixed days. Enter the amount on your ticket and the date it was issued, and see what you owe today, what gets added next, and whether you can still dispute it.
+  </p>
+
+  <form class="calc" id="pk-form" novalidate>
+    <h2>Your ticket</h2>
+    <div class="row">
+      <div class="field">
+        <label for="pk-fine">Penalty amount on the ticket (CAD)</label>
+        <input type="number" id="pk-fine" name="fine" min="1" max="10000" step="0.01" value="50" inputmode="decimal" aria-describedby="pk-fine-hint"/>
+        <div class="hint" id="pk-fine-hint">The amount printed on the penalty notice, before any fees.</div>
+      </div>
+      <div class="field">
+        <fieldset>
+          <legend>I know</legend>
+          <label class="choice"><input type="radio" name="mode" value="date" checked/> the issue date</label>
+          <label class="choice"><input type="radio" name="mode" value="days"/> how many days ago</label>
+        </fieldset>
+      </div>
+    </div>
+    <div class="row">
+      <div class="field" id="pk-date-wrap">
+        <label for="pk-date">Date on the ticket</label>
+        <input type="date" id="pk-date" name="date" aria-describedby="pk-date-hint"/>
+        <div class="hint" id="pk-date-hint">Counted as day 1, the way the City's timeline counts it.</div>
+      </div>
+      <div class="field" id="pk-days-wrap" hidden>
+        <label for="pk-days">Days since the ticket was issued</label>
+        <input type="number" id="pk-days" name="days" min="0" max="3650" step="1" value="20" inputmode="numeric" aria-describedby="pk-days-hint"/>
+        <div class="hint" id="pk-days-hint">0 if it was issued today. 20 days ago means today is day 21.</div>
+      </div>
+    </div>
+    <button type="submit">Calculate</button>
+    <div class="err" id="pk-err" role="alert"></div>
+
+    <div class="result" id="pk-result" aria-live="polite">
+      <div class="label">Owing today</div>
+      <div class="big" id="pk-total">$65.77 CAD</div>
+      <p id="pk-summary">Example: a $50.00 ticket issued 20 days ago is on day 21. The $15.77 address search fee has been added. The $32.90 late payment fee is added on day 31.</p>
+      <div class="tbl-wrap">
+        <table class="breakdown" id="pk-table">
+          <caption class="hint" style="caption-side:bottom;text-align:left;padding-top:8px">Fees per City of Toronto By-law 1120-2026. Rows already reached are in dark text; the current stage is highlighted.</caption>
+          <thead><tr><th scope="col">Day</th><th scope="col">Date</th><th scope="col">What happens</th><th scope="col">Fee</th><th scope="col">Total</th></tr></thead>
+          <tbody id="pk-rows"></tbody>
+        </table>
+      </div>
+    </div>
+    <p class="disclaimer">Estimate only, not legal advice. The City's notice is the final word on what you owe. Mailed tickets can have a later service date, which moves every deadline.</p>
+  </form>
+
+  <div class="scan-cta">
+    <div class="scan-cta-txt">
+      <h3>Not sure of the date or the amount?</h3>
+      <p>Snap a photo of the ticket. Drivee reads the date, the amount and the bylaw, works out your deadline and tells you if it's worth disputing.</p>
+    </div>
+    <a class="scan-cta-btn" href="/#scan">Scan my ticket - free</a>
+  </div>
+
+  <div class="body">
+
+    <h2 id="schedule">The schedule, day by day</h2>
+    <p>Toronto handles parking tickets through its Administrative Penalty System. The City's collection page sets out what happens if you don't pay, and By-law 1120-2026 sets the fee amounts:</p>
+    <ul>
+      <li><strong>Days 1 to 15:</strong> you owe only the penalty on the ticket. This is the window to pay or request a screening review.</li>
+      <li><strong>Day 16:</strong> a <strong>$15.77</strong> vehicle owner/address search fee is added and a Notice of Overdue Parking Penalty is mailed.</li>
+      <li><strong>Day 31:</strong> a <strong>$32.90</strong> late payment fee is added. No separate notice is sent.</li>
+      <li><strong>Day 40:</strong> a Notice of Default is mailed with the total owing and a due date. No new fee.</li>
+      <li><strong>Day 60:</strong> a <strong>$32.90</strong> plate denial enforcement fee is added and the ticket goes to the Ministry of Transportation for plate denial. After that you can pay only at ServiceOntario.</li>
+    </ul>
+    <p>So a ticket that is never paid costs <strong>$81.57 more</strong> than the penalty printed on it.</p>
+    <div class="callout warn">
+      <strong>Older amounts still online</strong>
+      <p>By-law 1120-2026 raised these fees from $15.39 and $32.10, deemed in force from March 26, 2026. The City's parking violation fees page may still show the older amounts. This calculator uses the by-law figures.</p>
+    </div>
+
+    <h2 id="dispute">Your dispute deadline</h2>
+    <p>You have <strong>15 days from the issue date</strong> to pay or request a screening review. While a review is pending, payment isn't required until a decision is made, and the collection steps above don't apply.</p>
+    <p>Missed the 15 days? You can ask for an extension of time to dispute up to <strong>60 days</strong> from the issue date. After 30 days, that request has to be made in person. Fees already added are part of what you owe if the ticket stands.</p>
+    <p>Our step-by-step guide covers grounds, evidence and what to expect: <a href="/blog/how-to-dispute-parking-ticket-toronto.html">how to dispute a parking ticket in Toronto</a>. For what each stage means in practice, see <a href="/blog/toronto-parking-ticket-late-fees.html">what happens if you ignore a Toronto parking ticket</a>.</p>
+
+    <h2 id="how">How the calculator counts days</h2>
+    <p>The City's timeline labels the issue date as day 1, so a ticket issued on the 1st reaches day 16 on the 16th. If you enter a number of days, 0 means the ticket was issued today. Some City documents describe plate denial as starting on day 61; we use the City collection page's day 60. If your ticket was mailed to you rather than left on the car, your notice may give a different date, and that date wins.</p>
+
+    <h2 id="faq">Common questions</h2>
+
+    <h3>When is a late fee added to a Toronto parking ticket?</h3>
+    <p>If you have not paid or asked for a screening review within 15 days, a $15.77 vehicle owner/address search fee is added on day 16. A $32.90 late payment fee is added on day 31, and a $32.90 plate denial enforcement fee on day 60. These amounts are set by City of Toronto By-law 1120-2026, in force since March 26, 2026.</p>
+
+    <h3>How much does a $50 Toronto parking ticket cost after 60 days?</h3>
+    <p>$131.57 CAD. That is the $50.00 penalty plus the $15.77 address search fee, the $32.90 late payment fee and the $32.90 plate denial enforcement fee.</p>
+
+    <h3>How long do I have to dispute a Toronto parking ticket?</h3>
+    <p>15 days from the issue date to pay or request a screening review. After that you can ask for an extension of time to dispute up to 60 days from the issue date. After 30 days that request has to be made in person.</p>
+
+    <h3>What happens on day 60 if a parking ticket is still unpaid?</h3>
+    <p>The City adds the plate denial enforcement fee and refers the ticket to the Ministry of Transportation. Your Ontario plate will not be renewed, and no new plates will be issued to you, until the penalty and all fees are paid. From then on payment is accepted only at ServiceOntario.</p>
+
+    <h2 id="sources">Sources</h2>
+    <ul>
+      <li><a href="https://www.toronto.ca/legdocs/bylaws/2026/law1120.pdf" rel="noopener">By-law 1120-2026, amending Municipal Code Chapter 610 administrative fees - City of Toronto</a></li>
+      <li><a href="https://www.toronto.ca/services-payments/tickets-fines-penalties/parking-violations/pay-your-parking-violation/collection-process-for-parking-violations/" rel="noopener">Collection process for parking violations - City of Toronto</a></li>
+      <li><a href="https://www.toronto.ca/services-payments/tickets-fines-penalties/parking-violations/dispute-your-parking-violation/" rel="noopener">Dispute your parking violation - City of Toronto</a></li>
+      <li><a href="https://www.toronto.ca/services-payments/tickets-fines-penalties/parking-violations/pay-your-parking-violation/parking-violation-fees/" rel="noopener">Parking violation fees - City of Toronto</a></li>
+      <li><a href="https://www.toronto.ca/legdocs/municode/1184_610.pdf" rel="noopener">Municipal Code Chapter 610, Penalties, Administration of - City of Toronto</a></li>
+    </ul>
+    <p><em>Rates last checked: December 2026.</em></p>
+
+  </div>
+
+  <div class="related">
+    <h3>Related</h3>
+    <div class="related-grid">
+      <a class="related-card" href="/blog/how-to-dispute-parking-ticket-toronto.html">
+        <div class="kicker">Disputes</div>
+        <h4>How to dispute a parking ticket in Toronto</h4>
+      </a>
+      <a class="related-card" href="/calculators/ontario-speeding-ticket-cost/">
+        <div class="kicker">Calculator</div>
+        <h4>Ontario speeding ticket cost calculator</h4>
+      </a>
+    </div>
+  </div>
+
+</article>
+
+<footer class="foot">
+  <p style="margin-bottom: 8px;">Drivee Editorial is independent. Not affiliated with the City of Toronto, the MTO or ServiceOntario. This calculator gives an estimate only and is not legal advice - fees and rules change, so confirm the amount on your notice or at toronto.ca before relying on it.</p>
+  <p><a href="/">Home</a> <a href="/calculators/">Calculators</a> <a href="/blog/">Blog</a> <a href="/privacy.html">Privacy</a> <a href="mailto:drivee.canada@gmail.com">Contact</a></p>
+</footer>
+
+<script id="calc-core">
+// Toronto parking ticket late fees. Amounts: By-law 1120-2026 (deemed in force March 26, 2026).
+// Days: City collection page, issue date = day 1.
+var PK_FEES = [
+  { day: 16, label: 'Vehicle owner/address search fee. Notice of Overdue Parking Penalty mailed.', amount: 15.77 },
+  { day: 31, label: 'Late payment fee. No separate notice.', amount: 32.90 },
+  { day: 40, label: 'Notice of Default mailed with the total and a due date.', amount: 0 },
+  { day: 60, label: 'Plate denial enforcement fee. Referred to the MTO for plate denial; pay only at ServiceOntario.', amount: 32.90 }
+];
+var PK_DISPUTE_LAST_DAY = 15;
+var PK_EXTENSION_LAST_DAY = 60;
+var PK_EXTENSION_IN_PERSON_AFTER = 30;
+
+function round2(x) { return Math.round((x + Number.EPSILON) * 100) / 100; }
+function parseISODate(s) {
+  var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(s || '');
+  if (!m) return null;
+  return Date.UTC(+m[1], +m[2] - 1, +m[3]);
+}
+function addDaysISO(iso, n) {
+  var t = parseISODate(iso);
+  if (t === null) return '';
+  return new Date(t + n * 86400000).toISOString().slice(0, 10);
+}
+// Day number with the issue date counted as day 1.
+function dayNumber(issueISO, asOfISO) {
+  var a = parseISODate(issueISO), b = parseISODate(asOfISO);
+  if (a === null || b === null) return null;
+  return Math.round((b - a) / 86400000) + 1;
+}
+function parkingCalc(fine, day) {
+  fine = round2(fine);
+  var total = fine, schedule = [];
+  for (var i = 0; i < PK_FEES.length; i++) {
+    var f = PK_FEES[i], reached = day >= f.day;
+    if (reached) total = round2(total + f.amount);
+    schedule.push({ day: f.day, label: f.label, amount: f.amount, reached: reached });
+  }
+  var next = null;
+  for (var j = 0; j < PK_FEES.length; j++) {
+    if (day < PK_FEES[j].day && PK_FEES[j].amount > 0) { next = PK_FEES[j]; break; }
+  }
+  var maxTotal = fine;
+  for (var k = 0; k < PK_FEES.length; k++) maxTotal = round2(maxTotal + PK_FEES[k].amount);
+  return {
+    fine: fine,
+    day: day,
+    total: total,
+    feesSoFar: round2(total - fine),
+    schedule: schedule,
+    next: next,
+    maxTotal: maxTotal,
+    canDispute: day <= PK_DISPUTE_LAST_DAY,
+    disputeDaysLeft: Math.max(0, PK_DISPUTE_LAST_DAY - day),
+    canAskExtension: day > PK_DISPUTE_LAST_DAY && day <= PK_EXTENSION_LAST_DAY,
+    extensionInPerson: day > PK_EXTENSION_IN_PERSON_AFTER,
+    plateDenial: day >= 60
+  };
+}
+function fmt(x) {
+  return '$' + Number(x).toLocaleString('en-CA', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + ' CAD';
+}
+if (typeof module !== 'undefined') module.exports = { PK_FEES: PK_FEES, parkingCalc: parkingCalc, dayNumber: dayNumber, addDaysISO: addDaysISO, fmt: fmt, round2: round2 };
+</script>
+<script>
+(function () {
+  var form = document.getElementById('pk-form');
+  var fineEl = document.getElementById('pk-fine');
+  var dateEl = document.getElementById('pk-date');
+  var daysEl = document.getElementById('pk-days');
+  var errEl = document.getElementById('pk-err');
+  var dateWrap = document.getElementById('pk-date-wrap');
+  var daysWrap = document.getElementById('pk-days-wrap');
+
+  function todayISO() {
+    var d = new Date();
+    return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+  }
+  var today = todayISO();
+  dateEl.value = addDaysISO(today, -20);
+  dateEl.max = today;
+
+  function mode() { return form.querySelector('input[name=mode]:checked').value; }
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function niceDate(iso) {
+    var t = Date.parse(iso + 'T12:00:00');
+    if (isNaN(t)) return '';
+    return new Date(t).toLocaleDateString('en-CA', { month: 'short', day: 'numeric', year: 'numeric' });
+  }
+
+  function render() {
+    errEl.textContent = '';
+    var useDate = mode() === 'date';
+    dateWrap.hidden = !useDate;
+    daysWrap.hidden = useDate;
+
+    var fine = parseFloat(fineEl.value);
+    if (!(fine > 0)) { errEl.textContent = 'Enter the penalty amount from the ticket.'; return; }
+    var day, issueISO;
+    if (useDate) {
+      issueISO = dateEl.value;
+      day = dayNumber(issueISO, today);
+      if (day === null) { errEl.textContent = 'Enter the date on the ticket.'; return; }
+      if (day < 1) { errEl.textContent = 'That date is in the future. Check the date on the ticket.'; return; }
+    } else {
+      var n = parseInt(daysEl.value, 10);
+      if (!(n >= 0)) { errEl.textContent = 'Enter how many days ago the ticket was issued (0 for today).'; return; }
+      day = n + 1;
+      issueISO = addDaysISO(today, -n);
+    }
+
+    var r = parkingCalc(fine, day);
+    document.getElementById('pk-total').textContent = fmt(r.total);
+
+    var s = 'Today is <strong>day ' + r.day + '</strong>. ';
+    if (r.feesSoFar > 0) s += 'Fees added so far: <strong>' + fmt(r.feesSoFar) + '</strong>. ';
+    else s += 'No fees have been added yet. ';
+    if (r.next) s += 'Next: <strong>' + fmt(r.next.amount) + '</strong> on day ' + r.next.day + ' (' + esc(niceDate(addDaysISO(issueISO, r.next.day - 1))) + '). ';
+    else s += 'All fees have been added. The ticket is in plate denial, so pay at ServiceOntario. ';
+    if (r.canDispute) {
+      s += 'You can still pay or request a screening review: ' + (r.disputeDaysLeft === 0 ? '<strong>today is the last day</strong>.' : '<strong>' + r.disputeDaysLeft + ' day' + (r.disputeDaysLeft === 1 ? '' : 's') + ' left</strong> (until ' + esc(niceDate(addDaysISO(issueISO, 14))) + ').');
+    } else if (r.canAskExtension) {
+      s += 'The 15-day window has passed. You can ask for an extension of time to dispute until day 60' + (r.extensionInPerson ? ', and it has to be in person now.' : '. After day 30 it has to be in person.');
+    } else {
+      s += 'The 60-day limit for an extension of time to dispute has passed.';
+    }
+    if (r.total < r.maxTotal) s += ' If never paid, the total reaches ' + fmt(r.maxTotal) + '.';
+    document.getElementById('pk-summary').innerHTML = s;
+
+    var rows = '<tr class="' + (r.day <= 15 ? 'now' : 'done') + '"><td>1 to 15</td><td>' + esc(niceDate(issueISO)) + '</td><td>Penalty on the ticket. Pay or request a screening review.</td><td class="num">' + fmt(r.fine) + '</td><td class="num">' + fmt(r.fine) + '</td></tr>';
+    var running = r.fine;
+    for (var i = 0; i < r.schedule.length; i++) {
+      var f = r.schedule[i];
+      running = Math.round((running + f.amount) * 100) / 100;
+      var nextDay = i + 1 < r.schedule.length ? r.schedule[i + 1].day : Infinity;
+      var cls = f.reached ? (r.day < nextDay ? 'now' : 'done') : '';
+      rows += '<tr class="' + cls + '"><td>' + f.day + '</td><td>' + esc(niceDate(addDaysISO(issueISO, f.day - 1))) + '</td><td>' + esc(f.label) + '</td><td class="num">' + (f.amount ? '+' + fmt(f.amount) : '-') + '</td><td class="num">' + fmt(running) + '</td></tr>';
+    }
+    document.getElementById('pk-rows').innerHTML = rows;
+  }
+
+  form.addEventListener('submit', function (e) { e.preventDefault(); render(); });
+  form.addEventListener('input', render);
+  form.addEventListener('change', render);
+  render();
+})();
+</script>
+
+</body>
+</html>

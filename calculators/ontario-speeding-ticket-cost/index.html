@@ -1,0 +1,464 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Ontario Speeding Ticket Cost Calculator (2026) - Drivee</title>
+<meta name="description" content="Free Ontario speeding ticket calculator: fine, surcharge, court costs, demerit points and a stunt driving check, with doubled fines in school and work zones."/>
+<link rel="canonical" href="https://www.drivee.ca/calculators/ontario-speeding-ticket-cost/"/>
+
+<meta property="og:type" content="website"/>
+<meta property="og:site_name" content="Drivee"/>
+<meta property="og:title" content="Ontario Speeding Ticket Cost Calculator (2026)"/>
+<meta property="og:description" content="Enter the limit and your speed. See the total payable, the demerit points, and whether it counts as stunt driving."/>
+<meta property="og:url" content="https://www.drivee.ca/calculators/ontario-speeding-ticket-cost/"/>
+<meta property="og:image" content="https://www.drivee.ca/og-image.png"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta property="og:locale" content="en_CA"/>
+
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=IBM+Plex+Serif:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="/blog/blog.css"/>
+<style>
+.calc { background: var(--paper); border: 1px solid var(--line); border-radius: 16px; padding: 24px; margin: 28px 0; }
+.calc h2 { font-size: 20px; font-weight: 700; color: var(--ink); margin: 0 0 16px; }
+.calc .row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 16px; }
+.calc .field { min-width: 0; }
+.calc label, .calc legend { display: block; font-size: 14px; font-weight: 600; color: var(--ink); margin-bottom: 6px; }
+.calc fieldset { border: 0; margin: 0; padding: 0; }
+.calc .choice { display: inline-flex; align-items: center; gap: 8px; font-weight: 500; margin: 0 18px 6px 0; font-size: 15px; color: var(--ink2); }
+.calc input[type=number], .calc input[type=date], .calc select {
+  width: 100%; font: inherit; font-size: 16px; color: var(--ink);
+  padding: 10px 12px; border: 1px solid rgba(11,20,48,0.18); border-radius: 10px; background: #fff;
+}
+.calc input[type=radio], .calc input[type=checkbox] { width: 18px; height: 18px; accent-color: var(--blue); margin: 0; }
+.calc input:focus-visible, .calc select:focus-visible, .calc button:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+.calc .hint { font-size: 13px; line-height: 1.45; color: var(--ink3); margin-top: 5px; }
+.calc button { font: inherit; font-weight: 700; font-size: 15px; background: var(--blue); color: #fff; border: 0; border-radius: 999px; padding: 12px 24px; cursor: pointer; }
+.calc button:hover { background: var(--blue-d); }
+.calc .err { color: var(--red); font-size: 14px; font-weight: 600; margin-top: 10px; }
+.result { margin-top: 22px; background: var(--blue-50); border-radius: 12px; padding: 20px 22px; }
+.result .label { font-size: 13px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: var(--ink2); }
+.result .big { font-family: var(--mono); font-size: 34px; font-weight: 800; color: var(--ink); letter-spacing: -1px; margin: 4px 0 6px; }
+.result p { font-size: 15px; line-height: 1.55; color: var(--ink2); margin: 6px 0 0; }
+.result p strong { color: var(--ink); }
+.result .alert { margin-top: 14px; background: rgba(225,71,61,0.08); border-left: 3px solid var(--red); border-radius: 0 8px 8px 0; padding: 14px 16px; }
+.result .alert strong { color: #9E2A22; }
+.result .alert ul { margin: 6px 0 0 18px; font-size: 14px; color: var(--ink2); line-height: 1.5; }
+.tbl-wrap { overflow-x: auto; margin-top: 16px; }
+table.breakdown { width: 100%; border-collapse: collapse; font-size: 14px; background: var(--paper); border-radius: 10px; overflow: hidden; }
+table.breakdown th, table.breakdown td { padding: 10px 12px; text-align: left; border-bottom: 1px solid var(--line); vertical-align: top; color: var(--ink2); }
+table.breakdown th { font-size: 12px; font-weight: 700; letter-spacing: 0.5px; text-transform: uppercase; color: var(--ink3); }
+table.breakdown td.num { font-family: var(--mono); text-align: right; white-space: nowrap; color: var(--ink); }
+table.breakdown tr.total td { font-weight: 800; color: var(--ink); border-bottom: 0; }
+.disclaimer { font-size: 13px; line-height: 1.5; color: var(--ink3); margin-top: 14px; }
+@media (max-width: 600px) { .calc { padding: 18px; } .calc .row { grid-template-columns: 1fr; } .result .big { font-size: 28px; } }
+</style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Ontario Speeding Ticket Cost Calculator",
+      "url": "https://www.drivee.ca/calculators/ontario-speeding-ticket-cost/",
+      "description": "Estimates the total payable on an Ontario speeding ticket from the Ontario Court of Justice set fines, the victim fine surcharge and court costs, plus demerit points and the stunt driving thresholds.",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "Any",
+      "isAccessibleForFree": true,
+      "inLanguage": "en-CA",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "CAD"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Drivee",
+        "url": "https://www.drivee.ca/"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How much is a speeding ticket in Ontario?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The set fine is $2.50 per km/h over for 1 to 19 km/h over, $3.75 per km/h for 20 to 29 over and $6.00 per km/h for 30 to 49 over. The total payable adds a victim fine surcharge and $5 in costs. For example, 25 km/h over is $93.75 + $20 + $5 = $118.75. At 50 km/h or more over there is no set fine and the case goes to court."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do speeding fines double in school zones and construction zones?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes in a signed community safety zone, and in a construction zone when a worker is present: the set fines are $5.00, $7.50 and $12.00 per km/h. In a construction zone with no worker present the normal rates apply. Demerit points do not double."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many km/h over is stunt driving in Ontario?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "40 km/h or more over the limit where the limit is under 80 km/h, 50 km/h or more over where the limit is 80 km/h or more, or 150 km/h or more anywhere. Police suspend your licence for 30 days and impound the vehicle for 14 days at the roadside."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many demerit points is a speeding ticket in Ontario?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "None for up to 15 km/h over, 3 points for 16 to 29 over, 4 points for 30 to 49 over and 6 points for 50 or more over. A stunt driving conviction is 6 points. Points stay on your record for two years from the offence date."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Drivee",
+          "item": "https://www.drivee.ca/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Calculators",
+          "item": "https://www.drivee.ca/calculators/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Ontario speeding ticket cost calculator",
+          "item": "https://www.drivee.ca/calculators/ontario-speeding-ticket-cost/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script src="/assets/js/dv-analytics.js"></script>
+</head>
+<body>
+
+<nav class="top">
+  <a href="/" class="brand" style="text-decoration:none">Drivee<span class="dot">.</span></a>
+  <div class="links">
+    <a href="/">Home</a>
+    <a href="/calculators/">Calculators</a>
+    <a href="/blog/">Blog</a>
+    <a href="/#app">Get the app</a>
+  </div>
+  <a href="/#scan" class="cta">Scan your ticket →</a>
+</nav>
+
+<article class="article-wrap">
+
+  <div class="crumbs">
+    <a href="/">Drivee</a><span class="sep">/</span><a href="/calculators/">Calculators</a><span class="sep">/</span>Speeding
+  </div>
+
+  <h1 class="article-title">Ontario speeding ticket cost calculator</h1>
+
+  <div class="article-meta">
+    <span class="author">Mike, Drivee Editorial</span>
+    <span class="dot"></span>
+    <span>Rates last checked: December 2026</span>
+  </div>
+
+  <p class="lead">
+    Enter the speed limit and the speed on your ticket. You get the set fine, the victim fine surcharge, court costs and the total payable, plus the demerit points and whether the speed crosses into stunt driving.
+  </p>
+
+  <form class="calc" id="sp-form" novalidate>
+    <h2>Your ticket</h2>
+    <div class="row">
+      <div class="field">
+        <label for="sp-limit">Speed limit (km/h)</label>
+        <input type="number" id="sp-limit" name="limit" min="10" max="140" step="1" value="60" inputmode="numeric"/>
+      </div>
+      <div class="field">
+        <label for="sp-speed">Your speed on the ticket (km/h)</label>
+        <input type="number" id="sp-speed" name="speed" min="1" max="400" step="1" value="85" inputmode="numeric"/>
+      </div>
+    </div>
+    <div class="row">
+      <div class="field">
+        <label for="sp-zone">Where it happened</label>
+        <select id="sp-zone" name="zone" aria-describedby="sp-zone-hint">
+          <option value="normal" selected>Regular road or highway</option>
+          <option value="csz">Community safety zone (signed)</option>
+          <option value="czw">Construction zone, worker present</option>
+          <option value="cz">Construction zone, no worker present</option>
+        </select>
+        <div class="hint" id="sp-zone-hint">Fines double in a signed community safety zone and in a construction zone when a worker is present.</div>
+      </div>
+      <div class="field">
+        <fieldset>
+          <legend>Licence</legend>
+          <label class="choice"><input type="radio" name="licence" value="full" checked/> Full (G)</label>
+          <label class="choice"><input type="radio" name="licence" value="novice"/> Novice (G1, G2)</label>
+        </fieldset>
+      </div>
+    </div>
+    <button type="submit">Calculate</button>
+    <div class="err" id="sp-err" role="alert"></div>
+
+    <div class="result" id="sp-result" aria-live="polite">
+      <div class="label" id="sp-total-label">Total payable</div>
+      <div class="big" id="sp-total">$118.75 CAD</div>
+      <p id="sp-summary">Example: 85 in a 60 zone is 25 km/h over. $93.75 set fine + $20.00 surcharge + $5.00 costs. 3 demerit points.</p>
+      <div class="tbl-wrap">
+        <table class="breakdown">
+          <thead><tr><th scope="col">Item</th><th scope="col">How it's worked out</th><th scope="col">Amount</th></tr></thead>
+          <tbody id="sp-rows"></tbody>
+        </table>
+      </div>
+      <div id="sp-extra"></div>
+    </div>
+    <p class="disclaimer">Estimate only, not legal advice. The amounts printed on your offence notice are what you owe. Paying is a guilty plea, so check your options first.</p>
+  </form>
+
+  <div class="scan-cta">
+    <div class="scan-cta-txt">
+      <h3>Have the ticket in front of you?</h3>
+      <p>Snap a photo. Drivee reads the charge and the speed, shows the points and your deadline, and lists licensed Ontario paralegals who offer a free case review.</p>
+    </div>
+    <a class="scan-cta-btn" href="/#scan">Scan my ticket - free</a>
+  </div>
+
+  <div class="body">
+
+    <h2 id="rates">The set fines this calculator uses</h2>
+    <p>Set fines for speeding come from Schedule 43 of the Ontario Court of Justice set fine orders (Highway Traffic Act, s. 128). They are charged per km/h over the limit:</p>
+    <ul>
+      <li><strong>1 to 19 km/h over:</strong> $2.50 per km/h ($5.00 doubled).</li>
+      <li><strong>20 to 29 km/h over:</strong> $3.75 per km/h ($7.50 doubled).</li>
+      <li><strong>30 to 49 km/h over:</strong> $6.00 per km/h ($12.00 doubled).</li>
+      <li><strong>50 km/h or more over:</strong> no set fine. You can't pay it out of court; a justice decides the fine.</li>
+    </ul>
+    <p>The doubled rates apply in a signed community safety zone and in a construction zone when a worker is present. In a construction zone with no worker present, the regular rates apply.</p>
+    <p>The <strong>total payable</strong> on the ticket adds two things to the set fine: a <strong>victim fine surcharge</strong>, set by O. Reg. 161/00 according to the size of the fine ($10 on fines up to $50, $20 on $76 to $100, $50 on $201 to $250, and so on), and <strong>$5.00 in costs</strong> under the Provincial Offences Act costs regulation.</p>
+
+    <h2 id="court">50 km/h or more over: the court sets the fine</h2>
+    <p>There is no out-of-court amount at this speed, so the calculator does not show a total payable. For reference, Highway Traffic Act s. 128(14)(d) sets the fine on conviction at $9.75 per km/h over, doubled in a community safety zone or a construction zone with a worker present. A victim fine surcharge is added. The court can also suspend your licence for up to 30 days on a first conviction. Most tickets at this speed are also stunt driving, which is a separate charge with much heavier penalties.</p>
+
+    <h2 id="stunt">When it becomes stunt driving</h2>
+    <p>Under O. Reg. 455/07, driving at any of these speeds is a stunt:</p>
+    <ul>
+      <li>40 km/h or more over the limit where the limit is under 80 km/h,</li>
+      <li>50 km/h or more over where the limit is 80 km/h or more,</li>
+      <li>150 km/h or more anywhere.</li>
+    </ul>
+    <p>At the roadside, police suspend your licence for <strong>30 days</strong> and impound the vehicle for <strong>14 days</strong> at the owner's cost, with no appeal. On conviction under HTA s. 172: a fine of <strong>$2,000 to $10,000</strong>, up to six months in jail, a licence suspension of at least one year for a first conviction (the court can make it up to three years), and 6 demerit points.</p>
+
+    <h2 id="points">Demerit points</h2>
+    <p>Under O. Reg. 339/94, a speeding conviction carries 0 points up to 15 km/h over, 3 points for 16 to 29 over, 4 points for 30 to 49 over and 6 points for 50 or more over. Points stay on your record for two years from the offence date and do not double in special zones.</p>
+    <ul>
+      <li><strong>Full licence:</strong> warning letter at 6 to 8 points, second letter at 9 to 14, a 30-day suspension at 15.</li>
+      <li><strong>Novice licence (G1, G2, M1, M2):</strong> warning letter at 2 to 5 points, second letter at 6 to 8, a 60-day suspension at 9. A conviction worth 4 or more points also brings escalating penalties: 30 days for a first, 90 days for a second, and cancellation of the novice licence for a third.</li>
+    </ul>
+    <p>For what the points mean for insurance and how to fight a ticket, read <a href="/blog/speeding-ticket-ontario-demerit-points.html">speeding tickets in Ontario: fines, points and stunt driving</a>.</p>
+
+    <h2 id="faq">Common questions</h2>
+
+    <h3>How much is a speeding ticket in Ontario?</h3>
+    <p>The set fine is $2.50 per km/h over for 1 to 19 km/h over, $3.75 per km/h for 20 to 29 over and $6.00 per km/h for 30 to 49 over. The total payable adds a victim fine surcharge and $5 in costs. For example, 25 km/h over is $93.75 + $20 + $5 = $118.75. At 50 km/h or more over there is no set fine and the case goes to court.</p>
+
+    <h3>Do speeding fines double in school zones and construction zones?</h3>
+    <p>Yes in a signed community safety zone, and in a construction zone when a worker is present: the set fines are $5.00, $7.50 and $12.00 per km/h. In a construction zone with no worker present the normal rates apply. Demerit points do not double.</p>
+
+    <h3>How many km/h over is stunt driving in Ontario?</h3>
+    <p>40 km/h or more over the limit where the limit is under 80 km/h, 50 km/h or more over where the limit is 80 km/h or more, or 150 km/h or more anywhere. Police suspend your licence for 30 days and impound the vehicle for 14 days at the roadside.</p>
+
+    <h3>How many demerit points is a speeding ticket in Ontario?</h3>
+    <p>None for up to 15 km/h over, 3 points for 16 to 29 over, 4 points for 30 to 49 over and 6 points for 50 or more over. A stunt driving conviction is 6 points. Points stay on your record for two years from the offence date.</p>
+
+    <h2 id="sources">Sources</h2>
+    <ul>
+      <li><a href="https://www.ontariocourts.ca/ocj/provincial-offences/set-fines/set-fines-i/schedule-43-last-updated-july-1-2026/" rel="noopener">Set fines, Schedule 43 (Highway Traffic Act), last updated July 1, 2026 - Ontario Court of Justice</a></li>
+      <li><a href="https://www.ontario.ca/laws/regulation/000161" rel="noopener">O. Reg. 161/00, Victim Fine Surcharges - e-Laws</a></li>
+      <li><a href="https://www.ontario.ca/laws/regulation/900945" rel="noopener">R.R.O. 1990, Reg. 945, Costs (Provincial Offences Act) - e-Laws</a></li>
+      <li><a href="https://www.ontario.ca/laws/statute/90h08" rel="noopener">Highway Traffic Act, ss. 128, 172 and 214.1 - e-Laws</a></li>
+      <li><a href="https://www.ontario.ca/laws/regulation/070455" rel="noopener">O. Reg. 455/07, Races, Contests and Stunts - e-Laws</a></li>
+      <li><a href="https://www.ontario.ca/laws/regulation/940339" rel="noopener">O. Reg. 339/94, Demerit Point System - e-Laws</a></li>
+      <li><a href="https://www.ontario.ca/page/understanding-demerit-points" rel="noopener">Understanding demerit points - ontario.ca</a></li>
+    </ul>
+    <p><em>Rates last checked: December 2026.</em></p>
+
+  </div>
+
+  <div class="related">
+    <h3>Related</h3>
+    <div class="related-grid">
+      <a class="related-card" href="/blog/speeding-ticket-ontario-demerit-points.html">
+        <div class="kicker">Tickets</div>
+        <h4>Speeding ticket in Ontario: fines, demerit points, and when it becomes stunt driving</h4>
+      </a>
+      <a class="related-card" href="/calculators/toronto-parking-ticket-late-fee/">
+        <div class="kicker">Calculator</div>
+        <h4>Toronto parking ticket late fee calculator</h4>
+      </a>
+    </div>
+  </div>
+
+</article>
+
+<footer class="foot">
+  <p style="margin-bottom: 8px;">Drivee Editorial is independent. Drivee is not a law firm and is not affiliated with the Ontario Court of Justice or the MTO. This calculator gives an estimate only and is not legal advice - penalties are set by law and can change, so confirm the amounts on your offence notice before relying on them.</p>
+  <p><a href="/">Home</a> <a href="/calculators/">Calculators</a> <a href="/blog/">Blog</a> <a href="/privacy.html">Privacy</a> <a href="mailto:drivee.canada@gmail.com">Contact</a></p>
+</footer>
+
+<script id="calc-core">
+// Ontario speeding ticket. Set fines: OCJ Schedule 43 (Schedules B, D, E, F), updated July 1, 2026.
+// Surcharge: O. Reg. 161/00. Costs: R.R.O. 1990, Reg. 945 ($5 for service of offence notice).
+// Points: O. Reg. 339/94. Stunt thresholds: O. Reg. 455/07 s. 3, paras 7, 7.0.1, 7.1. Court rate 50+: HTA s. 128(14)(d).
+var SP_SET_RATES = {
+  normal: [2.50, 3.75, 6.00],
+  csz:    [5.00, 7.50, 12.00],
+  czw:    [5.00, 7.50, 12.00],
+  cz:     [2.50, 3.75, 6.00]
+};
+var SP_DOUBLED = { normal: false, csz: true, czw: true, cz: false };
+var SP_STAT_RATE_50 = 9.75;
+var SP_COSTS = 5.00;
+var VFS_TABLE = [[50, 10], [75, 15], [100, 20], [150, 25], [200, 35], [250, 50], [300, 60], [350, 75], [400, 85], [450, 95], [500, 110], [1000, 125]];
+
+function round2(x) { return Math.round((x + Number.EPSILON) * 100) / 100; }
+function victimSurcharge(fine) {
+  if (!(fine > 0)) return 0;
+  for (var i = 0; i < VFS_TABLE.length; i++) if (fine <= VFS_TABLE[i][0]) return VFS_TABLE[i][1];
+  return round2(fine * 0.25);
+}
+function speedingPoints(over) {
+  if (over <= 15) return 0;
+  if (over < 30) return 3;
+  if (over < 50) return 4;
+  return 6;
+}
+function speedingCalc(limit, speed, zone, licence) {
+  var over = speed - limit;
+  var r = { limit: limit, speed: speed, zone: zone, licence: licence, over: over };
+  if (over <= 0) { r.speeding = false; return r; }
+  r.speeding = true;
+  r.band = over < 20 ? 0 : over < 30 ? 1 : over < 50 ? 2 : 3;
+  r.bandLabel = ['1 to 19 km/h over', '20 to 29 km/h over', '30 to 49 km/h over', '50 km/h or more over'][r.band];
+  if (r.band < 3) {
+    r.rate = SP_SET_RATES[zone][r.band];
+    r.setFine = round2(r.rate * over);
+    r.surcharge = victimSurcharge(r.setFine);
+    r.costs = SP_COSTS;
+    r.total = round2(r.setFine + r.surcharge + r.costs);
+    r.court = false;
+  } else {
+    r.court = true;
+    r.setFine = null;
+    r.rate = SP_STAT_RATE_50 * (SP_DOUBLED[zone] ? 2 : 1);
+    r.courtFine = round2(r.rate * over);
+    r.courtSurcharge = victimSurcharge(r.courtFine);
+    r.total = null;
+  }
+  r.points = speedingPoints(over);
+  r.stuntReasons = [];
+  if (limit < 80 && over >= 40) r.stuntReasons.push('40 km/h or more over a limit under 80 km/h');
+  if (limit >= 80 && over >= 50) r.stuntReasons.push('50 km/h or more over a limit of 80 km/h or more');
+  if (speed >= 150) r.stuntReasons.push('150 km/h or more');
+  r.stunt = r.stuntReasons.length > 0;
+  r.stuntPoints = 6;
+  r.noviceEscalating = licence === 'novice' && (r.points >= 4 || r.stunt);
+  return r;
+}
+function fmt(x) {
+  return '$' + Number(x).toLocaleString('en-CA', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + ' CAD';
+}
+if (typeof module !== 'undefined') module.exports = { speedingCalc: speedingCalc, victimSurcharge: victimSurcharge, speedingPoints: speedingPoints, fmt: fmt };
+</script>
+<script>
+(function () {
+  var form = document.getElementById('sp-form');
+  var errEl = document.getElementById('sp-err');
+  var zoneNames = { normal: 'regular road', csz: 'community safety zone', czw: 'construction zone with a worker present', cz: 'construction zone, no worker present' };
+
+  function money(x) { return '$' + Number(x).toFixed(2); }
+  function inA(limit) { var t = String(limit); return (/^8/.test(t) || t === '11' || t === '18') ? 'in an ' : 'in a '; }
+
+  function render() {
+    errEl.textContent = '';
+    var limit = parseInt(document.getElementById('sp-limit').value, 10);
+    var speed = parseInt(document.getElementById('sp-speed').value, 10);
+    var zone = document.getElementById('sp-zone').value;
+    var licence = form.querySelector('input[name=licence]:checked').value;
+    if (!(limit > 0) || !(speed > 0)) { errEl.textContent = 'Enter the speed limit and your speed in km/h.'; return; }
+
+    var r = speedingCalc(limit, speed, zone, licence);
+    var totalLabel = document.getElementById('sp-total-label');
+    var totalEl = document.getElementById('sp-total');
+    var sum = document.getElementById('sp-summary');
+    var rows = document.getElementById('sp-rows');
+    var extra = document.getElementById('sp-extra');
+
+    if (!r.speeding) {
+      totalLabel.textContent = 'Total payable';
+      totalEl.textContent = fmt(0);
+      sum.textContent = 'That speed is not over the limit, so there is no speeding fine.';
+      rows.innerHTML = '';
+      extra.innerHTML = '';
+      return;
+    }
+
+    var html = '';
+    if (!r.court) {
+      totalLabel.textContent = r.stunt ? 'Total payable if charged with speeding' : 'Total payable';
+      totalEl.textContent = fmt(r.total);
+      html += '<tr><td>Set fine</td><td>' + r.over + ' km/h over x ' + money(r.rate) + ' (' + r.bandLabel + ', ' + zoneNames[zone] + ')</td><td class="num">' + fmt(r.setFine) + '</td></tr>';
+      html += '<tr><td>Victim fine surcharge</td><td>O. Reg. 161/00 amount for a ' + money(r.setFine) + ' fine</td><td class="num">' + fmt(r.surcharge) + '</td></tr>';
+      html += '<tr><td>Costs</td><td>Fixed court costs</td><td class="num">' + fmt(r.costs) + '</td></tr>';
+      html += '<tr class="total"><td>Total payable</td><td></td><td class="num">' + fmt(r.total) + '</td></tr>';
+      sum.innerHTML = speed + ' ' + inA(limit) + limit + ' zone is <strong>' + r.over + ' km/h over</strong>. Demerit points if convicted of speeding: <strong>' + r.points + '</strong>.';
+    } else {
+      totalLabel.textContent = 'No set fine - goes to court';
+      totalEl.textContent = 'Court decides';
+      html += '<tr><td>Set fine</td><td>None at 50 km/h or more over. You can\'t pay this ticket out of court.</td><td class="num">-</td></tr>';
+      html += '<tr><td>Fine at the HTA s. 128(14) rate</td><td>' + r.over + ' km/h over x ' + money(r.rate) + ' (reference only, the court sets the fine)</td><td class="num">' + fmt(r.courtFine) + '</td></tr>';
+      html += '<tr><td>Victim fine surcharge on that fine</td><td>O. Reg. 161/00</td><td class="num">' + fmt(r.courtSurcharge) + '</td></tr>';
+      sum.innerHTML = speed + ' ' + inA(limit) + limit + ' zone is <strong>' + r.over + ' km/h over</strong>. Demerit points if convicted of speeding: <strong>6</strong>. The court can also suspend your licence for up to 30 days on a first conviction.';
+    }
+    rows.innerHTML = html;
+
+    var x = '';
+    if (r.stunt) {
+      x += '<div class="alert"><strong>This meets the stunt driving threshold</strong><p style="margin:6px 0 0">Reason: ' + r.stuntReasons.join('; ') + '. Police can charge stunt driving instead of speeding.</p><ul>' +
+        '<li>At the roadside: 30-day licence suspension and 14-day vehicle impoundment, at the owner\'s cost.</li>' +
+        '<li>On conviction: fine of $2,000 to $10,000, up to 6 months in jail, licence suspension of at least 1 year for a first conviction, and 6 demerit points.</li>' +
+        '<li>This is not a ticket you just pay. Talk to a licensed paralegal or lawyer before your court date.</li></ul></div>';
+    }
+    var pts = r.stunt ? Math.max(r.points, r.stuntPoints) : r.points;
+    if (licence === 'novice') {
+      var n = '<p><strong>Novice licence:</strong> ';
+      if (pts === 0) n += 'no demerit points, but it is still a conviction on your record.';
+      else n += pts + ' points' + (pts >= 9 ? ' brings a 60-day suspension.' : pts >= 6 ? ' brings a second warning letter and a possible interview.' : ' brings a warning letter.');
+      if (r.noviceEscalating) n += ' A conviction worth 4 or more points also triggers escalating penalties: a 30-day suspension for a first, 90 days for a second, and cancellation of the novice licence for a third.';
+      x += n + '</p>';
+    } else if (pts > 0) {
+      x += '<p><strong>Full licence:</strong> ' + pts + ' points on their own ' + (pts >= 6 ? 'reach the 6-point warning letter level.' : 'stay under the 6-point warning letter level, but add up with any other points from the last two years.') + '</p>';
+    }
+    extra.innerHTML = x;
+  }
+
+  form.addEventListener('submit', function (e) { e.preventDefault(); render(); });
+  form.addEventListener('input', render);
+  form.addEventListener('change', render);
+  render();
+})();
+</script>
+
+</body>
+</html>

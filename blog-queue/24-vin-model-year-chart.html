@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>VIN Year Chart: Decode the 10th Digit Model Year - Drivee</title>
+<meta name="description" content="The VIN year chart: what the 10th character means for each model year from 1980 to 2039, telling a 1990s VIN from a 2020s one, and catching a fake year in ads."/>
+<link rel="canonical" href="https://www.drivee.ca/blog/vin-model-year-chart.html"/>
+
+<meta property="og:type" content="article"/>
+<meta property="og:site_name" content="Drivee"/>
+<meta property="og:title" content="VIN Year Chart: How to Read the Model Year From the 10th Digit"/>
+<meta property="og:description" content="Every 10th-character year code from 1980 to 2039, the 7th-character rule that separates the two cycles, and worked examples."/>
+<meta property="og:url" content="https://www.drivee.ca/blog/vin-model-year-chart.html"/>
+<meta property="og:image" content="https://www.drivee.ca/assets/img/blog/vin-model-year-chart.webp"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta property="og:locale" content="en_CA"/>
+<meta property="article:published_time" content="__DATE__"/>
+<meta property="article:modified_time" content="__DATE__"/>
+
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=IBM+Plex+Serif:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="/blog/blog.css"/>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "VIN Year Chart: How to Read the Model Year From the 10th Digit",
+      "description": "The VIN year chart: what the 10th character means for each model year from 1980 to 2039, telling a 1990s VIN from a 2020s one, and catching a fake year in ads.",
+      "author": {
+        "@type": "Person",
+        "name": "Mike",
+        "jobTitle": "Editor, Drivee Editorial",
+        "worksFor": {
+          "@type": "Organization",
+          "name": "Drivee",
+          "url": "https://www.drivee.ca/"
+        }
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Drivee",
+        "url": "https://www.drivee.ca/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.drivee.ca/og-image.png"
+        }
+      },
+      "datePublished": "__DATE__",
+      "dateModified": "__DATE__",
+      "mainEntityOfPage": "https://www.drivee.ca/blog/vin-model-year-chart.html",
+      "image": "https://www.drivee.ca/assets/img/blog/vin-model-year-chart.webp"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do I tell the year of a car from the VIN?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Look at the 10th character. Letters A to Y, skipping I, O, Q, U and Z, and the digits 1 to 9 each stand for a model year, in a cycle that repeats every 30 years. For example, L is 2020, N is 2022 and S is 2025."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I know if a VIN is from the 1990s or the 2020s?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Check the 7th character. On passenger cars, and on multipurpose vehicles and trucks up to 10,000 lb gross vehicle weight rating, a digit in position 7 means the year code refers to 1980 to 2009, and a letter means 2010 to 2039."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What year is a VIN with a T in the 10th position?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "T is 2026 on a car or light truck with a letter in position 7, and 1996 if position 7 is a digit."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is the model year the same as the year the car was built?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not always. A car can be built in the calendar year before its model year. The month and year of manufacture are on the certification label in the driver’s door jamb."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Drivee",
+          "item": "https://www.drivee.ca/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.drivee.ca/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "VIN year chart: how to read the model year from the 10th digit",
+          "item": "https://www.drivee.ca/blog/vin-model-year-chart.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script src="/assets/js/dv-analytics.js"></script>
+</head>
+<body>
+
+<nav class="top">
+  <a href="/" class="brand" style="text-decoration:none">Drivee<span class="dot">.</span></a>
+  <div class="links">
+    <a href="/">Home</a>
+    <a href="/blog/">Blog</a>
+    <a href="/#app">Get the app</a>
+  </div>
+  <a href="/#scan" class="cta">Scan your ticket →</a>
+</nav>
+
+<article class="article-wrap">
+
+  <div class="crumbs">
+    <a href="/">Drivee</a><span class="sep">/</span><a href="/blog/">Blog</a><span class="sep">/</span>Buying
+  </div>
+
+  <h1 class="article-title">VIN year chart: how to read the model year from the 10th digit</h1>
+
+  <div class="callout warn">
+    <strong>The 10th character is the year, but check the 7th</strong>
+    <p>Year codes repeat every 30 years, so an A can mean 1980 or 2010. On cars and light trucks, a digit in the 7th position means the older cycle and a letter means 2010 or later.</p>
+  </div>
+
+  <div class="article-meta">
+    <span class="author">Mike, Drivee Editorial</span>
+    <span class="dot"></span>
+    <span>Updated __DATE_LONG__</span>
+    <span class="dot"></span>
+    <span>7 min read</span>
+  </div>
+
+  <figure class="article-hero"><img src="/assets/img/blog/vin-model-year-chart.webp" width="1600" height="900" alt="A vehicle ownership document, car keys, a phone and a notebook with a hand-drawn year chart being filled in on a wooden desk" decoding="async" fetchpriority="high"/></figure>
+
+  <p class="lead">
+    Want to know what year a car really is? Look at the 10th character of its VIN. It’s one of the few positions you can read in your head, no decoder needed, and it’s a quick way to catch an ad that rounded the year up. Below is the full chart, the rule for telling a 1990s car from a 2020s one, and a few worked examples.
+  </p>
+
+  <div class="app-cta">
+    <h3>Let the decoder do it</h3>
+    <p>Enter the VIN and Drivee’s free check returns the model year, make, model and engine, plus open recalls, an estimated CAD market value and the model’s known weak points. No sign-up.</p>
+    <a href="/report.html">Check a VIN - free →</a>
+  </div>
+
+  <div class="toc">
+    <h4>In this guide</h4>
+    <ol>
+      <li><a href="#where">Where the year sits in a VIN</a></li>
+      <li><a href="#chart">The VIN year chart</a></li>
+      <li><a href="#skipped">Why some letters never appear</a></li>
+      <li><a href="#cycle">1990s or 2020s? The 7th character rule</a></li>
+      <li><a href="#examples">Worked examples</a></li>
+      <li><a href="#built">Model year vs the year it was built</a></li>
+      <li><a href="#lying">Catching a seller who fudged the year</a></li>
+      <li><a href="#faq">Common questions</a></li>
+    </ol>
+  </div>
+
+  <div class="body">
+
+    <h2 id="where">Where is the model year in a VIN?</h2>
+    <p>A modern VIN is 17 characters long, a format that’s been standard since the 1981 model year. The rules for what goes where are in the US federal VIN regulation, 49 CFR Part 565, and cars sold in Canada use the same layout.</p>
+    <p>The model year is always in <strong>position 10</strong>. Count from the left: the first three characters are the manufacturer, 4 to 8 describe the vehicle, 9 is the check digit, and then comes the year. Position 11 is the plant and 12 to 17 are the serial number.</p>
+    <p>So in a VIN like 2T1BURHE6<strong>K</strong>C123456, the year code is the K.</p>
+
+    <h2 id="chart">The VIN year chart</h2>
+    <p>Here’s every code. The regulation’s own table lists 2005 to 2039. The earlier years follow the same sequence 30 years back, which is exactly why the regulation ties a digit in position 7 to the 1980-2009 range.</p>
+    <div class="table-wrap">
+    <table>
+      <thead><tr><th>10th character</th><th>1980-2009 cycle</th><th>2010-2039 cycle</th></tr></thead>
+      <tbody>
+        <tr><td><strong>A</strong></td><td>1980</td><td>2010</td></tr>
+        <tr><td><strong>B</strong></td><td>1981</td><td>2011</td></tr>
+        <tr><td><strong>C</strong></td><td>1982</td><td>2012</td></tr>
+        <tr><td><strong>D</strong></td><td>1983</td><td>2013</td></tr>
+        <tr><td><strong>E</strong></td><td>1984</td><td>2014</td></tr>
+        <tr><td><strong>F</strong></td><td>1985</td><td>2015</td></tr>
+        <tr><td><strong>G</strong></td><td>1986</td><td>2016</td></tr>
+        <tr><td><strong>H</strong></td><td>1987</td><td>2017</td></tr>
+        <tr><td><strong>J</strong></td><td>1988</td><td>2018</td></tr>
+        <tr><td><strong>K</strong></td><td>1989</td><td>2019</td></tr>
+        <tr><td><strong>L</strong></td><td>1990</td><td>2020</td></tr>
+        <tr><td><strong>M</strong></td><td>1991</td><td>2021</td></tr>
+        <tr><td><strong>N</strong></td><td>1992</td><td>2022</td></tr>
+        <tr><td><strong>P</strong></td><td>1993</td><td>2023</td></tr>
+        <tr><td><strong>R</strong></td><td>1994</td><td>2024</td></tr>
+        <tr><td><strong>S</strong></td><td>1995</td><td>2025</td></tr>
+        <tr><td><strong>T</strong></td><td>1996</td><td>2026</td></tr>
+        <tr><td><strong>V</strong></td><td>1997</td><td>2027</td></tr>
+        <tr><td><strong>W</strong></td><td>1998</td><td>2028</td></tr>
+        <tr><td><strong>X</strong></td><td>1999</td><td>2029</td></tr>
+        <tr><td><strong>Y</strong></td><td>2000</td><td>2030</td></tr>
+        <tr><td><strong>1</strong></td><td>2001</td><td>2031</td></tr>
+        <tr><td><strong>2</strong></td><td>2002</td><td>2032</td></tr>
+        <tr><td><strong>3</strong></td><td>2003</td><td>2033</td></tr>
+        <tr><td><strong>4</strong></td><td>2004</td><td>2034</td></tr>
+        <tr><td><strong>5</strong></td><td>2005</td><td>2035</td></tr>
+        <tr><td><strong>6</strong></td><td>2006</td><td>2036</td></tr>
+        <tr><td><strong>7</strong></td><td>2007</td><td>2037</td></tr>
+        <tr><td><strong>8</strong></td><td>2008</td><td>2038</td></tr>
+        <tr><td><strong>9</strong></td><td>2009</td><td>2039</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p>Most used cars you’ll see listed today sit somewhere in the right-hand column. And note the jump at the end: the 2027 model year is V, not U.</p>
+
+    <h2 id="skipped">Why do some letters never appear?</h2>
+    <p>No VIN uses the letters I, O or Q anywhere, so they can’t be mistaken for 1 and 0. The year position skips three more: <strong>U</strong>, <strong>Z</strong> and the digit <strong>0</strong>. That leaves 21 letters and 9 digits, 30 codes in all, which is where the 30-year cycle comes from.</p>
+    <p>A quick sanity check falls out of this. If you see an I, O, Q, U, Z or 0 in the 10th position, the VIN was copied wrong, or it isn’t a real 17-character VIN. Ask for a clear photo of the plate on the dashboard.</p>
+
+    <h2 id="cycle">How do you tell a 1990s VIN from a 2020s one?</h2>
+    <p>Because the codes repeat, an L could be 1990 or 2020. On most cars that’s obvious from the car. But the VIN rule gives you a cleaner answer.</p>
+    <p>For passenger cars, and for multipurpose vehicles and trucks with a gross vehicle weight rating of 4,536 kg (10,000 lb) or less, the regulation says:</p>
+    <ul>
+      <li>if <strong>position 7 is a digit</strong>, the year code refers to 1980-2009,</li>
+      <li>if <strong>position 7 is a letter</strong>, the year code refers to 2010-2039.</li>
+    </ul>
+    <p>The rule also requires position 7 to be a letter on these vehicles, so every car and light truck from the 2010 model year on has one there. It doesn’t cover heavy trucks, buses, motorcycles or trailers, so for those, lean on a decoder.</p>
+    <p>This will matter more soon. From 2031 the codes switch to digits again, so a 2031 car and a 2001 car both get a 1 in position 10. Position 7 tells them apart.</p>
+
+    <h2 id="examples">Worked examples</h2>
+    <p>These VINs are made up for illustration. The check digits work out, but they won’t decode to a real car. Look at positions 7 and 10:</p>
+    <ul>
+      <li><strong>2T1BUR<u>H</u>E6<u>K</u>C123456.</strong> Position 7 is H, a letter, so the newer cycle. K is <strong>2019</strong>.</li>
+      <li><strong>1FTRX1<u>8</u>W6<u>X</u>NA12345.</strong> Position 7 is 8, a digit, so the older cycle. X is <strong>1999</strong>, not 2029.</li>
+      <li><strong>3VWDB7<u>A</u>J2<u>L</u>M204518</strong> vs <strong>1G1ND5<u>2</u>F3<u>L</u>Y187421.</strong> Same L in position 10. The first has a letter in position 7, so it’s <strong>2020</strong>. The second has a digit, so it’s <strong>1990</strong>.</li>
+      <li><strong>5YJ3E1<u>E</u>A3<u>T</u>F345678.</strong> Letter in position 7, T in position 10: <strong>2026</strong>.</li>
+    </ul>
+    <p>Once you’ve done it three or four times you’ll read the year off a VIN without thinking. Honestly it’s a handy trick to have on a dealer lot.</p>
+
+    <h2 id="built">Is the model year the same as the year the car was built?</h2>
+    <p>Not always. A car can come off the line in the calendar year before its model year, so a 2027 model built in 2026 is completely normal.</p>
+    <p>The actual build date is on the certification label in the driver’s door jamb. Under US rules that label shows the month and year of manufacture, along with the VIN. A gap of a few months between the build date and the model year is fine. A gap of years isn’t, and a label that says the car was built years before the model year in its VIN means one of them isn’t original.</p>
+
+    <h2 id="lying">How to catch a seller who fudged the year</h2>
+    <p>Most sellers aren’t lying. But “rounding up” a year is common on Marketplace and Kijiji, and we see it a lot at Drivee: a car listed as a 2020 whose VIN has a K in position 10. That’s a 2019, and a year of depreciation someone hopes you won’t notice.</p>
+    <p>Here’s the quick routine:</p>
+    <ol>
+      <li><strong>Ask for the VIN before you go.</strong> A seller who won’t share it is telling you something.</li>
+      <li><strong>Read position 10</strong> and check it against the ad.</li>
+      <li><strong>Run a <a href="/report.html">free VIN decode</a></strong> to confirm the year, trim and engine together.</li>
+      <li><strong>At the viewing</strong>, compare the windshield plate, the door jamb label and the ownership. Same VIN, same year, everywhere.</li>
+      <li><strong>Check the build date</strong> on the door label against the model year.</li>
+    </ol>
+    <p>If the VIN on the dash and the one on the door don’t match, that’s no longer a year problem, it can be a sign of a stolen car with a borrowed identity. Our guide to <a href="/blog/used-car-scams-canada-us.html">used car scams</a> covers what to do next.</p>
+    <p>The year also tells you what mileage to expect. A car that’s older than advertised and still shows low kilometres deserves a closer look, and our guide to <a href="/blog/odometer-rollback-how-to-spot.html">spotting odometer rollback</a> explains how. For the rest of what a VIN can and can’t tell you in Ontario, see <a href="/blog/free-vin-check-ontario.html">our free VIN check guide</a>.</p>
+
+    <div class="app-cta">
+      <h3>When the year checks out</h3>
+      <p>Drivee’s full vehicle history report is $17 CAD: accident and damage records, odometer readings with a rollback check, the ownership timeline, and theft and brand status. It opens in your browser with a PDF and is emailed to you too.</p>
+      <a href="/report.html">Get the full report →</a>
+    </div>
+
+    <h2 id="faq">Common questions</h2>
+
+    <h3>How do I tell the year of a car from the VIN?</h3>
+    <p>Look at the 10th character. Letters A to Y, skipping I, O, Q, U and Z, and the digits 1 to 9 each stand for a model year, in a cycle that repeats every 30 years. For example, L is 2020, N is 2022 and S is 2025.</p>
+
+    <h3>How do I know if a VIN is from the 1990s or the 2020s?</h3>
+    <p>Check the 7th character. On passenger cars, and on multipurpose vehicles and trucks up to 10,000 lb gross vehicle weight rating, a digit in position 7 means the year code refers to 1980 to 2009, and a letter means 2010 to 2039.</p>
+
+    <h3>What year is a VIN with a T in the 10th position?</h3>
+    <p>T is 2026 on a car or light truck with a letter in position 7, and 1996 if position 7 is a digit.</p>
+
+    <h3>Is the model year the same as the year the car was built?</h3>
+    <p>Not always. A car can be built in the calendar year before its model year. The month and year of manufacture are on the certification label in the driver’s door jamb.</p>
+
+    <h2 id="sources">Sources</h2>
+    <ul>
+      <li><a href="https://www.law.cornell.edu/cfr/text/49/565.15" rel="noopener">49 CFR 565.15, VIN content requirements and model year codes - Cornell LII</a></li>
+      <li><a href="https://www.law.cornell.edu/cfr/text/49/565.13" rel="noopener">49 CFR 565.13, VIN general requirements - Cornell LII</a></li>
+      <li><a href="https://www.law.cornell.edu/cfr/text/49/567.4" rel="noopener">49 CFR 567.4, certification label and date of manufacture - Cornell LII</a></li>
+      <li><a href="https://www.nhtsa.gov/interpretations/nht80-344" rel="noopener">NHTSA interpretation on 17-character VINs from the 1981 model year - NHTSA</a></li>
+    </ul>
+    <p><em>Last checked: December 2026.</em></p>
+
+  </div>
+
+  <div class="related">
+    <h3>Related guides</h3>
+    <div class="related-grid">
+      <a class="related-card" href="/blog/free-vin-check-ontario.html">
+        <div class="kicker">Buying</div>
+        <h4>How to check a used car’s VIN in Ontario for free, and what it won’t tell you</h4>
+      </a>
+      <a class="related-card" href="/blog/used-car-scams-canada-us.html">
+        <div class="kicker">Buying</div>
+        <h4>Used car scams in Canada and the US: curbsiders, VIN cloning, fake deposits</h4>
+      </a>
+    </div>
+  </div>
+
+</article>
+
+<footer class="foot">
+  <p style="margin-bottom: 8px;">Drivee Editorial is independent. Not affiliated with NHTSA, Transport Canada, ServiceOntario, MTO, CARFAX or any vehicle manufacturer. This guide is a research aid, not legal or financial advice - confirm current details with official sources before relying on them.</p>
+  <p><a href="/">Home</a><a href="/blog/">Blog</a><a href="/privacy.html">Privacy</a><a href="mailto:drivee.canada@gmail.com">Contact</a></p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Toronto&#x27;s Most Ticketed Parking Spots (2025) - Drivee</title>
+<meta name="description" content="2,051,175 tickets and $164.7 million in set fines: the Toronto addresses, streets, hours and infractions that drew the most parking tickets in 2025."/>
+<link rel="canonical" href="https://www.drivee.ca/toronto-parking-ticket-hotspots/"/>
+
+<meta property="og:type" content="article"/>
+<meta property="og:site_name" content="Drivee"/>
+<meta property="og:title" content="Where Toronto hands out the most parking tickets: 2025 data"/>
+<meta property="og:description" content="2,051,175 tickets and $164.7 million in set fines: the Toronto addresses, streets, hours and infractions that drew the most parking tickets in 2025."/>
+<meta property="og:url" content="https://www.drivee.ca/toronto-parking-ticket-hotspots/"/>
+<meta property="og:image" content="https://www.drivee.ca/og-image.png"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta property="og:locale" content="en_CA"/>
+<meta property="article:published_time" content="2026-12-13"/>
+<meta property="article:modified_time" content="2026-12-13"/>
+
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=IBM+Plex+Serif:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="/blog/blog.css"/>
+
+<style>
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:8px 0 32px}
+.kpi{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:16px}
+.kpi b{display:block;font-size:24px;font-weight:800;letter-spacing:-.5px;color:var(--ink)}
+.kpi span{display:block;margin-top:4px;font-size:12.5px;line-height:1.35;color:var(--ink3)}
+.findings{margin:0 0 28px 20px;font-family:var(--serif);font-size:18px;line-height:1.55;color:var(--ink2)}
+.findings li{margin-bottom:12px}.findings strong{color:var(--ink)}
+.body td.num,.body th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.body td{font-size:14.5px}.body .muted{color:var(--ink3);font-weight:400;font-size:13px}
+.body .code{font-family:var(--mono);font-size:11.5px}
+.body table.loc{min-width:600px}.body table.loc td:nth-child(5){min-width:170px}.body table.inf{min-width:620px}.body .table-wrap table.prov{min-width:0;max-width:440px}.body table.inf td:nth-child(2){min-width:200px}
+.body caption{caption-side:bottom;text-align:left;font-size:13px;color:var(--ink3);padding-top:8px}
+figure.chart-fig{margin:8px 0 28px;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:16px 14px 10px}
+figure.chart-fig figcaption{font-size:13.5px;color:var(--ink2);margin:0 4px 8px;font-weight:600}
+svg.chart{display:block;width:100%;height:auto}
+svg.chart .bar{fill:#A9BFF5}svg.chart .bar.hi{fill:var(--blue)}
+svg.chart .grid{stroke:var(--line);stroke-width:1}
+svg.chart .lbl{font:600 12px var(--font);fill:var(--ink3)}
+svg.chart .val{font:700 12px var(--font);fill:var(--ink)}
+.cite{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:14px 16px;font-family:var(--mono);font-size:12.5px;line-height:1.6;color:var(--ink2);word-break:break-word}
+@media (max-width:720px){.kpis{grid-template-columns:repeat(2,1fr)}.kpi b{font-size:20px}.findings{font-size:16.5px}svg.chart .lbl{font-size:15px}}
+</style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Where Toronto hands out the most parking tickets: 2025 data",
+      "description": "2,051,175 tickets and $164.7 million in set fines: the Toronto addresses, streets, hours and infractions that drew the most parking tickets in 2025.",
+      "author": {
+        "@type": "Person",
+        "name": "Mike",
+        "worksFor": {
+          "@type": "Organization",
+          "name": "Drivee",
+          "url": "https://www.drivee.ca/"
+        }
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Drivee",
+        "url": "https://www.drivee.ca/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.drivee.ca/og-image.png"
+        }
+      },
+      "datePublished": "2026-12-13",
+      "dateModified": "2026-12-13",
+      "mainEntityOfPage": "https://www.drivee.ca/toronto-parking-ticket-hotspots/",
+      "image": "https://www.drivee.ca/og-image.png",
+      "isBasedOn": "https://open.toronto.ca/dataset/parking-tickets/"
+    },
+    {
+      "@type": "Dataset",
+      "name": "Toronto parking tickets by location, infraction and time, 2025 summary",
+      "description": "Aggregated counts and set fines for 2,051,175 City of Toronto parking tickets dated 2025, with 2024 comparison: top locations, streets, infractions, hour, weekday, month and plate province. Derived from the City of Toronto Parking Tickets open dataset.",
+      "url": "https://www.drivee.ca/toronto-parking-ticket-hotspots/",
+      "creator": {
+        "@type": "Organization",
+        "name": "City of Toronto",
+        "url": "https://www.toronto.ca/"
+      },
+      "license": "https://open.toronto.ca/open-data-licence/",
+      "isBasedOn": "https://open.toronto.ca/dataset/parking-tickets/",
+      "temporalCoverage": "2025-01-01/2025-12-31",
+      "spatialCoverage": {
+        "@type": "Place",
+        "name": "Toronto, Ontario, Canada"
+      },
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "application/zip",
+          "contentUrl": "https://ckan0.cf.opendata.inter.prod-toronto.ca/dataset/8c233bc2-1879-44ff-a0e4-9b69a9032c54/resource/0c4aa89c-ec26-45f7-86a1-eee89e9e3fb1/download/parking-tickets-2025.zip"
+        },
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "application/json",
+          "contentUrl": "https://www.drivee.ca/toronto-parking-ticket-hotspots/data.json"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Drivee",
+          "item": "https://www.drivee.ca/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Toronto parking ticket hotspots",
+          "item": "https://www.drivee.ca/toronto-parking-ticket-hotspots/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Where does Toronto issue the most parking tickets?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In 2025, the single most-ticketed address in the City of Toronto open data was 4700 Keele St (York University's Keele campus), with 31,724 tickets and $2,483,535 in set fines. The busiest street overall was Yonge St, with 54,002 tickets across all its addresses and blocks."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many parking tickets did Toronto issue in 2025?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The City of Toronto parking tickets dataset has 2,051,175 tickets dated 2025, carrying $164.7 million in set fines. That is 4.5% fewer than the 2,147,159 tickets in 2024. The file covers tickets issued, not what was actually paid, and the City leaves out incomplete records."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the most common parking ticket in Toronto?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Parking on private property (code 3), with 387,901 tickets in 2025 and a typical set fine of $75. Next were parking where signs prohibit it (286,967) and parking in a permit-only area without a permit (273,337)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What time of day do most Toronto parking tickets get written?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The busiest hour in 2025 was 12 pm to 1 pm, with 157,398 tickets. Tuesday was the busiest day of the week and Sunday the quietest. About 21% of tickets were written between midnight and 6 am."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script src="/assets/js/dv-analytics.js"></script>
+</head>
+<body>
+
+<nav class="top">
+  <a href="/" class="brand" style="text-decoration:none">Drivee<span class="dot">.</span></a>
+  <div class="links">
+    <a href="/">Home</a>
+    <a href="/blog/">Blog</a>
+    <a href="/#app">Get the app</a>
+  </div>
+  <a href="/#scan" class="cta">Scan your ticket →</a>
+</nav>
+
+<article class="article-wrap">
+
+  <div class="crumbs">
+    <a href="/">Drivee</a><span class="sep">/</span>Parking ticket hotspots
+  </div>
+
+  <h1 class="article-title">Where Toronto hands out the most parking tickets: 2025 data</h1>
+
+  <div class="article-meta">
+    <span class="author">Mike, Drivee Editorial</span>
+    <span class="dot"></span>
+    <span>Updated December 13, 2026</span>
+    <span class="dot"></span>
+    <span>Source: City of Toronto Open Data</span>
+  </div>
+
+  <p class="lead">
+    We counted every one of the 2,051,175 parking tickets in the City of Toronto's open data for 2025, and compared them with 2024. Three things stood out.
+  </p>
+
+  <ol class="findings">
+    <li><strong>One address got 31,724 tickets.</strong> 4700 Keele St, York University&#x27;s Keele campus, had 5.5 times as many as the next spot on the list. That is about 87 a day, and $2,483,535 in set fines.</li><li><strong>Fewer tickets, bigger bill.</strong> Toronto wrote 4.5% fewer tickets in 2025 than in 2024, but total set fines went up 12.8%. The average set fine per ticket rose from $68 to $80, after higher fines that show up in the data from August 1, 2024.</li><li><strong>3 am is busier than 8 am.</strong> 98,680 tickets were written between 3 and 4 am, against 91,971 between 8 and 9 am. About one in 5 tickets in 2025 was written between midnight and 6 am.</li>
+  </ol>
+
+  <div class="kpis"><div class="kpi"><b>2,051,175</b><span>tickets dated 2025</span></div><div class="kpi"><b>$164.7 million</b><span>in set fines</span></div><div class="kpi"><b>5,620</b><span>tickets a day, on average</span></div><div class="kpi"><b>-4.5%</b><span>tickets vs 2024</span></div></div>
+
+  <div class="toc">
+    <h4>On this page</h4>
+    <ol>
+      <li><a href="#locations">The 25 most-ticketed locations</a></li>
+      <li><a href="#streets">The most-ticketed streets</a></li>
+      <li><a href="#infractions">What people get ticketed for</a></li>
+      <li><a href="#when">When tickets get written</a></li>
+      <li><a href="#plates">Out-of-province plates</a></li>
+      <li><a href="#practical">What this means if you park in Toronto</a></li>
+      <li><a href="#faq">Common questions</a></li>
+      <li><a href="#method">Methodology and caveats</a></li>
+      <li><a href="#cite">How to cite this</a></li>
+    </ol>
+  </div>
+
+  <div class="body">
+
+    <h2 id="locations">The 25 most-ticketed locations in Toronto, 2025</h2>
+    <p>Ranked by number of tickets at one address or one block. Tickets written "near", "at" or "opposite" the same address are counted together. Set fines are the amounts printed on the tickets, not what was collected.</p>
+    <div class="table-wrap"><table class="loc"><thead><tr><th class=num scope="col">#</th><th scope="col">Location</th><th class=num scope="col">Tickets</th><th class=num scope="col">Set fines</th><th scope="col">Most common infraction</th><th class=num scope="col">In 2024</th></tr></thead><tbody><tr><td class=num>1</td><td>4700 Keele St</td><td class=num>31,724</td><td class=num>$2,483,535</td><td>Parking on private property <span class="muted">(99%)</span></td><td class=num>35,134</td></tr><tr><td class=num>2</td><td>1750 Finch Ave E</td><td class=num>5,763</td><td class=num>$440,400</td><td>Parking on private property <span class="muted">(100%)</span></td><td class=num>787</td></tr><tr><td class=num>3</td><td>2075 Bayview Ave</td><td class=num>5,178</td><td class=num>$388,525</td><td>Parking on private property <span class="muted">(100%)</span></td><td class=num>4,570</td></tr><tr><td class=num>4</td><td>18 Hendon Ave</td><td class=num>4,590</td><td class=num>$355,125</td><td>Parking on municipal property <span class="muted">(92%)</span></td><td class=num>3,902</td></tr><tr><td class=num>5</td><td>400 Munster Ave</td><td class=num>4,188</td><td class=num>$318,205</td><td>Parking on municipal property <span class="muted">(91%)</span></td><td class=num>3,073</td></tr><tr><td class=num>6</td><td>1 Brimley Rd S</td><td class=num>3,920</td><td class=num>$364,690</td><td>Parking machine not used, no fee paid <span class="muted">(60%)</span></td><td class=num>5,318</td></tr><tr><td class=num>7</td><td>31A Parliament St</td><td class=num>3,837</td><td class=num>$291,975</td><td>Parking on municipal property <span class="muted">(99%)</span></td><td class=num>3,977</td></tr><tr><td class=num>8</td><td>81 Bay St</td><td class=num>3,429</td><td class=num>$673,275</td><td>Stopping in a bike lane <span class="muted">(96%)</span></td><td class=num>498</td></tr><tr><td class=num>9</td><td>2225 Lake Shore Blvd W</td><td class=num>3,203</td><td class=num>$287,245</td><td>Parking contrary to posted conditions <span class="muted">(43%)</span></td><td class=num>1,809</td></tr><tr><td class=num>10</td><td>1675 Lake Shore Blvd E</td><td class=num>3,133</td><td class=num>$271,460</td><td>Parking machine not used, no fee paid <span class="muted">(62%)</span></td><td class=num>3,099</td></tr><tr><td class=num>11</td><td>100 Ethennonnhawahstihnen&#x27; Lane</td><td class=num>3,068</td><td class=num>$222,305</td><td>Parking on a boulevard <span class="muted">(53%)</span></td><td class=num>2,700</td></tr><tr><td class=num>12</td><td>160 Marine Parade Dr</td><td class=num>3,032</td><td class=num>$329,395</td><td>Stopping where signs prohibit it <span class="muted">(84%)</span></td><td class=num>2,626</td></tr><tr><td class=num>13</td><td>15 Marine Parade Dr</td><td class=num>2,974</td><td class=num>$201,165</td><td>Not paying at a pay-and-display machine <span class="muted">(71%)</span></td><td class=num>2,744</td></tr><tr><td class=num>14</td><td>2001 Lake Shore Blvd W</td><td class=num>2,767</td><td class=num>$223,670</td><td>Parking machine not used, no fee paid <span class="muted">(76%)</span></td><td class=num>810</td></tr><tr><td class=num>15</td><td>890 Willowdale Ave</td><td class=num>2,656</td><td class=num>$202,575</td><td>Parking on municipal property <span class="muted">(94%)</span></td><td class=num>2,267</td></tr><tr><td class=num>16</td><td>70 Distillery Lane</td><td class=num>2,542</td><td class=num>$195,200</td><td>Parking on municipal property <span class="muted">(97%)</span></td><td class=num>2,370</td></tr><tr><td class=num>17</td><td>115 Danforth Ave</td><td class=num>2,492</td><td class=num>$180,325</td><td>Not paying at a pay-and-display machine <span class="muted">(52%)</span></td><td class=num>409</td></tr><tr><td class=num>18</td><td>6 Nunavut Rd</td><td class=num>2,380</td><td class=num>$184,125</td><td>Parking on municipal property <span class="muted">(98%)</span></td><td class=num>798</td></tr><tr><td class=num>19</td><td>170 Princes&#x27; Blvd</td><td class=num>2,217</td><td class=num>$166,650</td><td>Parking on municipal property <span class="muted">(99%)</span></td><td class=num>79</td></tr><tr><td class=num>20</td><td>241 Jarvis St</td><td class=num>2,080</td><td class=num>$157,490</td><td>Parking on private property <span class="muted">(100%)</span></td><td class=num>883</td></tr><tr><td class=num>21</td><td>100 Cooperage St</td><td class=num>1,987</td><td class=num>$154,650</td><td>Parking on municipal property <span class="muted">(95%)</span></td><td class=num>1,931</td></tr><tr><td class=num>22</td><td>576 Front St W</td><td class=num>1,955</td><td class=num>$155,435</td><td>Parking on private property <span class="muted">(88%)</span></td><td class=num>1,930</td></tr><tr><td class=num>23</td><td>34 Hanna Ave</td><td class=num>1,912</td><td class=num>$150,880</td><td>Parking machine not used, no fee paid <span class="muted">(82%)</span></td><td class=num>1,179</td></tr><tr><td class=num>24</td><td>50 Charles St E</td><td class=num>1,775</td><td class=num>$211,785</td><td>Stopping where signs prohibit it <span class="muted">(98%)</span></td><td class=num>514</td></tr><tr><td class=num>25</td><td>405 Danforth Ave</td><td class=num>1,753</td><td class=num>$110,500</td><td>Not paying at a pay-and-display machine <span class="muted">(65%)</span></td><td class=num>98</td></tr></tbody></table></div>
+    <p>Together these 25 locations account for 104,555 tickets, or 5.1% of the city total. 4700 Keele St is York University&#x27;s Keele campus; 1750 Finch Ave E is Seneca Polytechnic&#x27;s Newnham campus; 2075 Bayview Ave is Sunnybrook hospital. At 13 of the 25, the main charge is parking on private or municipal property: lots and grounds off the street, not curbside spots.</p>
+    <p>81 Bay St is the odd one out. 96% of its 3,429 tickets were for stopping in a bike lane, with a set fine of $200. That puts it second in the city by set fines, at $673,275.</p>
+    <p>The biggest jumps from 2024 among these 25: 170 Princes&#x27; Blvd, from 79 to 2,217; 405 Danforth Ave, from 98 to 1,753; 1750 Finch Ave E, from 787 to 5,763. Part of a change at one address can come from how officers typed it in each year, so treat single-address changes with some care.</p>
+
+    <h2 id="streets">The most-ticketed streets</h2>
+    <p>Here we add up every address and block on the same street, after removing house numbers and normalizing spellings (for example "Avenue" and "Ave"). Long streets naturally collect more tickets, so read this as where enforcement happens most, not where it is most likely per parked car.</p>
+    <div class="table-wrap"><table><thead><tr><th class=num scope="col">#</th><th scope="col">Street</th><th class=num scope="col">Tickets 2025</th><th class=num scope="col">Set fines</th><th class=num scope="col">Change vs 2024</th></tr></thead><tbody><tr><td class=num>1</td><td>Yonge St</td><td class=num>54,002</td><td class=num>$6,162,370</td><td class=num>-2.0%</td></tr><tr><td class=num>2</td><td>Keele St</td><td class=num>35,579</td><td class=num>$2,840,675</td><td class=num>-9.8%</td></tr><tr><td class=num>3</td><td>Queen St W</td><td class=num>34,109</td><td class=num>$3,857,135</td><td class=num>-18.1%</td></tr><tr><td class=num>4</td><td>Dundas St W</td><td class=num>24,135</td><td class=num>$2,431,805</td><td class=num>-15.2%</td></tr><tr><td class=num>5</td><td>Queen St E</td><td class=num>23,386</td><td class=num>$2,524,085</td><td class=num>+1.1%</td></tr><tr><td class=num>6</td><td>Danforth Ave</td><td class=num>23,347</td><td class=num>$1,629,240</td><td class=num>-26.4%</td></tr><tr><td class=num>7</td><td>College St</td><td class=num>22,424</td><td class=num>$2,409,115</td><td class=num>+4.1%</td></tr><tr><td class=num>8</td><td>St Clair Ave W</td><td class=num>21,382</td><td class=num>$2,221,140</td><td class=num>-15.6%</td></tr><tr><td class=num>9</td><td>King St W</td><td class=num>20,257</td><td class=num>$2,507,565</td><td class=num>+13.3%</td></tr><tr><td class=num>10</td><td>Bloor St W</td><td class=num>18,915</td><td class=num>$1,479,460</td><td class=num>-13.6%</td></tr><tr><td class=num>11</td><td>Lake Shore Blvd W</td><td class=num>16,335</td><td class=num>$1,314,720</td><td class=num>+9.7%</td></tr><tr><td class=num>12</td><td>Ossington Ave</td><td class=num>15,401</td><td class=num>$1,155,170</td><td class=num>-12.6%</td></tr><tr><td class=num>13</td><td>Bayview Ave</td><td class=num>15,111</td><td class=num>$1,150,150</td><td class=num>+7.1%</td></tr><tr><td class=num>14</td><td>Parliament St</td><td class=num>13,299</td><td class=num>$1,036,295</td><td class=num>+4.1%</td></tr><tr><td class=num>15</td><td>Adelaide St W</td><td class=num>12,386</td><td class=num>$1,304,880</td><td class=num>+16.2%</td></tr><tr><td class=num>16</td><td>Bay St</td><td class=num>11,932</td><td class=num>$1,999,320</td><td class=num>+57.5%</td></tr><tr><td class=num>17</td><td>Church St</td><td class=num>11,165</td><td class=num>$1,050,380</td><td class=num>+8.7%</td></tr><tr><td class=num>18</td><td>Richmond St W</td><td class=num>10,921</td><td class=num>$1,195,255</td><td class=num>+16.5%</td></tr><tr><td class=num>19</td><td>Mutual St</td><td class=num>10,340</td><td class=num>$688,990</td><td class=num>-3.9%</td></tr><tr><td class=num>20</td><td>Yorkville Ave</td><td class=num>10,223</td><td class=num>$713,815</td><td class=num>-12.2%</td></tr></tbody></table></div>
+    <p>Yonge St, Keele St, Queen St W lead the list. Yonge St alone had 54,002 tickets and $6,162,370 in set fines.</p>
+
+    <h2 id="infractions">What people get ticketed for</h2>
+    <p>The 15 most common infraction codes in 2025. "Typical set fine" is the amount on most tickets for that code. The last column shows the amounts used in 2024, before and after the August 2024 increase.</p>
+    <div class="table-wrap"><table class="inf"><thead><tr><th class=num scope="col">#</th><th scope="col">Infraction</th><th class=num scope="col">Tickets</th><th class=num scope="col">Typical set fine</th><th class=num scope="col">Total set fines</th><th class=num scope="col">Set fine in 2024</th></tr></thead><tbody><tr><td class=num>1</td><td>Parking on private property<br><span class="muted code">Code 3 - PARK ON PRIVATE PROPERTY</span></td><td class=num>387,901</td><td class=num>$75</td><td class=num>$29,091,375</td><td class=num>$75</td></tr><tr><td class=num>2</td><td>Parking where signs prohibit it<br><span class="muted code">Code 5 - PARK-SIGNED HWY-PROHIBIT DY/TM</span></td><td class=num>286,967</td><td class=num>$65</td><td class=num>$18,652,465</td><td class=num>$50 / $65</td></tr><tr><td class=num>3</td><td>Parking in a permit-only area without a permit<br><span class="muted code">Code 29 - PARK PROHIBITED TIME NO PERMIT</span></td><td class=num>273,337</td><td class=num>$45</td><td class=num>$12,300,165</td><td class=num>$30 / $45</td></tr><tr><td class=num>4</td><td>Not paying at a pay-and-display machine<br><span class="muted code">Code 207 - PARK MACHINE-REQD FEE NOT PAID</span></td><td class=num>270,929</td><td class=num>$50</td><td class=num>$13,546,450</td><td class=num>$30 / $50</td></tr><tr><td class=num>5</td><td>Stopping where signs prohibit it<br><span class="muted code">Code 9 - STOP-SIGNED HWY-PROHIBIT TM/DY</span></td><td class=num>144,105</td><td class=num>$120</td><td class=num>$17,292,120</td><td class=num>$100 / $120</td></tr><tr><td class=num>6</td><td>Parking longer than 3 hours<br><span class="muted code">Code 2 - PARK - LONGER THAN 3 HOURS</span></td><td class=num>139,059</td><td class=num>$40</td><td class=num>$5,562,360</td><td class=num>$30 / $40</td></tr><tr><td class=num>7</td><td>Stopping in a rush-hour route<br><span class="muted code">Code 403 - STOP-SIGNED HIGHWAY-RUSH HOUR</span></td><td class=num>75,710</td><td class=num>$190 <span class="muted">($300 also used)</span></td><td class=num>$16,999,710</td><td class=num>$150 / $190</td></tr><tr><td class=num>8</td><td>Parking machine not used, no fee paid<br><span class="muted code">Code 312 - PARKING MACH-NOT USED/NO FEE</span></td><td class=num>63,705</td><td class=num>$75</td><td class=num>$4,777,875</td><td class=num>$75</td></tr><tr><td class=num>9</td><td>Standing where signs prohibit it<br><span class="muted code">Code 8 - STAND VEH -PROHIBIT TIME/DAY</span></td><td class=num>61,154</td><td class=num>$120</td><td class=num>$7,338,480</td><td class=num>$100 / $120</td></tr><tr><td class=num>10</td><td>Parking on municipal property<br><span class="muted code">Code 4 - PARK ON MUNICIPAL PROPERTY</span></td><td class=num>47,810</td><td class=num>$75</td><td class=num>$3,584,850</td><td class=num>$75</td></tr><tr><td class=num>11</td><td>Parking past the permitted time<br><span class="muted code">Code 6 - PARK-SIGNED HWY-EXC PERMT TIME</span></td><td class=num>40,185</td><td class=num>$50</td><td class=num>$2,009,100</td><td class=num>$40 / $50</td></tr><tr><td class=num>12</td><td>Parking within 3 m of a fire hydrant<br><span class="muted code">Code 15 - PARK-WITHIN 3M OF FIRE HYDRANT</span></td><td class=num>28,941</td><td class=num>$125</td><td class=num>$3,617,625</td><td class=num>$100 / $125</td></tr><tr><td class=num>13</td><td>Overnight winter parking in North York<br><span class="muted code">Code 28 - PARK-N YORK 2AM-6AM DEC1-MAR31</span></td><td class=num>27,003</td><td class=num>$50</td><td class=num>$1,350,150</td><td class=num>$40 / $50</td></tr><tr><td class=num>14</td><td>Commercial loading zone, not loading<br><span class="muted code">Code 415 - PARK COMMERC LOAD ZONE NOT LDG</span></td><td class=num>21,592</td><td class=num>$50</td><td class=num>$1,079,600</td><td class=num>$40 / $50</td></tr><tr><td class=num>15</td><td>Parking in a fire route<br><span class="muted code">Code 347 - PARK IN A FIRE ROUTE</span></td><td class=num>15,691</td><td class=num>$250</td><td class=num>$3,922,750</td><td class=num>$250</td></tr></tbody></table></div>
+    <p>The top 15 codes cover 91.9% of all tickets. Several everyday fines went up in August 2024: in the data, the set fine for an unpaid pay-and-display machine went from $30 to $50, and for parking in a permit area without a permit from $30 to $45.</p>
+
+    <h2 id="when">When tickets get written</h2>
+    <figure class="chart-fig">
+      <figcaption>Tickets by hour of day, 2025</figcaption>
+      <svg class="chart" viewBox="0 0 720 260" role="img" aria-labelledby="tickets-by-hour-of-day-2025-t tickets-by-hour-of-day-2025-d" preserveAspectRatio="xMidYMid meet"><title id="tickets-by-hour-of-day-2025-t">Tickets by hour of day, 2025</title><desc id="tickets-by-hour-of-day-2025-d">Bar chart of 2025 Toronto parking tickets by hour. Peak at 12 pm with 157,398 tickets; low at 11 pm with 17,209.</desc><line x1="8" x2="712" y1="124.0" y2="124.0" class="grid"/><line x1="8" x2="712" y1="22.0" y2="22.0" class="grid"/><rect class="bar" x="12.1" y="137.5" width="21.1" height="88.5" rx="2"><title>12 am: 68,302 tickets</title></rect><text class="lbl" x="22.7" y="248" text-anchor="middle">12 am</text><rect class="bar" x="41.4" y="137.1" width="21.1" height="88.9" rx="2"><title>1 am: 68,582 tickets</title></rect><rect class="bar" x="70.8" y="112.1" width="21.1" height="113.9" rx="2"><title>2 am: 87,914 tickets</title></rect><rect class="bar" x="100.1" y="98.1" width="21.1" height="127.9" rx="2"><title>3 am: 98,680 tickets</title></rect><text class="lbl" x="110.7" y="248" text-anchor="middle">3 am</text><rect class="bar" x="129.4" y="123.2" width="21.1" height="102.8" rx="2"><title>4 am: 79,320 tickets</title></rect><rect class="bar" x="158.8" y="200.3" width="21.1" height="25.7" rx="2"><title>5 am: 19,832 tickets</title></rect><rect class="bar" x="188.1" y="183.7" width="21.1" height="42.3" rx="2"><title>6 am: 32,653 tickets</title></rect><text class="lbl" x="198.7" y="248" text-anchor="middle">6 am</text><rect class="bar" x="217.4" y="153.4" width="21.1" height="72.6" rx="2"><title>7 am: 55,998 tickets</title></rect><rect class="bar" x="246.8" y="106.8" width="21.1" height="119.2" rx="2"><title>8 am: 91,971 tickets</title></rect><rect class="bar" x="276.1" y="51.3" width="21.1" height="174.7" rx="2"><title>9 am: 134,826 tickets</title></rect><text class="lbl" x="286.7" y="248" text-anchor="middle">9 am</text><rect class="bar" x="305.4" y="65.6" width="21.1" height="160.4" rx="2"><title>10 am: 123,741 tickets</title></rect><rect class="bar" x="334.8" y="26.7" width="21.1" height="199.3" rx="2"><title>11 am: 153,776 tickets</title></rect><rect class="bar hi" x="364.1" y="22.0" width="21.1" height="204.0" rx="2"><title>12 pm: 157,398 tickets</title></rect><text class="val" x="374.7" y="16.0" text-anchor="middle">157,398</text><text class="lbl" x="374.7" y="248" text-anchor="middle">12 pm</text><rect class="bar" x="393.4" y="44.4" width="21.1" height="181.6" rx="2"><title>1 pm: 140,095 tickets</title></rect><rect class="bar" x="422.8" y="91.6" width="21.1" height="134.4" rx="2"><title>2 pm: 103,711 tickets</title></rect><rect class="bar" x="452.1" y="90.7" width="21.1" height="135.3" rx="2"><title>3 pm: 104,395 tickets</title></rect><text class="lbl" x="462.7" y="248" text-anchor="middle">3 pm</text><rect class="bar" x="481.4" y="83.4" width="21.1" height="142.6" rx="2"><title>4 pm: 110,014 tickets</title></rect><rect class="bar" x="510.8" y="113.9" width="21.1" height="112.1" rx="2"><title>5 pm: 86,507 tickets</title></rect><rect class="bar" x="540.1" y="125.2" width="21.1" height="100.8" rx="2"><title>6 pm: 77,791 tickets</title></rect><text class="lbl" x="550.7" y="248" text-anchor="middle">6 pm</text><rect class="bar" x="569.4" y="118.0" width="21.1" height="108.0" rx="2"><title>7 pm: 83,296 tickets</title></rect><rect class="bar" x="598.8" y="131.7" width="21.1" height="94.3" rx="2"><title>8 pm: 72,777 tickets</title></rect><rect class="bar" x="628.1" y="157.6" width="21.1" height="68.4" rx="2"><title>9 pm: 52,754 tickets</title></rect><text class="lbl" x="638.7" y="248" text-anchor="middle">9 pm</text><rect class="bar" x="657.4" y="188.1" width="21.1" height="37.9" rx="2"><title>10 pm: 29,211 tickets</title></rect><rect class="bar" x="686.8" y="203.7" width="21.1" height="22.3" rx="2"><title>11 pm: 17,209 tickets</title></rect></svg>
+    </figure>
+    <p>The busiest hour was 12 pm to 1 pm, with 157,398 tickets. The quietest was 11 pm to 12 am. Enforcement never really stops: 422,630 tickets (20.6%) were written between midnight and 6 am. The most common overnight charges were parking on private property (125,980); parking in a permit-only area without a permit (123,497); parking longer than 3 hours (88,071).</p>
+    <figure class="chart-fig">
+      <figcaption>Tickets by day of week, 2025</figcaption>
+      <svg class="chart" viewBox="0 0 720 260" role="img" aria-labelledby="tickets-by-day-of-week-2025-t tickets-by-day-of-week-2025-d" preserveAspectRatio="xMidYMid meet"><title id="tickets-by-day-of-week-2025-t">Tickets by day of week, 2025</title><desc id="tickets-by-day-of-week-2025-d">Bar chart by weekday. Most tickets on Tuesday (335,884), fewest on Sunday (193,888).</desc><line x1="8" x2="712" y1="124.0" y2="124.0" class="grid"/><line x1="8" x2="712" y1="22.0" y2="22.0" class="grid"/><rect class="bar" x="22.1" y="40.5" width="72.4" height="185.5" rx="2"><title>Mon: 305,368 tickets</title></rect><text class="lbl" x="58.3" y="248" text-anchor="middle">Mon</text><rect class="bar hi" x="122.7" y="22.0" width="72.4" height="204.0" rx="2"><title>Tue: 335,884 tickets</title></rect><text class="val" x="158.9" y="16.0" text-anchor="middle">335,884</text><text class="lbl" x="158.9" y="248" text-anchor="middle">Tue</text><rect class="bar" x="223.2" y="23.7" width="72.4" height="202.3" rx="2"><title>Wed: 333,091 tickets</title></rect><text class="lbl" x="259.4" y="248" text-anchor="middle">Wed</text><rect class="bar" x="323.8" y="36.6" width="72.4" height="189.4" rx="2"><title>Thu: 311,815 tickets</title></rect><text class="lbl" x="360.0" y="248" text-anchor="middle">Thu</text><rect class="bar" x="424.4" y="27.1" width="72.4" height="198.9" rx="2"><title>Fri: 327,514 tickets</title></rect><text class="lbl" x="460.6" y="248" text-anchor="middle">Fri</text><rect class="bar" x="524.9" y="78.0" width="72.4" height="148.0" rx="2"><title>Sat: 243,615 tickets</title></rect><text class="lbl" x="561.1" y="248" text-anchor="middle">Sat</text><rect class="bar hi" x="625.5" y="108.2" width="72.4" height="117.8" rx="2"><title>Sun: 193,888 tickets</title></rect><text class="val" x="661.7" y="102.2" text-anchor="middle">193,888</text><text class="lbl" x="661.7" y="248" text-anchor="middle">Sun</text></svg>
+    </figure>
+    <p>Tuesday was the busiest day (335,884 tickets) and Sunday the quietest (193,888).</p>
+    <figure class="chart-fig">
+      <figcaption>Tickets by month, 2025</figcaption>
+      <svg class="chart" viewBox="0 0 720 260" role="img" aria-labelledby="tickets-by-month-2025-t tickets-by-month-2025-d" preserveAspectRatio="xMidYMid meet"><title id="tickets-by-month-2025-t">Tickets by month, 2025</title><desc id="tickets-by-month-2025-d">Bar chart by month. Most tickets in October (187,403), fewest in February (138,615).</desc><line x1="8" x2="712" y1="124.0" y2="124.0" class="grid"/><line x1="8" x2="712" y1="22.0" y2="22.0" class="grid"/><rect class="bar" x="16.2" y="45.6" width="42.2" height="180.4" rx="2"><title>Jan: 165,719 tickets</title></rect><text class="lbl" x="37.3" y="248" text-anchor="middle">Jan</text><rect class="bar hi" x="74.9" y="75.1" width="42.2" height="150.9" rx="2"><title>Feb: 138,615 tickets</title></rect><text class="val" x="96.0" y="69.1" text-anchor="middle">138,615</text><text class="lbl" x="96.0" y="248" text-anchor="middle">Feb</text><rect class="bar" x="133.5" y="30.7" width="42.2" height="195.3" rx="2"><title>Mar: 179,429 tickets</title></rect><text class="lbl" x="154.7" y="248" text-anchor="middle">Mar</text><rect class="bar" x="192.2" y="36.1" width="42.2" height="189.9" rx="2"><title>Apr: 174,447 tickets</title></rect><text class="lbl" x="213.3" y="248" text-anchor="middle">Apr</text><rect class="bar" x="250.9" y="28.4" width="42.2" height="197.6" rx="2"><title>May: 181,556 tickets</title></rect><text class="lbl" x="272.0" y="248" text-anchor="middle">May</text><rect class="bar" x="309.5" y="42.1" width="42.2" height="183.9" rx="2"><title>Jun: 168,956 tickets</title></rect><text class="lbl" x="330.7" y="248" text-anchor="middle">Jun</text><rect class="bar" x="368.2" y="48.7" width="42.2" height="177.3" rx="2"><title>Jul: 162,878 tickets</title></rect><text class="lbl" x="389.3" y="248" text-anchor="middle">Jul</text><rect class="bar" x="426.9" y="48.4" width="42.2" height="177.6" rx="2"><title>Aug: 163,124 tickets</title></rect><text class="lbl" x="448.0" y="248" text-anchor="middle">Aug</text><rect class="bar" x="485.5" y="28.0" width="42.2" height="198.0" rx="2"><title>Sep: 181,879 tickets</title></rect><text class="lbl" x="506.7" y="248" text-anchor="middle">Sep</text><rect class="bar hi" x="544.2" y="22.0" width="42.2" height="204.0" rx="2"><title>Oct: 187,403 tickets</title></rect><text class="val" x="565.3" y="16.0" text-anchor="middle">187,403</text><text class="lbl" x="565.3" y="248" text-anchor="middle">Oct</text><rect class="bar" x="602.9" y="33.9" width="42.2" height="192.1" rx="2"><title>Nov: 176,469 tickets</title></rect><text class="lbl" x="624.0" y="248" text-anchor="middle">Nov</text><rect class="bar" x="661.5" y="40.2" width="42.2" height="185.8" rx="2"><title>Dec: 170,700 tickets</title></rect><text class="lbl" x="682.7" y="248" text-anchor="middle">Dec</text></svg>
+    </figure>
+    <p>October had the most tickets (187,403) and February the fewest (138,615). February is also the shortest month.</p>
+
+    <h2 id="plates">Out-of-province plates</h2>
+    <p>1,968,056 tickets (95.9%) went to Ontario plates. The other 83,119 (4.1%) went to plates from elsewhere: 51,530 from other provinces and territories and 31,589 from the US or other codes. The most common were Quebec (32,963), Arizona (9,502), Alberta (5,433), New York (5,391).</p>
+    <div class="table-wrap"><table class="prov"><thead><tr><th class=num scope="col">#</th><th scope="col">Plate from</th><th class=num scope="col">Tickets</th></tr></thead><tbody><tr><td class=num>1</td><td>Quebec</td><td class=num>32,963</td></tr><tr><td class=num>2</td><td>Arizona</td><td class=num>9,502</td></tr><tr><td class=num>3</td><td>Alberta</td><td class=num>5,433</td></tr><tr><td class=num>4</td><td>New York</td><td class=num>5,391</td></tr><tr><td class=num>5</td><td>British Columbia</td><td class=num>4,185</td></tr><tr><td class=num>6</td><td>Nova Scotia</td><td class=num>3,087</td></tr><tr><td class=num>7</td><td>Michigan</td><td class=num>2,178</td></tr><tr><td class=num>8</td><td>Manitoba</td><td class=num>2,105</td></tr><tr><td class=num>9</td><td>New Brunswick</td><td class=num>1,655</td></tr><tr><td class=num>10</td><td>Ohio</td><td class=num>1,452</td></tr></tbody></table></div>
+    <p>The dataset does not say why a plate is out of province, so we can't tell visitors from rental or fleet vehicles. The City also notes that some tickets on out-of-province vehicles are missing from the file because the record was incomplete, so the real share is likely a bit higher.</p>
+
+    <h2 id="practical">What this means if you park in Toronto</h2>
+    <ul>
+      <li><strong>Private lots are where the volume is.</strong> The biggest single source of tickets is parking on private property, and the top of the location list is a university, a college and a hospital. Read the lot's own signs and pay at its machine or app, even if the street outside is free.</li>
+      <li><strong>The machine is the second trap.</strong> Unpaid or unused pay-and-display machines produced 334,634 tickets in 2025. Keep the receipt or the app confirmation. It is your best evidence if you dispute.</li>
+      <li><strong>Permit streets are enforced at night.</strong> Parking in a permit area without a permit is one of the top codes, and 123,497 of those tickets were written between midnight and 6 am. If a sign mentions permits, assume it applies overnight. Our <a href="/parking-signs/">guide to Toronto parking signs</a> explains each one.</li>
+      <li><strong>Rush-hour routes are expensive.</strong> Stopping on a signed rush-hour route had a set fine of $190 or $300 in 2025, one of the highest on the list.</li>
+      <li><strong>You can dispute.</strong> A ticket is an allegation, and errors in the location, time or plate happen. Here is <a href="/blog/how-to-dispute-parking-ticket-toronto.html">how to dispute a parking ticket in Toronto</a>. If you decide to pay, pay on time: see <a href="/blog/toronto-parking-ticket-late-fees.html">what late fees add to a Toronto ticket</a>.</li>
+    </ul>
+
+    <div class="scan-cta">
+      <div class="scan-cta-txt">
+        <h3>Got the ticket in front of you?</h3>
+        <p>Snap a photo. Drivee reads it in seconds and tells you if it’s worth fighting, how many days you have left, and who can take it for a free case review. No signup.</p>
+      </div>
+      <a class="scan-cta-btn" href="/#scan">Check my ticket - free</a>
+    </div>
+
+    <h2 id="faq">Common questions</h2>
+    <h3>Where does Toronto issue the most parking tickets?</h3><p>In 2025, the single most-ticketed address in the City of Toronto open data was 4700 Keele St (York University&#x27;s Keele campus), with 31,724 tickets and $2,483,535 in set fines. The busiest street overall was Yonge St, with 54,002 tickets across all its addresses and blocks.</p><h3>How many parking tickets did Toronto issue in 2025?</h3><p>The City of Toronto parking tickets dataset has 2,051,175 tickets dated 2025, carrying $164.7 million in set fines. That is 4.5% fewer than the 2,147,159 tickets in 2024. The file covers tickets issued, not what was actually paid, and the City leaves out incomplete records.</p><h3>What is the most common parking ticket in Toronto?</h3><p>Parking on private property (code 3), with 387,901 tickets in 2025 and a typical set fine of $75. Next were parking where signs prohibit it (286,967) and parking in a permit-only area without a permit (273,337).</p><h3>What time of day do most Toronto parking tickets get written?</h3><p>The busiest hour in 2025 was 12 pm to 1 pm, with 157,398 tickets. Tuesday was the busiest day of the week and Sunday the quietest. About 21% of tickets were written between midnight and 6 am.</p>
+
+    <h2 id="method">Methodology and caveats</h2>
+    <p><strong>Source.</strong> City of Toronto Open Data, <a href="https://open.toronto.ca/dataset/parking-tickets/" rel="noopener">Parking Tickets</a> (Revenue Services), files <a href="https://ckan0.cf.opendata.inter.prod-toronto.ca/dataset/8c233bc2-1879-44ff-a0e4-9b69a9032c54/resource/0c4aa89c-ec26-45f7-86a1-eee89e9e3fb1/download/parking-tickets-2025.zip" rel="noopener">parking-tickets-2025</a> and <a href="https://ckan0.cf.opendata.inter.prod-toronto.ca/dataset/8c233bc2-1879-44ff-a0e4-9b69a9032c54/resource/3263cbd6-39f8-46c9-8ca6-bd8ffc730157/download/parking-tickets-2024.zip" rel="noopener">parking-tickets-2024</a>. The 2025 file was last refreshed on the portal on May 13, 2026. Data processed December 13, 2026.</p>
+    <p><strong>Rows.</strong> 2,051,175 ticket records for 2025 and 2,147,159 for 2024. Every record was counted; no sampling.</p>
+    <p><strong>Cleaning.</strong></p>
+    <ul>
+      <li>Locations were upper-cased, punctuation removed and spacing collapsed. Street types and directions were standardized (Street to St, Avenue to Ave, Boulevard to Blvd, East to E, and so on). A house number stuck to the street name, like "4700KEELE ST", was split.</li>
+      <li>The location prefix (NR = near, AT = at, OPP = opposite, R/O = rear of, or a side of the street) was ignored, so all tickets tied to one address count together.</li>
+      <li>Tickets recorded as a block ("east side of Nursewood Rd, south of Queen St E") are ranked as that block. Tickets with only a street name and no number or cross street count toward the street totals but not the location ranking. 252 records had no usable location and were left out of the location and street tables only.</li>
+      <li>For streets, house numbers and ranges were removed and the rest of the address kept as the street name.</li>
+      <li>Hours come from the time of infraction (422 records had no time). Days of the week come from the date of infraction.</li>
+      <li>Plate code "PQ" (an older code for Quebec) was merged with "QC".</li>
+    </ul>
+    <p><strong>Caveats.</strong></p>
+    <ul>
+      <li>This is tickets issued, with the set fine printed on them. It does not show which tickets were paid, cancelled, reduced or won in a dispute, and it does not include late fees.</li>
+      <li>The City says the file contains complete records only. Incomplete records, for example some out-of-province registrations or tickets paid before data entry, are left out. The City describes that volume as low.</li>
+      <li>Addresses are typed by officers. Spelling variants we could not safely merge are counted separately, so counts per address and per street are, if anything, slightly low.</li>
+      <li>The City says tickets are issued by Toronto Police Service personnel and by people the police certify and authorize to issue them. That is how tickets written on private property end up in the file.</li>
+      <li>The City's dataset description says roughly 2.8 million tickets a year; the 2025 file has 2,051,175. We report what is in the file.</li>
+    </ul>
+    <p>The summary numbers on this page are in <a href="/toronto-parking-ticket-hotspots/data.json">data.json</a>. The script that downloads and aggregates the data is <code>tools/build-ticket-hotspots.py</code> in our site repository and uses only the Python standard library.</p>
+    <p><em>Contains information licensed under the <a href="https://open.toronto.ca/open-data-licence/" rel="noopener license">Open Government Licence - Toronto</a>.</em> Drivee is not affiliated with the City of Toronto or the Toronto Police Service.</p>
+
+    <h2 id="cite">How to cite this</h2>
+    <div class="cite">Drivee, "Where Toronto hands out the most parking tickets: 2025 data", December 13, 2026. https://www.drivee.ca/toronto-parking-ticket-hotspots/<br>Data: City of Toronto Open Data, Parking Tickets, Open Government Licence - Toronto.</div>
+    <p>You are welcome to use these figures and charts with a link to this page.</p>
+
+  </div>
+
+  <div class="related">
+    <h3>Related guides</h3>
+    <div class="related-grid">
+      <a class="related-card" href="/blog/how-to-dispute-parking-ticket-toronto.html">
+        <div class="kicker">Tickets</div>
+        <h4>How to dispute a parking ticket in Toronto</h4>
+      </a>
+      <a class="related-card" href="/parking-signs/">
+        <div class="kicker">Signs</div>
+        <h4>Toronto parking signs, explained</h4>
+      </a>
+    </div>
+  </div>
+
+</article>
+
+<footer class="foot">
+  <p style="margin-bottom: 8px;">Drivee Editorial is independent. Not affiliated with the City of Toronto or the Toronto Police Service. Figures come from the City of Toronto open data and describe tickets issued, not legal advice about any single ticket.</p>
+  <p><a href="/">Home</a><a href="/blog/">Blog</a><a href="/privacy.html">Privacy</a><a href="mailto:drivee.canada@gmail.com">Contact</a></p>
+</footer>
+
+</body>
+</html>
