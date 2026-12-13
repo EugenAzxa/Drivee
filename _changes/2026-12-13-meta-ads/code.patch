@@ -1,0 +1,317 @@
+diff --git a/api/stripe-webhook.js b/api/stripe-webhook.js
+index bf3464c..a641895 100644
+--- a/api/stripe-webhook.js
++++ b/api/stripe-webhook.js
+@@ -23,7 +23,8 @@
+ // Env: STRIPE_WEBHOOK_SECRET (required), RESEND_API_KEY (required),
+ //      STRIPE_SECRET_KEY (required to tell Drivee refunds/declines from other businesses on the account),
+ //      ORDER_ALERT_EMAIL (optional, comma-separated; defaults to drivee.canada@gmail.com,69apha@gmail.com),
+-//      TELEGRAM_BOT_TOKEN + TELEGRAM_CHAT_ID (optional).
++//      TELEGRAM_BOT_TOKEN + TELEGRAM_CHAT_ID (optional),
++//      META_PIXEL_ID + META_CAPI_ACCESS_TOKEN (optional, server-side Meta Purchase).
+ 
+ var crypto = require('crypto');
+ var vinCore = require('../lib/vin-core');
+@@ -237,6 +238,56 @@ async function logEvent(event, o) {
+   } catch (e) {}
+ }
+ 
++// Server-side Meta "Purchase" (Conversions API). Uses the Stripe session id as
++// event_id, the same id the browser pixel sends from vin-report.html, so Meta
++// counts the sale once. Only called for paid Drivee sessions (isDriveeEvent ran
++// first). Never throws and gives up after 4s, so it can't trigger Stripe retries
++// or hold up the buyer emails. Env: META_PIXEL_ID, META_CAPI_ACCESS_TOKEN,
++// META_TEST_EVENT_CODE (optional, only while testing in Events Manager).
++async function sendMetaCapiPurchase(session, o) {
++  var pixel = String(process.env.META_PIXEL_ID || '').trim();
++  var token = String(process.env.META_CAPI_ACCESS_TOKEN || '').trim();
++  var testCode = String(process.env.META_TEST_EVENT_CODE || '').trim();
++  if (!pixel || !token) return;
++  if (!o.livemode && !testCode) return; // same rule as the browser pixel: live payments only
++  try {
++    var meta = session.metadata || {};
++    var userData = {};
++    var email = String(o.email || '').trim().toLowerCase();
++    if (email) userData.em = [crypto.createHash('sha256').update(email).digest('hex')];
++    if (meta.meta_fbc) userData.fbc = meta.meta_fbc;
++    if (meta.meta_fbp) userData.fbp = meta.meta_fbp;
++    if (meta.meta_ip) userData.client_ip_address = meta.meta_ip;
++    if (meta.meta_ua) userData.client_user_agent = meta.meta_ua;
++    var body = {
++      data: [{
++        event_name: 'Purchase',
++        event_time: Math.floor(Date.now() / 1000),
++        event_id: o.sessionId,
++        action_source: 'website',
++        event_source_url: /^https:\/\//.test(meta.meta_source_url || '') ? meta.meta_source_url : SITE_ORIGIN + '/report.html',
++        user_data: userData,
++        custom_data: {
++          value: o.amountCad || 0,
++          currency: String(session.currency || 'cad').toUpperCase(),
++          content_ids: [['single', 'pack3', 'pack10'].indexOf(o.plan) >= 0 ? o.plan : 'single'],
++          content_type: 'product'
++        }
++      }]
++    };
++    if (testCode) body.test_event_code = testCode;
++    var r = await fetch('https://graph.facebook.com/v21.0/' + encodeURIComponent(pixel) + '/events?access_token=' + encodeURIComponent(token), {
++      method: 'POST',
++      headers: { 'Content-Type': 'application/json' },
++      body: JSON.stringify(body),
++      signal: AbortSignal.timeout(4000)
++    });
++    console.log('[stripe-webhook] meta capi purchase', r.status);
++  } catch (e) {
++    console.log('[stripe-webhook] meta capi failed', e && e.name);
++  }
++}
++
+ function row(k, v) {
+   return '<tr><td style="padding:6px 12px 6px 0;color:#667;white-space:nowrap;vertical-align:top">' + esc(k) + '</td><td style="padding:6px 0;color:#0E1B3D;font-weight:600">' + v + '</td></tr>';
+ }
+@@ -375,6 +426,7 @@ async function handle(evt) {
+       } catch (e) { console.log('[stripe-webhook] buyer email failed', e.message); }
+     }
+     await logEvent('report_paid', o);
++    await sendMetaCapiPurchase(obj, o);
+     await telegram('PAID ' + o.amount + '\n' + o.planLabel + '\nVIN ' + (o.vin || 'MISSING') + '\n' + (o.email || 'no email') + (recordedOrder.packCode ? '\nPack: ' + recordedOrder.packCode : '') + '\n' + o.created);
+     return {
+       orderNumber: recordedOrder.orderNumber,
+diff --git a/assets/js/dv-analytics.js b/assets/js/dv-analytics.js
+index 4baff21..d82fd87 100644
+--- a/assets/js/dv-analytics.js
++++ b/assets/js/dv-analytics.js
+@@ -7,18 +7,25 @@
+  *   GA4_ID              GA4 → Admin → Data streams → web stream → Measurement ID (G-XXXXXXXXXX)
+  *   ADS_ID              Google Ads → Goals → Conversions → tag setup → Conversion ID (AW-XXXXXXXXXX)
+  *   ADS_PURCHASE_LABEL  the same screen, the part after the slash in send_to 'AW-XXXX/<label>'
++ *   META_PIXEL_ID       Meta Events Manager → dataset "drivee.ca website" → Dataset ID
++ *                       (set to '' to switch every Meta call off)
+  *
+  * Exposes:
+  *   dvGa(event, meta)        forward an internal dvTrack event to GA4 / Ads
+  *   dvAds.purchase({...})    fire the purchase conversion once per Stripe session
+  *   dvAds.clickIds()         {gclid, gbraid, wbraid} saved from the ad click (90 days)
++ *   dvAds.metaIds()          {fbc, fbp, sourceUrl} for the server-side Meta purchase event
+  */
+ (function () {
+   var GA4_ID = 'G-JSWWRDD7SN';
+   var ADS_ID = 'AW-18597006360';
+   var ADS_PURCHASE_LABEL = '-4bBCKaCgcAdEJiY36NF';
++  var META_PIXEL_ID = '2936583686712341';
+ 
+-  var CLICK_KEYS = ['gclid', 'gbraid', 'wbraid'];
++  // Never load ad pixels on the private admin page.
++  if (/\/vin-admin(\.html)?$/.test(location.pathname)) { GA4_ID = ''; ADS_ID = ''; META_PIXEL_ID = ''; }
++
++  var CLICK_KEYS = ['gclid', 'gbraid', 'wbraid', 'fbclid'];
+   var CLICK_TTL_MS = 90 * 24 * 60 * 60 * 1000;
+ 
+   function store(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+@@ -29,13 +36,13 @@
+     var q = new URLSearchParams(location.search);
+     CLICK_KEYS.forEach(function (k) {
+       var v = q.get(k);
+-      if (v && /^[A-Za-z0-9_\-]{10,200}$/.test(v)) store('dv_' + k, JSON.stringify({ v: v, t: Date.now() }));
++      if (v && /^[A-Za-z0-9_\-]{10,500}$/.test(v)) store('dv_' + k, JSON.stringify({ v: v, t: Date.now() }));
+     });
+   } catch (e) {}
+ 
+   function clickIds() {
+     var out = {};
+-    CLICK_KEYS.forEach(function (k) {
++    ['gclid', 'gbraid', 'wbraid'].forEach(function (k) {
+       try {
+         var o = JSON.parse(load('dv_' + k) || 'null');
+         if (o && o.v && Date.now() - o.t < CLICK_TTL_MS) out[k] = o.v;
+@@ -58,24 +65,75 @@
+     if (ADS_ID) gtag('config', ADS_ID);
+   }
+ 
++  // ── Meta (Facebook / Instagram) pixel ──
++  var metaOn = !!META_PIXEL_ID;
++  if (metaOn && !window.fbq) {
++    /* Meta pixel base code (fbevents.js), loaded once */
++    (function (f, b, e, v, n, t, s2) {
++      n = f.fbq = function () { n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments); };
++      if (!f._fbq) f._fbq = n;
++      n.push = n; n.loaded = true; n.version = '2.0'; n.queue = [];
++      t = b.createElement(e); t.async = true; t.src = v;
++      s2 = b.getElementsByTagName(e)[0]; s2.parentNode.insertBefore(t, s2);
++    })(window, document, 'script', 'https://connect.facebook.net/en_US/fbevents.js');
++    fbq('init', META_PIXEL_ID);
++    fbq('track', 'PageView');
++    if (/\/report(\.html)?$/.test(location.pathname)) {
++      fbq('track', 'ViewContent', { content_name: 'Drivee VIN Report', content_type: 'product' });
++    }
++  }
++  function meta(name, params, opts) {
++    if (!metaOn || typeof window.fbq !== 'function') return;
++    try { opts ? fbq('track', name, params || {}, opts) : fbq('track', name, params || {}); } catch (e) {}
++  }
++
++  var TIER_CAD = { single: 17, pack3: 39, pack10: 99 };
++
++  function cookie(name) {
++    var m = document.cookie.match(new RegExp('(?:^|; )' + name + '=([^;]*)'));
++    return m ? decodeURIComponent(m[1]) : '';
++  }
++  function metaIds() {
++    var out = { sourceUrl: location.href.slice(0, 450) };
++    var fbp = cookie('_fbp'), fbc = cookie('_fbc');
++    if (!fbc) {
++      try {
++        var o = JSON.parse(load('dv_fbclid') || 'null');
++        if (o && o.v && Date.now() - o.t < CLICK_TTL_MS) fbc = 'fb.1.' + o.t + '.' + o.v;
++      } catch (e) {}
++    }
++    if (/^fb\.\d\.\d+\.[A-Za-z0-9_\-.]+$/.test(fbp)) out.fbp = fbp.slice(0, 250);
++    if (/^fb\.\d\.\d+\.[A-Za-z0-9_\-.]+$/.test(fbc)) out.fbc = fbc.slice(0, 500);
++    return out;
++  }
++
+   // Internal event names → GA4 names. Anything not listed is sent as-is.
+   var GA_NAMES = { report_buy_click: 'begin_checkout' };
+   var SKIP = { page_view: 1, app_open: 1 }; // GA4 counts page views itself
+ 
+-  window.dvGa = function (event, meta) {
+-    if (!enabled || !event || SKIP[event]) return;
++  window.dvGa = function (event, detail) {
++    if (!event || SKIP[event]) return;
++    if (event === 'vin_check') meta('Search', { content_category: 'vin_lookup' });
++    if (event === 'report_buy_click') {
++      var tier = String(detail || '').split(' ')[0];
++      var p = { currency: 'CAD', content_type: 'product' };
++      if (TIER_CAD[tier]) { p.value = TIER_CAD[tier]; p.content_ids = [tier]; }
++      meta('InitiateCheckout', p);
++    }
++    if (!enabled) return;
+     try {
+       var params = {};
+-      if (meta) params.detail = String(meta).slice(0, 100);
++      if (detail) params.detail = String(detail).slice(0, 100);
+       gtag('event', GA_NAMES[event] || event, params);
+     } catch (e) {}
+   };
+ 
+   window.dvAds = {
+     clickIds: clickIds,
++    metaIds: metaIds,
+     // o: { sessionId, value, currency, tierId }
+     purchase: function (o) {
+-      if (!enabled || !o || !o.sessionId) return;
++      if (!(enabled || metaOn) || !o || !o.sessionId) return;
+       var key = 'dv_conv_' + o.sessionId;
+       if (load(key)) return; // already reported from this browser
+       store(key, '1');
+@@ -100,6 +158,13 @@
+           });
+         }
+       } catch (e) {}
++      // Same event_id as the server-side Purchase in api/stripe-webhook.js → Meta counts it once.
++      meta('Purchase', {
++        value: value,
++        currency: currency,
++        content_ids: [o.tierId || 'single'],
++        content_type: 'product'
++      }, { eventID: o.sessionId });
+     }
+   };
+ })();
+diff --git a/index.html b/index.html
+index c9e930f..087f95c 100644
+--- a/index.html
++++ b/index.html
+@@ -2,6 +2,7 @@
+ <html lang="en">
+ <head>
+ <meta charset="utf-8"/>
++<meta name="facebook-domain-verification" content="zkwjse4tyt9zsjjkp5uk4avzflxe5a" />
+ <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+ <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+ <script>
+diff --git a/lib/vin-api-checkout.js b/lib/vin-api-checkout.js
+index 8ca8336..6a8ff1c 100644
+--- a/lib/vin-api-checkout.js
++++ b/lib/vin-api-checkout.js
+@@ -180,6 +180,21 @@ module.exports = async function handler(req, res) {
+         const v = String(body[k] || '').trim();
+         if (/^[A-Za-z0-9_-]{10,200}$/.test(v)) form.append(`metadata[${k}]`, v);
+       });
++      // Meta click/browser ids + request info, read back by the webhook for the
++      // server-side Meta Purchase event (Conversions API). Stripe caps values at 500 chars.
++      const metaIds = body.meta && typeof body.meta === 'object' ? body.meta : {};
++      const fbIdRe = /^fb\.\d\.\d+\.[A-Za-z0-9_.-]+$/;
++      const fbc = String(metaIds.fbc || '').trim();
++      const fbp = String(metaIds.fbp || '').trim();
++      const srcUrl = String(metaIds.sourceUrl || '').trim();
++      const ip = String((req.headers && req.headers['x-forwarded-for']) || '').split(',')[0].trim()
++        || String((req.socket && req.socket.remoteAddress) || '').trim();
++      const ua = String((req.headers && req.headers['user-agent']) || '').trim();
++      if (fbIdRe.test(fbc) && fbc.length <= 500) form.append('metadata[meta_fbc]', fbc);
++      if (fbIdRe.test(fbp) && fbp.length <= 250) form.append('metadata[meta_fbp]', fbp);
++      if (/^https:\/\//.test(srcUrl)) form.append('metadata[meta_source_url]', srcUrl.slice(0, 450));
++      if (/^[0-9a-fA-F:.]{3,64}$/.test(ip)) form.append('metadata[meta_ip]', ip);
++      if (ua) form.append('metadata[meta_ua]', ua.slice(0, 250));
+ 
+       const stripeRes = await fetch('https://api.stripe.com/v1/checkout/sessions', {
+         method: 'POST',
+diff --git a/privacy.html b/privacy.html
+index 613e17b..708336e 100644
+--- a/privacy.html
++++ b/privacy.html
+@@ -200,7 +200,7 @@
+   <div class="kicker">PRIVACY · DRIVEE</div>
+   <h1>Your data stays yours.</h1>
+   <p class="lede">Drivee is built so the people who park in Toronto don't trade their privacy for help with a parking ticket. This page explains exactly what we keep, what we don't, and how to wipe everything.</p>
+-  <div class="updated">LAST UPDATED · 26 NOV 2026</div>
++  <div class="updated">LAST UPDATED · 13 DEC 2026</div>
+ 
+   <div class="tldr">
+     <h3>✓ THE SHORT VERSION</h3>
+@@ -232,6 +232,9 @@
+   <h3 class="subsection">Google Analytics and Google Ads</h3>
+   <p>Our website uses Google Analytics and the Google Ads tag to measure visits and to see which of our ads lead to a purchase. Google sets cookies for this and receives standard browser data: pages viewed, device and browser, approximate location, and - if you arrived from one of our ads - the ad click ID. When you buy a report, we tell Google the order ID, the price and the currency, never your name, email or VIN. You can opt out with the <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener">Google Analytics opt-out add-on</a> or in your <a href="https://myadcenter.google.com/" target="_blank" rel="noopener">Google ad settings</a>. Google's own use of this data is covered by <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">Google's privacy policy</a>.</p>
+ 
++  <h3 class="subsection">Meta (Facebook and Instagram) pixel</h3>
++  <p>Our website also uses the Meta pixel to measure which of our Facebook and Instagram ads lead to visits and purchases, and to show our ads to people who visited the site. Meta sets cookies for this and receives standard browser data: pages viewed, device and browser, IP address, and - if you arrived from one of our ads - the ad click ID. When you buy a VIN report, our server also tells Meta the order ID, the price and the currency, plus your email address in hashed (one-way scrambled) form so Meta can match the purchase to an ad. We never send your name, card details or VIN to Meta. You can control this in your <a href="https://www.facebook.com/adpreferences/ad_settings" target="_blank" rel="noopener">Meta ad preferences</a>. Meta's own use of this data is covered by <a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener">Meta's privacy policy</a>.</p>
++
+   <h3 class="subsection">A note about Stripe</h3>
+   <p>If you ever use a paid feature (like the optional $0.99 "auto-apply" services), payment is processed entirely by <a href="https://stripe.com/privacy" target="_blank" rel="noopener">Stripe</a> on their own checkout page. We never see your card details. Stripe gives us back only a confirmation that the payment succeeded.</p>
+ 
+@@ -245,7 +248,7 @@
+   </ul>
+ 
+   <h2>Who else sees your data</h2>
+-  <p>We don't sell your data. We don't trade it for ad money. Apart from Google Analytics and Google Ads measurement on the website (described above) and Stripe for payments, we don't share it with anyone - not the City of Toronto, the MTO, the courts, or any law firm listed in the app.</p>
++  <p>We don't sell your data. We don't trade it for ad money. Apart from Google Analytics, Google Ads and Meta pixel measurement on the website (described above) and Stripe for payments, we don't share it with anyone - not the City of Toronto, the MTO, the courts, or any law firm listed in the app.</p>
+   <p>The lawyers in our directory pay flat fees for placement - they don't get any visitor data from us. When you call or email a lawyer through the app, you do that directly with them; we don't sit in the middle.</p>
+ 
+   <h2>How to delete everything</h2>
+diff --git a/report.html b/report.html
+index be2a932..0fabbbf 100644
+--- a/report.html
++++ b/report.html
+@@ -2735,7 +2735,8 @@
+         vehicleTitle: lastDecodedTitle || ('VIN ' + vin),
+         gclid: (window.dvAds && dvAds.clickIds().gclid) || undefined,
+         gbraid: (window.dvAds && dvAds.clickIds().gbraid) || undefined,
+-        wbraid: (window.dvAds && dvAds.clickIds().wbraid) || undefined
++        wbraid: (window.dvAds && dvAds.clickIds().wbraid) || undefined,
++        meta: (window.dvAds && dvAds.metaIds) ? dvAds.metaIds() : undefined
+       })
+     })
+       .then(function(r){ return r.json(); })
+diff --git a/vin-report.html b/vin-report.html
+index 8535b78..8a5c1b1 100644
+--- a/vin-report.html
++++ b/vin-report.html
+@@ -1177,7 +1177,7 @@
+         b.disabled = true; b.textContent = 'Starting checkout…';
+         fetch('/api/order-status?op=checkout', {
+           method: 'POST', headers: { 'Content-Type': 'application/json' },
+-          body: JSON.stringify(Object.assign({ vin: vin, tierId: b.getAttribute('data-tier') }, window.dvAds ? dvAds.clickIds() : {})),
++          body: JSON.stringify(Object.assign({ vin: vin, tierId: b.getAttribute('data-tier') }, window.dvAds ? dvAds.clickIds() : {}, (window.dvAds && dvAds.metaIds) ? { meta: dvAds.metaIds() } : {})),
+         })
+           .then(function (r) { return r.json(); })
+           .then(function (d) {
