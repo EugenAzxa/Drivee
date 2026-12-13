@@ -216,6 +216,138 @@ Yes. The three-hour maximum applies on public roads across Toronto without needi
 
 ---
 
+URL: https://www.drivee.ca/blog/how-to-read-a-vin-number.html
+Category: Buying
+
+# How to read a VIN number: what each of the 17 characters means
+
+**Decode it before you drive across town**
+
+A VIN tells you how the car left the factory: who built it, where, what year, and with which engine and body. If the decode doesn’t match the ad, you’ve learned what you need to know without seeing the car.
+
+Most people treat a VIN like a password: a random string you copy into a form and hope for the best. It isn’t random at all. Every position has a job, and once you know the layout you can spot a fishy listing before you even run it through a decoder.
+
+## The layout: 17 characters, three jobs
+
+The VIN format used across North America is set out in the US federal VIN rule, 49 CFR Part 565. Canada has its own VIN standard (CMVSS 115), and cars sold here use the same 17-character layout, which is why one decoder works for cars on both sides of the border.
+
+Two ground rules first. A VIN is always **17 characters**, and it never uses the letters **I**, **O** or **Q**, so nobody can mix them up with 1 and 0. If the VIN in an ad has an O in it, someone typed it wrong.
+
+The 17 characters split into three blocks:
+
+- **Positions 1-3**, the World Manufacturer Identifier (WMI): who built the car.
+- **Positions 4-9**, the Vehicle Descriptor Section (VDS): what the car is, plus the check digit in position 9.
+- **Positions 10-17**, the vehicle identifier section: model year, plant and serial number.
+
+## Positions 1-3: who built it, and where
+
+The first three characters identify the manufacturer and the type of vehicle. The first character generally points to the part of the world where the car was assembled. For North America:
+
+- **1, 4 or 5**: built in the United States,
+- **2**: built in Canada,
+- **3**: built in Mexico.
+
+A few real codes from NHTSA’s database: **2HG** is Honda of Canada Mfg., **2T1** is Toyota Motor Manufacturing Canada and **2C4** is FCA Canada. On the other side, **1HG** is American Honda, **4T1** is Toyota’s Kentucky plant and **5YJ** is Tesla. **3VW** is Volkswagen de México, and imports start with their own letters, like **JHM** (Honda, Japan) or **KMH** (Hyundai, Korea).
+
+**Built in Canada is not the same as sold in Canada**
+
+A 2 at the start means the car came off a Canadian assembly line. That’s it. Lots of cars sold new in Ontario were built in the US, Mexico, Japan or Korea, so a 1 or a J on a car with a clean Ontario history is completely normal. Where the car actually lived comes from registration records, not the VIN.
+
+One more detail: if the third character is a **9**, the car comes from a small-volume manufacturer, and positions 12-14 finish off its maker code.
+
+## Positions 4-8: what the car is
+
+These five characters describe the vehicle: things like the model line, series, body type and engine. Each manufacturer writes its own code, so you can’t read them by eye the way you can read the year. That’s the part a decoder does for you, by matching the characters against what the manufacturer has reported.
+
+There’s one universal rule here worth knowing. On cars and light trucks from the 2010 model year on, **position 7 is always a letter**. Before 2010 it was a digit. You’ll see why that matters in a second.
+
+## Position 9: the check digit
+
+The ninth character exists purely to catch mistakes. Each of the other 16 characters is turned into a number, multiplied by a fixed weight for its position, and the results are added up and divided by 11. The remainder is the check digit, 0 to 9, or **X** if the remainder is 10.
+
+You never need to do the math yourself. But it’s useful: if a decoder says the check digit doesn’t work out, either you mistyped the VIN, or the VIN in the ad isn’t a real one. Ask the seller for a clear photo of the plate on the dashboard and try again.
+
+Honestly, this one catches a lot of people the other way too. A check digit that passes only proves the number is well formed. A cloned VIN copied from a real car passes perfectly, which is why our guide to used car scams tells you to compare the VIN in every spot on the car.
+
+## Position 10: the model year
+
+This is the one you can read in your head. Recent codes:
+
+- **A** 2010, **B** 2011, **C** 2012, **D** 2013, **E** 2014, **F** 2015, **G** 2016, **H** 2017,
+- **J** 2018, **K** 2019, **L** 2020, **M** 2021, **N** 2022, **P** 2023, **R** 2024,
+- **S** 2025, **T** 2026, **V** 2027, **W** 2028.
+
+Notice the gaps: the year codes skip I, O, Q, U, Z and the digit 0. After Y (2030) the cycle runs 1 to 9 for 2031 to 2039.
+
+The codes repeat every 30 years, so an A can mean 1980 or 2010. That’s where position 7 comes in: on cars and light trucks, a digit in position 7 means the 1980-2009 cycle and a letter means 2010-2039.
+
+**Tip:** model year isn’t the build date. A 2027 model can roll off the line in 2026. The label in the driver’s door jamb usually shows the month and year the car was actually made.
+
+## Positions 11-17: plant and serial number
+
+**Position 11** is the assembly plant. Like the descriptor section, the codes are manufacturer-specific, so a decoder turns them into a city.
+
+**Positions 12-17** are the production sequence number, the car’s individual serial. For small-volume makers, 12-14 are part of the maker code and only 15-17 are the serial. On cars and light trucks the last five characters are always digits.
+
+## A worked example
+
+Here’s a VIN we put together for illustration. The serial is made up, but the format is valid and it decodes cleanly in NHTSA’s vPIC database:
+
+**2HGFE2F57NH500123**
+
+- **2HG**: Honda of Canada Mfg.,
+- **FE2F5**: decodes as a Civic Sport sedan with a 2.0-litre four-cylinder,
+- **7**: check digit, and it calculates correctly,
+- **N**: 2022 model year,
+- **H**: plant, which vPIC reads as Alliston, Ontario,
+- **500123**: serial number.
+
+Now change just the last digit to an 8 and run it again. vPIC still recognises a 2022 Civic, but flags that the check digit in position 9 does not calculate properly. One wrong character, caught.
+
+## Using the decode to catch a lying ad
+
+Most sellers aren’t lying. But a VIN decode is free and it takes seconds, so run it on every car before you book a viewing. Here’s what to compare:
+
+- **Year.** The ad says 2021 but position 10 is an L. That’s a 2020, and a year of depreciation someone is hoping you won’t notice.
+- **Trim, engine and drivetrain.** “AWD, top trim” in the ad, front-wheel drive and base model in the decode. Not great.
+- **Body style.** A sedan VIN on a hatchback in the photos means the VIN isn’t from that car.
+- **Check digit.** If it fails and the seller insists the VIN is right, ask for a photo of the dashboard plate.
+- **Every copy of the VIN.** The ad, the plate at the base of the windshield, the door jamb label and the ownership should all match, character for character.
+
+What a decode can’t do is tell you the car’s story. Owners, accidents, odometer readings and brands like salvage or rebuilt all live in records that are looked up by the VIN, not stored in it. Our guide to the free VIN check in Ontario covers the $20 UVIP, and what’s in a vehicle history report walks through reading the paid kind.
+
+## Common questions
+
+### What does the 10th character of a VIN mean?
+
+It is the model year. For recent cars the codes run A for 2010 through Y for 2030, skipping I, O, Q, U and Z, so 2022 is N, 2026 is T and 2027 is V. The codes repeat every 30 years, and on cars and light trucks a letter in position 7 tells you it is the 2010-2039 cycle.
+
+### Does a VIN starting with 2 mean the car is Canadian?
+
+It means the car was built in Canada. It does not tell you where the car was sold or registered. Plenty of cars sold new in Ontario start with 1, 4 or 5 (built in the US), 3 (Mexico), J (Japan) or K (Korea). Registration history comes from the UVIP or a vehicle history report.
+
+### Can a VIN tell me if a car has been in an accident?
+
+No. The VIN only encodes how the car left the factory: maker, model details, year, plant and serial number. Accidents, owners, odometer readings and brands like salvage or rebuilt come from registration records and history reports that are looked up by the VIN.
+
+### Why is there no letter O in a VIN?
+
+The letters I, O and Q are not allowed anywhere in a VIN, so they cannot be confused with the digits 1 and 0. If a VIN in an ad contains one of them, it has been copied wrong.
+
+## Sources
+
+- 49 CFR 565.13, VIN general requirements - Cornell LII
+- 49 CFR 565.15, VIN content requirements and model year codes - Cornell LII
+- VIN decoder (vPIC) - NHTSA
+- vPIC API: VIN and WMI decoding - NHTSA
+- Safety standards for vehicles, including CMVSS 115 Vehicle Identification Number - Transport Canada
+- Buy or sell a used vehicle in Ontario - ontario.ca
+
+Last checked: December 2026.
+
+
+---
+
 URL: https://www.drivee.ca/blog/check-car-lien-canada-us.html
 Category: Buying
 
@@ -2865,7 +2997,7 @@ Don't expect a quick answer: the City says the current turnaround for a screenin
 
 ## Step 2 - Hearing review
 
-If the screening result isn't what you wanted, you can request a hearing review within **15 days** of the screening decision. A hearing is a short proceeding - typically 15–20 minutes - held online by video conference (in person only if you need an accommodation) in front of a Hearing Officer who is independent of the city's parking enforcement unit. You can bring witnesses, photographs, and any other evidence.
+If the screening result isn't what you wanted, you can request a hearing review within **15 days** of the screening decision. A hearing is a short proceeding - typically 15-20 minutes - held online by video conference (in person only if you need an accommodation) in front of a Hearing Officer who is independent of the city's parking enforcement unit. You can bring witnesses, photographs, and any other evidence.
 
 The Hearing Officer's decision is final at the municipal level. Beyond that, your only recourse is judicial review at the Ontario Superior Court - which is genuinely a courtroom and almost never economical for a single ticket.
 
