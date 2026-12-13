@@ -23,7 +23,8 @@
 // Env: STRIPE_WEBHOOK_SECRET (required), RESEND_API_KEY (required),
 //      STRIPE_SECRET_KEY (required to tell Drivee refunds/declines from other businesses on the account),
 //      ORDER_ALERT_EMAIL (optional, comma-separated; defaults to drivee.canada@gmail.com,69apha@gmail.com),
-//      TELEGRAM_BOT_TOKEN + TELEGRAM_CHAT_ID (optional).
+//      TELEGRAM_BOT_TOKEN + TELEGRAM_CHAT_ID (optional),
+//      META_PIXEL_ID + META_CAPI_ACCESS_TOKEN (optional, server-side Meta Purchase).
 
 var crypto = require('crypto');
 var vinCore = require('../lib/vin-core');
@@ -237,6 +238,56 @@ async function logEvent(event, o) {
   } catch (e) {}
 }
 
+// Server-side Meta "Purchase" (Conversions API). Uses the Stripe session id as
+// event_id, the same id the browser pixel sends from vin-report.html, so Meta
+// counts the sale once. Only called for paid Drivee sessions (isDriveeEvent ran
+// first). Never throws and gives up after 4s, so it can't trigger Stripe retries
+// or hold up the buyer emails. Env: META_PIXEL_ID, META_CAPI_ACCESS_TOKEN,
+// META_TEST_EVENT_CODE (optional, only while testing in Events Manager).
+async function sendMetaCapiPurchase(session, o) {
+  var pixel = String(process.env.META_PIXEL_ID || '').trim();
+  var token = String(process.env.META_CAPI_ACCESS_TOKEN || '').trim();
+  var testCode = String(process.env.META_TEST_EVENT_CODE || '').trim();
+  if (!pixel || !token) return;
+  if (!o.livemode && !testCode) return; // same rule as the browser pixel: live payments only
+  try {
+    var meta = session.metadata || {};
+    var userData = {};
+    var email = String(o.email || '').trim().toLowerCase();
+    if (email) userData.em = [crypto.createHash('sha256').update(email).digest('hex')];
+    if (meta.meta_fbc) userData.fbc = meta.meta_fbc;
+    if (meta.meta_fbp) userData.fbp = meta.meta_fbp;
+    if (meta.meta_ip) userData.client_ip_address = meta.meta_ip;
+    if (meta.meta_ua) userData.client_user_agent = meta.meta_ua;
+    var body = {
+      data: [{
+        event_name: 'Purchase',
+        event_time: Math.floor(Date.now() / 1000),
+        event_id: o.sessionId,
+        action_source: 'website',
+        event_source_url: /^https:\/\//.test(meta.meta_source_url || '') ? meta.meta_source_url : SITE_ORIGIN + '/report.html',
+        user_data: userData,
+        custom_data: {
+          value: o.amountCad || 0,
+          currency: String(session.currency || 'cad').toUpperCase(),
+          content_ids: [['single', 'pack3', 'pack10'].indexOf(o.plan) >= 0 ? o.plan : 'single'],
+          content_type: 'product'
+        }
+      }]
+    };
+    if (testCode) body.test_event_code = testCode;
+    var r = await fetch('https://graph.facebook.com/v21.0/' + encodeURIComponent(pixel) + '/events?access_token=' + encodeURIComponent(token), {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(body),
+      signal: AbortSignal.timeout(4000)
+    });
+    console.log('[stripe-webhook] meta capi purchase', r.status);
+  } catch (e) {
+    console.log('[stripe-webhook] meta capi failed', e && e.name);
+  }
+}
+
 function row(k, v) {
   return '<tr><td style="padding:6px 12px 6px 0;color:#667;white-space:nowrap;vertical-align:top">' + esc(k) + '</td><td style="padding:6px 0;color:#0E1B3D;font-weight:600">' + v + '</td></tr>';
 }
@@ -375,6 +426,7 @@ async function handle(evt) {
       } catch (e) { console.log('[stripe-webhook] buyer email failed', e.message); }
     }
     await logEvent('report_paid', o);
+    await sendMetaCapiPurchase(obj, o);
     await telegram('PAID ' + o.amount + '\n' + o.planLabel + '\nVIN ' + (o.vin || 'MISSING') + '\n' + (o.email || 'no email') + (recordedOrder.packCode ? '\nPack: ' + recordedOrder.packCode : '') + '\n' + o.created);
     return {
       orderNumber: recordedOrder.orderNumber,

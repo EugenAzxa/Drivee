@@ -2735,7 +2735,8 @@
         vehicleTitle: lastDecodedTitle || ('VIN ' + vin),
         gclid: (window.dvAds && dvAds.clickIds().gclid) || undefined,
         gbraid: (window.dvAds && dvAds.clickIds().gbraid) || undefined,
-        wbraid: (window.dvAds && dvAds.clickIds().wbraid) || undefined
+        wbraid: (window.dvAds && dvAds.clickIds().wbraid) || undefined,
+        meta: (window.dvAds && dvAds.metaIds) ? dvAds.metaIds() : undefined
       })
     })
       .then(function(r){ return r.json(); })

@@ -1177,7 +1177,7 @@
         b.disabled = true; b.textContent = 'Starting checkout…';
         fetch('/api/order-status?op=checkout', {
           method: 'POST', headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify(Object.assign({ vin: vin, tierId: b.getAttribute('data-tier') }, window.dvAds ? dvAds.clickIds() : {})),
+          body: JSON.stringify(Object.assign({ vin: vin, tierId: b.getAttribute('data-tier') }, window.dvAds ? dvAds.clickIds() : {}, (window.dvAds && dvAds.metaIds) ? { meta: dvAds.metaIds() } : {})),
         })
           .then(function (r) { return r.json(); })
           .then(function (d) {
