@@ -10839,14 +10839,14 @@
     // FEE ESCALATION CALCULATOR
     // Exact Toronto fee schedule per PRD:
     //   Day 1-15  : $0 added       (standard fine)
-    //   Day 16    : +$15.39        (Address Search Fee)
-    //   Day 31    : +$32.10        (Late Payment Fee)
-    //   Day 60    : +$32.10        (Plate Denial Fee)
+    //   Day 16    : +$15.77        (Address Search Fee)
+    //   Day 31    : +$32.90        (Late Payment Fee)
+    //   Day 60    : +$32.90        (Plate Denial Fee)
     // ===================================================
     var FEES = {
-      addressSearch: 15.39,
-      latePayment:   32.10,
-      plateDenial:   32.10
+      addressSearch: 15.77,
+      latePayment:   32.90,
+      plateDenial:   32.90
     };
 
     function calcFees() {
@@ -13145,7 +13145,7 @@
       minor: {
         label: 'MINOR', labelColor: '#30D158', cls: 'verdict-minor',
         message: 'Pay it — not worth fighting.',
-        reason: 'The cost and effort of disputing this ticket outweighs the fine. Pay within 15 days to avoid the $15.39 address search fee and further escalation.',
+        reason: 'The cost and effort of disputing this ticket outweighs the fine. Pay within 15 days to avoid the $15.77 address search fee and further escalation.',
         actionLabel: '→ Pay on Toronto.ca',
         tab: null // external link
       }
@@ -13248,12 +13248,12 @@
         var dueTextHuman = dueRaw
           ? new Date(dueRaw + 'T12:00:00').toLocaleDateString('en-CA', { month: 'long', day: 'numeric' })
           : 'soon';
-        // Toronto fee escalation: +$15.39 at day 16, +$32.10 at day 31, +$32.10 at day 60 = ~$80 worst case
+        // Toronto fee escalation: +$15.77 at day 16, +$32.90 at day 31, +$32.90 at day 60 = ~$81.57 worst case
         lossCTA =
           '<div class="dv2-loss-cta" id="dv2-loss-cta">' +
             '<div class="dv2-loss-title">Don\'t pay late fees on this ticket</div>' +
             '<div class="dv2-loss-detail">Your <strong>$' + amount.toFixed(2) + '</strong> is due <strong>' + dueTextHuman + '</strong>. ' +
-              'Miss it = <span class="dv2-loss-strike">+$80 in late fees</span>.</div>' +
+              'Miss it = <span class="dv2-loss-strike">+$81 in late fees</span>.</div>' +
             '<div class="dv2-loss-promise">We\'ll email you 3 days before. No password. No spam.</div>' +
             '<form class="dv2-loss-row" onsubmit="event.preventDefault(); dv2EmailReminderSignup(); return false;" novalidate>' +
               '<input class="dv2-loss-input" id="dv2-loss-email" type="email" inputmode="email" autocomplete="email" required placeholder="your@email.com" oninput="dvClearEmailInvalid(\'dv2-loss-email\',\'dv2-loss-error\')" />' +
@@ -14945,7 +14945,7 @@
         // Alert exactly when 1 day remains
         if (diff === 1) {
           new Notification('⚠️ Parking Fine Due Tomorrow', {
-            body: 'Reference ' + r.ref + ' is due tomorrow. Pay now to avoid a $15.39 late fee!',
+            body: 'Reference ' + r.ref + ' is due tomorrow. Pay now to avoid a $15.77 late fee!',
             icon: 'data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><text y=".9em" font-size="90">🅿️</text></svg>'
           });
         }
@@ -16977,8 +16977,8 @@
           headline:'Stunt driving (50+ over) = car towed on the spot + $2,000 fine + 7-day licence suspension.',
           body:'Caught at 50km/h or more over the limit? Your car is impounded immediately, before you ever see a judge.' },
         { id:'fifteen-days',emoji:'⏰', color:A,
-          headline:'You have 15 days to pay. After that = +$80 in late fees.',
-          body:'Toronto fee escalation: +$15.39 at day 16, +$32.10 at day 31, +$32.10 at day 60. Drivee reminds you before each cutoff.' },
+          headline:'You have 15 days to pay. After that = +$81 in late fees.',
+          body:'Toronto fee escalation: +$15.77 at day 16, +$32.90 at day 31, +$32.90 at day 60. Drivee reminds you before each cutoff.' },
         { id:'red-cams',    emoji:'🚦', color:B,
           headline:'Toronto has 150+ red light cameras. Map them in Drivee.',
           body:'Camera tickets carry no demerit points (the camera can\'t prove who was driving) but cost $325 plus the victim surcharge.' },
@@ -17274,7 +17274,7 @@
           headline:'During a Toronto snow event, 600+ cars get towed in one night.',
           body:'Snow routes are clearly signed all winter — but most drivers don\'t look. Drivee sends a notification when a snow event is declared.' },
         { id:'plate-denial-fee',emoji:'🚫', color:R,
-          headline:'Plate Denial Fee = $32.10 added at 60 days unpaid.',
+          headline:'Plate Denial Fee = $32.90 added at 60 days unpaid.',
           body:'Plus your renewal gets blocked. The MTO refuses to issue you a new sticker until every outstanding Toronto ticket is cleared.' },
         { id:'tow-cost',    emoji:'🚛', color:R,
           headline:'Toronto tow + storage: $250 base + $75/day. Friday night = $400+ by Monday.',
@@ -18418,7 +18418,7 @@
         return { text: '🅿️ In Toronto, street parking is free on Sundays and most evenings after 9pm. Use the Street Parking Checker in the Services tab for exact hours on specific streets.', tab: 'tab-services' };
       }
       if (/late fee|escalat|cost|day 15|day 31|day 60/.test(query)) {
-        return { text: '📊 Toronto parking fines escalate: +$15.39 at Day 16, +$32.10 at Day 31, +$32.10 at Day 60 (plus plate denial). Use the Fee Calculator on the Dashboard to see your exact costs.', tab: 'tab-dashboard' };
+        return { text: '📊 Toronto parking fines escalate: +$15.77 at Day 16, +$32.90 at Day 31, +$32.90 at Day 60 (plus plate denial). Use the Fee Calculator on the Dashboard to see your exact costs.', tab: 'tab-dashboard' };
       }
       if (/gps|guardian|hydrant|bike lane|zone/.test(query)) {
         return { text: '📍 The GPS Guardian in the Hotspots tab gives live alerts when you\'re within 20m of a fire hydrant, 25m of a bike lane, or 30m of a tow zone. Tap "Start GPS Guardian" to activate it.', tab: 'tab-hotspots' };

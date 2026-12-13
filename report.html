@@ -67,7 +67,8 @@
       "@type": "Product",
       "name": "Drivee Full Vehicle History Report",
       "description": "Complete Canadian history dossier for any 17-character VIN: accident and damage records, odometer rollback verification in km, ownership timeline, theft status and Transport Canada recalls — generated live in your browser with downloadable PDF.",
-      "brand": { "@id": "https://www.drivee.ca/#org" },
+      "image": "https://www.drivee.ca/caravan-front.jpg",
+      "brand": { "@type": "Brand", "name": "Drivee" },
       "offers": [
         { "@type": "Offer", "name": "Single VIN Report", "price": "17", "priceCurrency": "CAD", "url": "https://www.drivee.ca/report.html", "availability": "https://schema.org/InStock" },
         { "@type": "Offer", "name": "3-Pack VIN Reports", "price": "39", "priceCurrency": "CAD", "url": "https://www.drivee.ca/report.html", "availability": "https://schema.org/InStock" },
@@ -1373,12 +1374,12 @@
       <p class="pm-sub" id="pm-sub">We are preparing your Drivee Car Report<span id="pm-vin"></span>.</p>
       <div class="pm-eta">
         <div class="clock"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
-        <div><b>Arrives in 5-60 minutes</b><span>by email - you can close this page</span></div>
+        <div><b>Opens right away in your browser</b><span>a copy also goes to your email</span></div>
       </div>
       <ol class="pm-steps">
         <li><span class="n">1</span><span><b>Where:</b> the email you entered at checkout<span id="pm-email-wrap" style="display:none"><span class="pm-mail" id="pm-email"></span></span></span></li>
         <li><span class="n">2</span><span><b>From:</b> <span class="pm-mail">reports@drivee.ca</span>, subject "Your Drivee Car Report". A Stripe payment receipt comes separately.</span></li>
-        <li><span class="n">3</span><span><b>Not there after an hour?</b> Check Spam, Junk or Promotions, then write to us - we reply the same day.</span></li>
+        <li><span class="n">3</span><span><b>Email copy not there?</b> Check Spam, Junk or Promotions, then write to us - we reply the same day.</span></li>
       </ol>
       <button class="pm-btn" type="button" onclick="closePayModal()">Got it</button>
       <div class="pm-help">Questions about your order: <a href="mailto:drivee.canada@gmail.com">drivee.canada@gmail.com</a></div>
@@ -1438,7 +1439,7 @@
 
       <div class="paid-banner" id="paid-banner">
         <b><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#16A34A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px"><path d="M20 6 9 17l-5-5"/></svg> Payment received - thank you!</b>
-        <p>Your full Drivee Report is being prepared. It will arrive in your email inbox (the one you used at checkout) from <b>reports@drivee.ca</b>, usually <b>within 5-60 minutes</b>. Not there after an hour? Check Spam or Promotions. Questions? <a href="mailto:drivee.canada@gmail.com" style="color:var(--blue-d);font-weight:700">drivee.canada@gmail.com</a></p>
+        <p>Your full Drivee Report opens <b>right away in your browser</b>, and a copy goes to your email inbox (the one you used at checkout) from <b>reports@drivee.ca</b>. Email not there? Check Spam or Promotions. Questions? <a href="mailto:drivee.canada@gmail.com" style="color:var(--blue-d);font-weight:700">drivee.canada@gmail.com</a></p>
       </div>
 
       <!-- RESULTS -->
