@@ -1,0 +1,68 @@
+# 2026-12-13 - SEO pass + daily blog queue
+
+Branch: `feat/seo-blog-queue`. Everything here can be undone; see "Undo".
+
+## What changed
+
+| What | Files |
+|---|---|
+| Daily auto-publish: GitHub Actions runs every day at 14:00 UTC (9:00 Toronto), moves the next article from `blog-queue/` to `blog/`, its image to `assets/img/blog/`, adds a card to the blog index, rebuilds sitemap + llms.txt, commits to main → Vercel deploys. 1 article a day, 14 queued (Dec 2026). | `.github/workflows/publish-blog.yml`, `tools/publish-next-post.py` |
+| Queue of 14 new articles + 14 hero images (Higgsfield, gpt_image_2_6, 1 credit each, 14 credits) | `blog-queue/*.html`, `blog-queue/img/*.webp` |
+| `blog-queue/` and `.github/` kept out of the Vercel deploy, so drafts are not public before their day | `.vercelignore` |
+| Old prices fixed: $19 / "$30 with lien check" / "emailed within 5-60 minutes" → $17 (3-pack $39, 10-pack $99), report in browser + PDF + email copy, no lien check | 6 blog posts, `tools/build-seo.py` (llms.txt intro), `llms.txt`, `llms-full.txt` |
+| Meta descriptions of old pages: shortened, then **reverted** at Eugen's request (old pages stay as they were) | - |
+| report.html: delivery wording → report opens right away in the browser, email copy (was "5-60 minutes by email") | `report.html` |
+| report.html Product schema: added `image` + `brand` as Brand (Search Console merchant listing error "missing image") | `report.html` |
+| New articles signed **Mike, Drivee Editorial** (JSON-LD author = Person "Mike"). Old articles unchanged. | `blog-queue/*.html`, `tools/publish-next-post.py` |
+| IndexNow ping to Bing after each daily publish (key file already in repo root) | `.github/workflows/publish-blog.yml` |
+| **Facts fixed in old pages** (Eugen approved): temporary permit price ($9.27 → $20.74/24h + HST), snow route sign description + redrawn SVG (red no-parking circle, SNOW ROUTE, yellow tow tab), dispute guide (screening up to 10 months, hearing request 15 days, video hearings, no mail option), late-fees timeline (day 16/31/40/60, by-law 1120-2026 amounts $15.77/$32.90/$32.90, plate renewal instead of sticker, collection agencies), school-zone camera claim removed, 3-hour rule applies on any street. Titles/descriptions/H1 untouched. | `blog/toronto-parking-signs-explained.html`, `blog/how-to-dispute-parking-ticket-toronto.html`, `blog/toronto-parking-ticket-late-fees.html`, `parking-signs/index.html`, `index.html` (fee timeline), `tools/build-seo.py` |
+| **Toronto parking ticket hotspots** data page (City of Toronto open data, 2,051,175 tickets in 2025 vs 2024) + generator script | `toronto-parking-ticket-hotspots/`, `tools/build-ticket-hotspots.py` |
+| **Calculators**: Toronto parking late fees, Ontario speeding ticket cost/points/stunt check, US-to-Canada import cost (incl. 25% US surtax) | `calculators/` |
+| **Recalls by make/model**: 126 pages (hub, 30 makes, 95 models) from Transport Canada open data + generator | `recalls/`, `tools/build-recalls.py` |
+| Links to the 3 new sections: homepage footer, blog index header, llms.txt; sitemap now 164 URLs (build-seo.py reads recalls/urls.txt and calculators/) | `index.html`, `blog/index.html`, `tools/build-seo.py` |
+| `tools/` hidden from the deploy (build scripts were publicly downloadable) | `.vercelignore` |
+| Thumbnails added to the 12 blog index cards that had none (images already existed) | `blog/index.html` |
+| Writing brief for the articles (style, facts, structure) | `_changes/2026-12-13-seo-blog/BRIEF.md` |
+
+Not touched: the 10 protected files (app.html, account.html, mechanic.html, enforcement-map.html, vercel.json, sw.js, api/scan-ticket.js, api/claude.js, api/track.js, api/lead.js), nothing new in `api/`.
+
+## Undo
+
+- **Stop the daily posts only:** GitHub → Actions → "Publish queued blog post" → ⋯ → Disable workflow. Or delete `.github/workflows/publish-blog.yml`.
+- **Remove one published article:** delete `blog/<slug>.html`, `assets/img/blog/<slug>.webp`, its card in `blog/index.html`, then `python3 tools/build-seo.py` and push.
+- **Remove a new section:** delete the folder (`recalls/`, `calculators/` or `toronto-parking-ticket-hotspots/`), its links in index.html / blog/index.html / build-seo.py, run `python3 tools/build-seo.py`.
+- **Undo the whole branch:** `git revert -m 1 <merge commit>` (articles already published by the bot after the merge are separate commits "Publish queued blog post", revert those too).
+
+## SEO audit notes (13 Dec 2026)
+
+Good already: canonicals on every page, one H1 per page (except app.html, protected), Article + FAQ + Breadcrumb JSON-LD on all guides, sitemap with images, llms.txt, robots.txt welcomes AI crawlers, www used consistently.
+
+Done in this pass: see the table above.
+
+Left for later (needs your decision):
+1. ~~report.html contradicts itself~~ → fixed: opens right away in the browser.
+2. **Home page meta description is 290 chars** and the title 67. Google cuts both. Left alone on purpose (it's the main page, rewrite only with you).
+3. **Author:** new guides signed "Mike, Drivee Editorial". Old guides still "Drivee Editorial".
+4. **Internal links from old posts to new ones:** once the new articles are live, add 1-2 links from related older guides (e.g. free-vin-check → how-to-read-a-vin-number).
+5. **Google Search Console:** submit the sitemap again after the first queued posts go live, and watch which new pages get impressions.
+6. app.html is 929 KB with 9 H1s - protected file, not touched. Its late-fee amounts were updated 13 Dec with Eugen's OK (protected file, numbers only: 15.39→15.77, 32.10→32.90, "+$80"→"+$81"; undo: `git checkout main -- app.html`).
+7. Second batch of 12 articles (15-26): VIN (USA check, cloning, recalls, year chart), US laws (accident, US ticket for Canadians, no-fault states, right on red), Toronto fines list, NYC parking tickets, front yard parking, lemon law. 12 more images (12 credits, 26 total).
+
+## Search Console / Bing check (13 Dec 2026)
+
+Google (last 28 days): 483 clicks, 62.7K impressions, CTR 0.8%, avg position 7.9. 27 pages indexed; 6 not indexed = 4 redirects (/index.html etc., expected) + 2 noindex (llms txt, expected).
+Top pages: toronto-parking-signs-explained (99 clicks), /parking-signs/ (97), dispute guide (87 clicks from 15.8K impressions = 0.6% CTR), red-light-camera (79 from 15.7K = 0.5%), car-towed, report.html (15 clicks, position 16.5).
+- **Sitemap was last read by Google on 8 Jul 2026 (12 URLs).** Resubmitted 13 Dec → Google now sees 33 URLs.
+- Merchant listing error "missing image" on report.html → fixed in code (see table).
+- Biggest opportunity: the dispute and red-light pages get ~15K impressions each at position ~7 but under 1% CTR. Better titles/snippets for those two could double clicks. Not changed (old pages stay as they are unless Eugen says so).
+- report.html (the money page) sits at position 16.5 for "free vin check canada" queries: the new VIN articles link to it, which should help.
+
+Bing (3 months): 118 clicks, 6.5K impressions, sitemap fine (33 URLs, crawled 12 Dec). Bing's top recommendation: not enough inbound links from quality domains → backlinks (directories, Reddit/forum answers, local Toronto sites) are the next lever.
+
+## Log
+
+| Date | Step |
+|---|---|
+| 2026-12-13 | Branch, brief, 14 images generated (14 credits), publish script + workflow, price fixes, index thumbnails |
+| 2026-12-13 | 12 more articles (26 queued), old-page facts fixed, hotspots data page, calculators, recalls section, 12 more images (26 credits total) |
+| 2026-12-13 | Descriptions reverted, report wording, Product schema, Mike byline, IndexNow, GSC sitemap resubmitted |

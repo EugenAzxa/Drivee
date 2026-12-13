@@ -2,3 +2,8 @@
 videos/
 design-sources/
 _changes/
+
+# blog drafts waiting for publish (tools/publish-next-post.py)
+blog-queue/
+.github/
+tools/

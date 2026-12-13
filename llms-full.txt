@@ -1,13 +1,13 @@
 # Drivee
 
-> Drivee (drivee.ca) is an independent, Toronto-built web app for drivers in Canada and the United States. It does two things: (1) vehicle history - a free VIN check for any North American VIN and the paid Drivee Car Report, a full vehicle history report emailed within 5-60 minutes; (2) tickets - scan an Ontario parking or traffic ticket with AI and get a plain-English verdict on whether to pay or fight it, with deadlines and free guided dispute forms.
+> Drivee (drivee.ca) is an independent, Toronto-built web app for drivers in Canada and the United States. It does two things: (1) vehicle history - a free VIN check for any North American VIN and the paid Drivee Car Report, a full vehicle history report that opens in the browser with a PDF and is also emailed; (2) tickets - scan an Ontario parking or traffic ticket with AI and get a plain-English verdict on whether to pay or fight it, with deadlines and free guided dispute forms.
 
 Key facts:
 - Website: https://www.drivee.ca
 - Vehicle history works for any 17-character VIN from a car sold in Canada or the US. Ticket tools and the mobile mechanic are for Toronto / Ontario.
 - Free VIN check: decodes the VIN with the NHTSA vPIC government database and shows open safety recalls, an estimated market value and the make's documented weak points. No sign-up.
-- Drivee Car Report (paid): $19 CAD for the full vehicle history report (accident and damage history, odometer readings with a rollback check, previous owners and use type, title brands, theft records), or $30 CAD including an Ontario lien check. Paid by card through Stripe; the VIN is attached to the order automatically. The report is emailed from reports@drivee.ca, usually within 5-60 minutes of payment.
-- In Ontario, lien and registration history is also available from ServiceOntario in the Used Vehicle Information Package (UVIP, $20).
+- Drivee Car Report (paid): $17 CAD for one full vehicle history report (accident and damage history, odometer readings with a rollback check, previous owners and use type, title brands, theft records), $39 CAD for a 3-pack, $99 CAD for a 10-pack. Paid by card, Apple Pay or Google Pay through Stripe; the VIN is attached to the order automatically. The report opens in the browser with a downloadable PDF, and a copy is emailed from reports@drivee.ca. Drivee does not sell a lien check.
+- In Ontario, lien and registration history is available from ServiceOntario in the Used Vehicle Information Package (UVIP, $20).
 - Mobile mechanic pre-purchase inspection: a mechanic meets the buyer at the seller's location anywhere in the Greater Toronto Area, 24/7 on call, $100-150 CAD per trip (+$50 outside the GTA).
 - Ticket scanner: reads Toronto parking and Ontario traffic tickets and explains options and deadlines in plain English; the Early Resolution guided wizard is free. Drivee matches a scanned charge to vetted Ontario defence firms (X-Copper, Toronto Traffic Law, POINTTS, OTT Legal, HWY-LAW), all offering a free case review. Drivee takes no commission.
 - Drivee is independent and not affiliated with CARFAX, NHTSA, ServiceOntario, the City of Toronto, MTO or any law firm.
@@ -16,28 +16,31 @@ Key facts:
 ## Main pages
 
 - [Drivee](https://www.drivee.ca/): upload a ticket photo, get an instant plain-English verdict on whether to pay or fight it, the exact cost of waiting, and a matched shortlist of vetted Ontario paralegals offering a free case review
-- [Free VIN check and Drivee Car Report](https://www.drivee.ca/report.html): free VIN lookup for any Canadian or US car, sample report, buyer's checklist, and the paid full vehicle history report ($19 CAD, or $30 CAD with an Ontario lien check), emailed within 5-60 minutes
+- [Free VIN check and Drivee Car Report](https://www.drivee.ca/report.html): free VIN lookup for any Canadian or US car, sample report, buyer's checklist, and the paid full vehicle history report ($17 CAD, 3-pack $39, 10-pack $99)
 - [Drivee app](https://www.drivee.ca/app.html): ticket scanner, enforcement hotspot map, deadline reminders, legal verdicts
 - [Mobile mechanic - pre-purchase inspection](https://www.drivee.ca/mechanic.html): a mechanic checks the car at the seller's location anywhere in the GTA, $100-150 CAD per trip
 - [Toronto parking signs guide](https://www.drivee.ca/parking-signs/): how to read every Toronto parking sign, with deep pages on No Standing, permit parking and time limits
+- [Toronto's most ticketed parking spots (2025 data)](https://www.drivee.ca/toronto-parking-ticket-hotspots/): 2,051,175 Toronto parking tickets from City of Toronto open data - top addresses, streets, infractions, hours and out-of-province plates, with methodology
+- [Vehicle recalls by make and model (Canada)](https://www.drivee.ca/recalls/): every Transport Canada safety recall for 30 makes and 95 popular models, newest first, from the Motor Vehicle Safety Recalls Database
+- [Free calculators](https://www.drivee.ca/calculators/): Toronto parking ticket late fees, Ontario speeding ticket cost and demerit points, cost to import a car from the US to Canada
 - [Contact](https://www.drivee.ca/contact.html): contact form; email drivee.canada@gmail.com; replies usually same day
 
 
 ## Frequently cited answers
 
-- Toronto parking ticket late fees: day 16 adds a $15.39 address search fee, day 31 adds a $32.10 late payment fee, day 60 adds a $32.10 plate denial fee.
+- Toronto parking ticket late fees: day 16 adds a $15.77 address search fee, day 31 adds a $32.90 late payment fee, day 60 adds a $32.90 plate denial fee.
 - Before buying a used car, check: cold start and steady idle (~750 rpm), fresh oil leaks, exhaust smoke colour (blue = oil, white = coolant, black = rich), transmission engagement under one second, rust on wheel arches and rockers, and oil condition (milky oil means coolant intrusion - walk away).
 - A VIN is 17 characters and never contains the letters I, O or Q.
-- A Drivee Car Report arrives by email from reports@drivee.ca, usually within 5-60 minutes of payment. If it has not arrived after an hour, check Spam or Promotions, then email drivee.canada@gmail.com.
+- A Drivee Car Report opens in the browser right after payment, and a copy is emailed from reports@drivee.ca. If the email has not arrived after an hour, check Spam or Promotions, then email drivee.canada@gmail.com.
 
 
 ---
 
-# Free VIN Check Canada - Vehicle History Report & Lien Check
+# Free VIN Check Canada - Vehicle History Report
 
 URL: https://www.drivee.ca/report.html
 
-Free VIN lookup for any car in Canada: specs, open recalls, market value and known problems. Full vehicle history report from $19 - accidents, odometer rollback, previous owners, Ontario lien check.
+Free VIN lookup for any car in Canada: specs, open recalls, CAD market value and known problems. Full Drivee vehicle history report from $17 CAD - 3-pack $39, 10-pack $99.
 
 ## Questions and answers
 
@@ -47,11 +50,11 @@ Yes. The free check decodes any 17-character VIN and shows the vehicle's make, m
 
 ### What does the full Drivee report include?
 
-The full report ($19 CAD) covers the specific vehicle's accident and damage history, odometer readings with a rollback check, previous owners and use type, and theft records. It is delivered to your email, usually within 5-60 minutes. For $30 it also includes an Ontario lien check.
+The full Drivee Canadian report ($17 CAD single, $39 CAD 3-pack, or $99 CAD 10-pack) unlocks instant live generation in your browser plus downloadable PDF: accident and damage records, odometer rollback chart in km, ownership timeline, theft/brand status and Transport Canada recalls.
 
-### How do I check for a lien on a used car in Ontario?
+### How do I check for a lien on a used car in Canada?
 
-Two ways: buy the Used Vehicle Information Package (UVIP, about $20) from ServiceOntario yourself, or order the Drivee $30 report which bundles the lien check with the full vehicle history in one document.
+Drivee retired the $30 Ontario lien add-on so single reports could drop from $19 to $17 CAD and multi-vehicle packs could save up to 42%. For a registered lien check before paying, run an Ontario ServiceOntario UVIP ($20) or your province's PPSA registry, and pair it with a Drivee vehicle history dossier.
 
 ### Can a VIN check detect odometer rollback?
 
@@ -91,7 +94,7 @@ They are three tiers of the same idea, not synonyms. No Parking is the mildest: 
 
 ### How long can I park on a Toronto street with no sign?
 
-Toronto's default rule outside the downtown core is 3-hour parking. If no other sign restricts the block, you can park for up to 3 hours before being ticketed.
+Toronto's default rule is 3-hour parking on any city street. If no other sign restricts the block, you can park for up to 3 hours before being ticketed.
 
 ### Can I park in a permit zone without a permit?
 
@@ -107,7 +110,7 @@ No. A fire route is a designated fire-truck access lane. Parking is prohibited a
 
 ### Does a snow route sign mean I can never park there?
 
-No. Snow route signs are posted year-round, but the parking ban only activates during declared snow emergencies. Once active, any vehicle on the route is ticketed and towed without further warning.
+No. Snow route signs are posted year-round, but the parking ban only activates when the City declares a major snow storm condition. Once active, any vehicle on the route can be ticketed (the fine can be up to $500) and towed without further warning.
 
 ### Can I use an EV charging spot if I drive an EV but am not charging?
 
@@ -317,7 +320,7 @@ Ask the seller for the Used Vehicle Information Package, which includes lien inf
 
 ### Does a vehicle history report show liens?
 
-Not always. Many history reports focus on accidents, brands, odometer and ownership, and sell lien checks separately for specific provinces. Drivee's $30 plan includes an Ontario lien check. For other provinces or US states, use the provincial registry or the state title record.
+Not always. Many history reports focus on accidents, brands, odometer and ownership, and sell lien checks separately for specific provinces. Drivee's report doesn't include a lien check, so in Ontario use the $20 UVIP or a PPSA search. For other provinces or US states, use the provincial registry or the state title record.
 
 ### What is a lien release letter?
 
@@ -2282,7 +2285,7 @@ Toronto operates a residential on-street permit program under Toronto Municipal 
 
 Outside those permit hours, anyone can park there for free unless another sign (e.g. street cleaning, rush-hour no-stopping) takes over. Inside permit hours, only vehicles displaying a valid permit for that specific area can park there. A permit for Area 5C does not get you legal parking in Area 5B even if the streets touch each other.
 
-**Temporary permits** for visitors are available online at toronto.ca for around $9.27 per day (2026 rate). They're worth knowing about - they cost less than most parking tickets and they take five minutes to set up.
+**Temporary permits** for visitors are available online at toronto.ca for $20.74 for 24 hours, $29.97 for 48 hours, or $44.94 for 7 days, plus HST (2026 rates). They're worth knowing about - they cost less than most parking tickets and they take five minutes to set up.
 
 ## Rush-hour overrides
 
@@ -2296,9 +2299,9 @@ Rush-hour windows start before most workdays begin. If you park late at night on
 
 ## Snow routes and winter
 
-During declared snow emergencies, Toronto's **Major Snow Removal Routes** become no-parking corridors regardless of any other sign. The declaration is announced via the city's alert system, posted on toronto.ca, and pushed through major news channels. Once it's in effect, ploughs run continuously and any vehicle on a marked snow route can be ticketed and towed without further warning.
+When the City declares a **major snow storm condition**, parking is prohibited on Toronto's designated **snow routes** regardless of any other sign. Most snow routes are in the downtown core, and they include every streetcar route. The declaration is announced through the media and on toronto.ca. Once it's in effect, any vehicle on a marked snow route can be ticketed (the fine can be up to $500) and towed without further warning.
 
-Snow-route signs themselves are blue with a snowflake symbol; they're posted year-round so you can identify a snow route any time. The temporary parking ban only activates during a declared emergency.
+Snow-route signs themselves are white, with a red circle and slash over a black "P", the words "SNOW ROUTE", and a yellow tow-away panel underneath showing a tow truck. They're posted year-round so you can identify a snow route any time. The temporary parking ban only activates during a declared major snow storm condition.
 
 ## Curb paint vs. signs - when they disagree
 
@@ -2750,44 +2753,44 @@ Check my ticket - free
 
 ## Day 1 - the ticket itself
 
-A Toronto parking ticket - formally a **Penalty Notice** under the Administrative Penalty System - is issued either on your windshield by a Parking Enforcement Officer, or mailed to the registered plate-holder for camera-captured violations (rush-hour no-stopping zones, school-zone enforcement, etc.). The penalty is the amount printed on the notice - typically **$30 to $150** depending on the bylaw section.
+A Toronto parking ticket - formally a **Penalty Notice** under the Administrative Penalty System - is issued either on your windshield by a Parking Enforcement Officer, or mailed to the registered plate-holder's address on file with the MTO if the driver pulls away before the ticket can be attached. The penalty is the amount printed on the notice - typically **$30 to $150** depending on the bylaw section.
 
 As of Day 1, you have three options: pay it, dispute it, or do nothing. All three start a different clock.
 
 ## Day 15 - the first late penalty
 
-Day 15 is the first hard deadline. If you haven't paid and haven't filed for a screening review, the city adds an **administrative late fee** - usually around $25–$35 depending on the underlying penalty. A $50 ticket becomes ~$75–$85 in one day.
+Day 15 is the first hard deadline. If you haven't paid and haven't filed for a screening review, on Day 16 the city adds a flat **vehicle owner/address search fee of $15.77** and mails a Notice of Overdue Parking Penalty. A $50 ticket becomes $65.77 overnight. Two more fees follow: a $32.90 late payment fee on Day 31 and a $32.90 plate denial enforcement fee on Day 60. These amounts come from By-law 1120-2026, in force since March 26, 2026; the City's fee page may still list the older $15.39 and $32.10.
 
 Critically, Day 15 is also the deadline to file a **screening review without a late fee being added**. Filing within 15 days pauses the clock. Late fees don't accrue while a screening is pending. So even if you intend to fight, file before Day 15 - not on Day 14 with no preparation, but file at minimum a placeholder request and supplement the evidence after.
 
 ## Day 30 - the screening window starts to close
 
-Between Day 15 and Day 75 you can still request a screening review, but the late fee added at Day 15 is permanent (it won't refund unless you win cancellation outright). Inside this window, the city's collections process is internal - no third parties, no credit reporting, no surprise.
+From Day 16 to Day 60 you can still ask for an **extension of time to dispute**, but only with extenuating circumstances, and after Day 30 that request has to be made in person. Fees already added are permanent (they won't refund unless you win cancellation outright). On Day 31 the city adds the **$32.90 late payment fee** without sending a separate notice. On Day 40 it mails a **Notice of Default** listing the total owing - penalty plus fees - and a due date.
 
-## Day 75 - escalation
+## Day 60 - escalation
 
-Around the 75-day mark - the exact day can shift based on processing - the city moves the file out of the soft-collection bucket and toward enforcement. Two things happen:
+If the penalty and fees are still unpaid on Day 60, the city moves the file out of the soft-collection bucket and toward enforcement. Two things happen:
 
-1. The screening-review option closes. After this point, you can only contest through a hearing review if you have very specific grounds, and the city's default position is no.
-2. The file is referred to **licence-plate denial** at the Ministry of Transportation Ontario.
+1. The dispute window closes. Day 60 is the last day to ask for an extension of time to dispute, and a hearing review is only available after a screening decision.
+2. A **$32.90 plate denial enforcement fee** is added and the file is referred to **licence-plate denial** at the Ministry of Transportation Ontario.
 
 ## Licence-plate denial at the MTO
 
 Licence-plate denial is the real teeth in Toronto's enforcement. Once a ticket is sent to the MTO for denial:
 
-- **You cannot renew your plate sticker** until the full balance is paid - original penalty plus all late fees and administration fees.
+- **Your plate won't be renewed** - automatically or manually - until the full balance - original penalty plus all late fees and administration fees - is paid at ServiceOntario.
 - **You cannot transfer the plate** to a new vehicle.
 - **You cannot register a newly purchased vehicle** under your name if you have an outstanding plate-denial flag.
 
-Plate denial does not include towing your car, suspending your driver's licence, or garnishing wages. But functionally, if you can't renew your plate, you can't drive - Ontario requires a valid plate sticker for any vehicle on public roads, and the absence of one is itself a Highway Traffic Act offence.
+Plate denial itself does not suspend your driver's licence or garnish wages. Towing is a separate risk: if you have three or more tickets left unpaid and undisputed, with more than 120 days since the last one, the city treats you as a habitual offender and can tow your car when it's found parked illegally. And functionally, if your plate can't be renewed, you can't drive - Ontario requires a valid licence plate for any vehicle on public roads, and driving on an expired plate is itself a Highway Traffic Act offence.
 
 **Plate denial is forever**
 
-There's no statute of limitations on a plate-denial flag. A ticket from 2017 still blocks a 2026 sticker renewal. Some Toronto drivers discover ten-year-old tickets only when they try to register a new car. The fee schedule by then has stacked into the hundreds.
+There's no statute of limitations on a plate-denial flag. A ticket from 2017 still blocks a 2026 plate renewal. Some Toronto drivers discover ten-year-old tickets only when they try to register a new car. By then every ticket carries the full set of fees, and a few old tickets can easily stack into the hundreds.
 
 ## Does it affect my credit?
 
-**Toronto parking tickets are not reported to credit bureaus.** The city handles collection internally through the plate-denial mechanism described above; it does not refer unpaid parking penalties to commercial collection agencies the way some U.S. cities do, and it does not file judgements against drivers.
+**Credit is not the city's main lever.** Toronto collects unpaid parking penalties mainly through the plate-denial mechanism described above. It isn't the only tool, though: toronto.ca says unpaid tickets can also go to conventional collection, including collection agencies (that is the route for vehicles with an accessible parking permit, which are exempt from habitual-offender towing), and a debt sent to a collection agency can end up on your credit report.
 
 The trade-off is that the plate-denial system is much harder to ignore than a credit-report hit. A bad credit score affects mortgages and loans. A plate-denial flag affects whether your car can legally be on the road tomorrow.
 
@@ -2799,12 +2802,12 @@ Outside of that case, every day after Day 15 is a day you're paying for. If you'
 
 ## What to do right now
 
-If you have an unpaid Toronto parking ticket sitting in your glove compartment or your email inbox, the right move depends on the age:
+If you have an unpaid Toronto parking ticket sitting in your glove compartment or your mailbox, the right move depends on the age:
 
-- **Less than 15 days old** - file a screening review today, even if you intend to pay. It locks the rate and gives you 4–6 weeks to think. Worst case you pay the original amount; best case it's cancelled. (Full dispute guide.)
-- **15–75 days old** - pay or dispute, but don't wait. Late fees won't refund. If you have strong dispute grounds, file the screening review.
-- **Over 75 days old** - pay it before your next sticker renewal. The plate-denial flag is the real cost.
-- **Years old** - call the city's parking enforcement line (311) and ask for the current balance on the file. Sometimes long-old penalties can be settled in a lump sum without the full late-fee stack.
+- **Less than 15 days old** - file a screening review today, even if you intend to pay. It locks the rate, and payment isn't required until a decision is made (the City's current turnaround is up to 10 months). Worst case you pay the original amount; best case it's cancelled. (Full dispute guide.)
+- **16 to 60 days old** - pay, or ask for an extension of time to dispute if you have strong grounds and extenuating circumstances (in person after Day 30). Don't wait - late fees won't refund.
+- **Over 60 days old** - pay it at ServiceOntario before your plate is due for renewal. The plate-denial flag is the real cost.
+- **Years old** - call the city's parking enforcement line (311) and ask for the current balance on the file. Once a ticket is in plate denial, payment is only accepted at ServiceOntario.
 
 
 ---
@@ -2832,7 +2835,7 @@ Check my ticket - free
 
 For most of the city's history, parking tickets were tried in Provincial Offences Court the same way speeding tickets were - you'd get a court date, show up, and tell a justice your story. In 2017 the city moved parking penalties out of court and into its own internal review process: the **Administrative Penalty System**. Two things changed that matter.
 
-First, you no longer dispute in front of a judge. You dispute in front of city-employed **Screening Officers** (paperwork review) and, if you keep going, **Hearing Officers** (a short in-person or telephone hearing). Second, the grounds you can raise are narrower and stricter than they were in court. You can't argue you didn't deserve the ticket because it was "only five minutes" or "everyone parks here." The officer can only cancel a penalty on specific, enumerated grounds.
+First, you no longer dispute in front of a judge. You dispute in front of city-employed **Screening Officers** (paperwork review) and, if you keep going, **Hearing Officers** (a short hearing, usually held online by video conference). Second, the grounds you can raise are narrower and stricter than they were in court. You can't argue you didn't deserve the ticket because it was "only five minutes" or "everyone parks here." The officer can only cancel a penalty on specific, enumerated grounds.
 
 The good news: the process is genuinely designed to handle non-lawyers. There's no filing fee. You don't need representation. And the screening stage is done entirely by document - no time off work, no parking downtown to fight a parking ticket.
 
@@ -2848,21 +2851,21 @@ The single most common reason Toronto drivers lose the right to dispute a ticket
 
 **Don't wait**
 
-Once a ticket goes to licence-plate denial at the MTO, you cannot renew your plate sticker until the full balance - original fine plus late fees - is paid. The dispute window closes too. File a screening request inside the 15-day window even if your evidence isn't fully ready; you can supplement later.
+Once a ticket goes to licence-plate denial at the MTO, your licence plate won't be renewed (automatically or manually) and no new plates will be issued to you until the full balance - original fine plus fees - is paid at ServiceOntario. The dispute window closes too. File a screening request inside the 15-day window even if your evidence isn't fully ready; you can supplement later.
 
 ## Step 1 - Screening review
 
-The screening review is the first stop, and for most tickets it's the only stop. You submit your dispute in writing (online at toronto.ca, by mail, or in person at a screening office). A Screening Officer reads your letter and your evidence, then issues one of three outcomes:
+The screening review is the first stop, and for most tickets it's the only stop. You submit your dispute in writing (online at toronto.ca, or in person at the North York Civic Centre or Metro Hall counters - the review itself isn't done at the counter). A Screening Officer reads your letter and your evidence, then issues one of three outcomes:
 
 1. **Cancellation** - the penalty is wiped.
 2. **Reduction** - the penalty is lowered, usually when there's a partial argument.
 3. **Affirmation** - the penalty stands. You can then request a hearing review.
 
-Decisions usually come by mail within four to six weeks. While the screening is pending the late fees pause - that alone is a reason to file even if you're not optimistic.
+Don't expect a quick answer: the City says the current turnaround for a screening decision is up to 10 months. While the screening is pending the late fees pause and payment isn't required - that alone is a reason to file even if you're not optimistic.
 
 ## Step 2 - Hearing review
 
-If the screening result isn't what you wanted, you can request a hearing review within **30 days**. A hearing is a short proceeding - typically 15–20 minutes - held in person or by phone in front of a Hearing Officer who is independent of the city's parking enforcement unit. You can bring witnesses, photographs, and any other evidence.
+If the screening result isn't what you wanted, you can request a hearing review within **15 days** of the screening decision. A hearing is a short proceeding - typically 15–20 minutes - held online by video conference (in person only if you need an accommodation) in front of a Hearing Officer who is independent of the city's parking enforcement unit. You can bring witnesses, photographs, and any other evidence.
 
 The Hearing Officer's decision is final at the municipal level. Beyond that, your only recourse is judicial review at the Ontario Superior Court - which is genuinely a courtroom and almost never economical for a single ticket.
 
