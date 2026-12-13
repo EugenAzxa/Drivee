@@ -1,0 +1,497 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>US to Canada Car Import Cost Calculator (2026) - Drivee</title>
+<meta name="description" content="Free calculator: what it costs to import a car from the US to Canada in 2026. Duty, the 25% US surtax, GST, A/C tax, green levy, RIV fee and provincial tax."/>
+<link rel="canonical" href="https://www.drivee.ca/calculators/import-car-from-us-cost/"/>
+
+<meta property="og:type" content="website"/>
+<meta property="og:site_name" content="Drivee"/>
+<meta property="og:title" content="US to Canada Car Import Cost Calculator (2026)"/>
+<meta property="og:description" content="Enter the US price. See duty, the US surtax, GST, excise taxes, the RIV fee and provincial tax before you buy."/>
+<meta property="og:url" content="https://www.drivee.ca/calculators/import-car-from-us-cost/"/>
+<meta property="og:image" content="https://www.drivee.ca/og-image.png"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta property="og:locale" content="en_CA"/>
+
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=IBM+Plex+Serif:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="/blog/blog.css"/>
+<style>
+.calc { background: var(--paper); border: 1px solid var(--line); border-radius: 16px; padding: 24px; margin: 28px 0; }
+.calc h2 { font-size: 20px; font-weight: 700; color: var(--ink); margin: 0 0 16px; }
+.calc h3 { font-size: 15px; font-weight: 700; color: var(--ink2); margin: 8px 0 12px; }
+.calc .row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 16px; }
+.calc .field { min-width: 0; }
+.calc label, .calc legend { display: block; font-size: 14px; font-weight: 600; color: var(--ink); margin-bottom: 6px; }
+.calc fieldset { border: 0; margin: 0; padding: 0; }
+.calc .choice { display: inline-flex; align-items: center; gap: 8px; font-weight: 500; margin: 0 18px 6px 0; font-size: 15px; color: var(--ink2); }
+.calc input[type=number], .calc input[type=date], .calc select {
+  width: 100%; font: inherit; font-size: 16px; color: var(--ink);
+  padding: 10px 12px; border: 1px solid rgba(11,20,48,0.18); border-radius: 10px; background: #fff;
+}
+.calc select:disabled { background: var(--bg2); color: var(--ink3); }
+.calc input[type=radio], .calc input[type=checkbox] { width: 18px; height: 18px; accent-color: var(--blue); margin: 0; flex: none; }
+.calc input:focus-visible, .calc select:focus-visible, .calc button:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+.calc .hint { font-size: 13px; line-height: 1.45; color: var(--ink3); margin-top: 5px; }
+.calc .hint a { font-weight: 600; }
+.calc button { font: inherit; font-weight: 700; font-size: 15px; background: var(--blue); color: #fff; border: 0; border-radius: 999px; padding: 12px 24px; cursor: pointer; }
+.calc button:hover { background: var(--blue-d); }
+.calc .err { color: var(--red); font-size: 14px; font-weight: 600; margin-top: 10px; }
+.result { margin-top: 22px; background: var(--blue-50); border-radius: 12px; padding: 20px 22px; }
+.result .label { font-size: 13px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: var(--ink2); }
+.result .big { font-family: var(--mono); font-size: 34px; font-weight: 800; color: var(--ink); letter-spacing: -1px; margin: 4px 0 6px; }
+.result p { font-size: 15px; line-height: 1.55; color: var(--ink2); margin: 6px 0 0; }
+.result p strong { color: var(--ink); }
+.tbl-wrap { overflow-x: auto; margin-top: 16px; }
+table.breakdown { width: 100%; border-collapse: collapse; font-size: 14px; background: var(--paper); border-radius: 10px; overflow: hidden; }
+table.breakdown th, table.breakdown td { padding: 10px 12px; text-align: left; border-bottom: 1px solid var(--line); vertical-align: top; color: var(--ink2); }
+table.breakdown th { font-size: 12px; font-weight: 700; letter-spacing: 0.5px; text-transform: uppercase; color: var(--ink3); }
+table.breakdown td.num { font-family: var(--mono); text-align: right; white-space: nowrap; color: var(--ink); }
+table.breakdown tr.sub td { font-weight: 700; color: var(--ink); background: rgba(45,99,240,0.05); }
+table.breakdown tr.total td { font-weight: 800; color: var(--ink); border-bottom: 0; }
+.disclaimer { font-size: 13px; line-height: 1.5; color: var(--ink3); margin-top: 14px; }
+@media (max-width: 600px) { .calc { padding: 18px; } .calc .row { grid-template-columns: 1fr; } .result .big { font-size: 28px; } }
+</style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "US to Canada Car Import Cost Calculator",
+      "url": "https://www.drivee.ca/calculators/import-car-from-us-cost/",
+      "description": "Estimates the government charges for importing a used car from the US to Canada: customs duty, the 25% surtax on US-origin vehicles, GST, the air conditioning excise tax, the green levy, the RIV fee and provincial tax at registration.",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "Any",
+      "isAccessibleForFree": true,
+      "inLanguage": "en-CA",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "CAD"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Drivee",
+        "url": "https://www.drivee.ca/"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do I pay duty on a car bought in the US?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not if it qualifies as originating under CUSMA, which generally covers vehicles built in Canada, the US or Mexico. A car built outside North America, such as a German- or Japanese-built model bought in the US, pays the 6.1% Most-Favoured-Nation duty rate. Duty is separate from the 25% surtax on US-origin vehicles."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there a 25% tariff on cars imported from the US to Canada?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, as of the latest CBSA notices. Since April 9, 2025, Canada has charged a 25% surtax on new and used motor vehicles that originate in the US. For a CUSMA-qualifying vehicle, 15% of the value is excluded by default, so the surtax works out to 21.25% of the value. Trade measures change, so check the CBSA's current notices in the week you buy."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much is the RIV fee?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "$325 plus GST/PST or HST for a vehicle registered with the Registrar of Imported Vehicles on Form 1. Vehicles 15 years old or more are not regulated under the Motor Vehicle Safety Act and skip the RIV program."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I pay HST at the border when I import a car into Ontario?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The CBSA collects only the 5% GST at the border. The 8% provincial part of the HST is paid at ServiceOntario when you register the vehicle."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Drivee",
+          "item": "https://www.drivee.ca/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Calculators",
+          "item": "https://www.drivee.ca/calculators/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "US to Canada car import cost calculator",
+          "item": "https://www.drivee.ca/calculators/import-car-from-us-cost/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script src="/assets/js/dv-analytics.js"></script>
+</head>
+<body>
+
+<nav class="top">
+  <a href="/" class="brand" style="text-decoration:none">Drivee<span class="dot">.</span></a>
+  <div class="links">
+    <a href="/">Home</a>
+    <a href="/calculators/">Calculators</a>
+    <a href="/blog/">Blog</a>
+    <a href="/#app">Get the app</a>
+  </div>
+  <a href="/#scan" class="cta">Scan your ticket →</a>
+</nav>
+
+<article class="article-wrap">
+
+  <div class="crumbs">
+    <a href="/">Drivee</a><span class="sep">/</span><a href="/calculators/">Calculators</a><span class="sep">/</span>Importing
+  </div>
+
+  <h1 class="article-title">US to Canada car import cost calculator</h1>
+
+  <div class="article-meta">
+    <span class="author">Mike, Drivee Editorial</span>
+    <span class="dot"></span>
+    <span>Rates last checked: December 2026</span>
+  </div>
+
+  <p class="lead">
+    Enter the US price and a few details about the car. You get every government charge between the US seller and Canadian plates: duty, the US surtax, GST, excise taxes, the RIV fee and provincial tax, in Canadian dollars.
+  </p>
+
+  <div class="callout warn">
+    <strong>The 25% surtax changes the math</strong>
+    <p>Since April 9, 2025, Canada has charged a 25% surtax on new and used vehicles that originate in the US, including CUSMA vehicles (on 85% of the value by default). On a US-built car it is usually the biggest line. Check the CBSA's current customs notices in the week you buy.</p>
+  </div>
+
+  <form class="calc" id="im-form" novalidate>
+    <h2>The car</h2>
+    <div class="row">
+      <div class="field">
+        <label for="im-price">Purchase price (USD)</label>
+        <input type="number" id="im-price" name="price" min="1" max="10000000" step="1" value="20000" inputmode="decimal"/>
+      </div>
+      <div class="field">
+        <label for="im-rate">Exchange rate (CAD per 1 USD)</label>
+        <input type="number" id="im-rate" name="rate" min="0.5" max="3" step="0.0001" value="1.4371" inputmode="decimal" aria-describedby="im-rate-hint"/>
+        <div class="hint" id="im-rate-hint">Example: Bank of Canada rate for December 11, 2026. Replace it with <a href="https://www.bankofcanada.ca/rates/exchange/daily-exchange-rates/" rel="noopener">today's rate</a>.</div>
+      </div>
+    </div>
+    <div class="row">
+      <div class="field">
+        <label for="im-prov">Province where you'll register it</label>
+        <select id="im-prov" name="province">
+          <option value="ON" selected>Ontario</option>
+          <option value="AB">Alberta</option>
+          <option value="NS">Nova Scotia</option>
+          <option value="NB">New Brunswick</option>
+          <option value="NL">Newfoundland and Labrador</option>
+          <option value="PE">Prince Edward Island</option>
+          <option value="TERR">Yukon, Northwest Territories or Nunavut</option>
+          <option value="OTHER">BC, Quebec, Manitoba or Saskatchewan</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="im-origin">Where it was built</label>
+        <select id="im-origin" name="origin" aria-describedby="im-origin-hint">
+          <option value="US" selected>United States</option>
+          <option value="CA">Canada</option>
+          <option value="MX">Mexico</option>
+          <option value="OTHER">Outside North America</option>
+        </select>
+        <div class="hint" id="im-origin-hint">First character of the VIN: 1, 4 or 5 is the US, 2 is Canada, 3 is Mexico.</div>
+      </div>
+    </div>
+    <div class="row">
+      <div class="field">
+        <label for="im-cusma">Qualifies as originating under CUSMA</label>
+        <select id="im-cusma" name="cusma" aria-describedby="im-cusma-hint">
+          <option value="yes" selected>Yes</option>
+          <option value="no">No</option>
+        </select>
+        <div class="hint" id="im-cusma-hint">Most cars built in North America do. Ask the manufacturer or a broker if unsure.</div>
+      </div>
+      <div class="field">
+        <label for="im-type">Type of vehicle</label>
+        <select id="im-type" name="type" aria-describedby="im-type-hint">
+          <option value="passenger" selected>Car, SUV, station wagon or van</option>
+          <option value="exempt">Pickup truck, 10+ passenger van, ambulance or hearse</option>
+        </select>
+        <div class="hint" id="im-type-hint">Decides whether the green levy can apply.</div>
+      </div>
+    </div>
+    <div class="row">
+      <div class="field">
+        <label class="choice"><input type="checkbox" id="im-ac" name="ac" checked/> Has air conditioning</label>
+        <label class="choice"><input type="checkbox" id="im-riv" name="riv" checked/> Under 15 years old (RIV program)</label>
+      </div>
+      <div class="field">
+        <label class="choice"><input type="checkbox" id="im-2007" name="after2007" checked/> First put into service after March 19, 2007</label>
+      </div>
+    </div>
+    <h3>Fuel consumption (optional, for the green levy)</h3>
+    <div class="row">
+      <div class="field">
+        <label for="im-city">City rating (L/100 km)</label>
+        <input type="number" id="im-city" name="city" min="0" max="50" step="0.1" placeholder="e.g. 14.5" inputmode="decimal" aria-describedby="im-fuel-hint"/>
+      </div>
+      <div class="field">
+        <label for="im-hwy">Highway rating (L/100 km)</label>
+        <input type="number" id="im-hwy" name="hwy" min="0" max="50" step="0.1" placeholder="e.g. 10.2" inputmode="decimal" aria-describedby="im-fuel-hint"/>
+      </div>
+    </div>
+    <div class="hint" id="im-fuel-hint" style="margin:-6px 0 16px">Leave blank if the car uses under 13 L/100 km combined. We weight it 55% city and 45% highway, as the CRA does. From US mpg: L/100 km = 235.21 / mpg.</div>
+    <button type="submit">Calculate</button>
+    <div class="err" id="im-err" role="alert"></div>
+
+    <div class="result" id="im-result" aria-live="polite">
+      <div class="label">Government charges, estimated</div>
+      <div class="big" id="im-total">$10,621.77 CAD</div>
+      <p id="im-summary">Example: a US-built, CUSMA-qualifying car bought for $20,000 USD and registered in Ontario.</p>
+      <div class="tbl-wrap">
+        <table class="breakdown">
+          <thead><tr><th scope="col">Charge</th><th scope="col">How it's worked out</th><th scope="col">Amount</th></tr></thead>
+          <tbody id="im-rows"></tbody>
+        </table>
+      </div>
+    </div>
+    <p class="disclaimer">Estimate only, not tax, customs or legal advice. The CBSA values the car and decides origin, duty and surtax at the border, and your province sets the value it taxes. Rates can change without notice.</p>
+  </form>
+
+  <div class="app-cta">
+    <h3>Check the VIN before you send money south</h3>
+    <p>The Drivee Car Report works with US VINs: free identity, open recalls and an estimated value, plus a paid full history with accidents, odometer readings and title records.</p>
+    <a href="/report.html">Check a VIN - free →</a>
+  </div>
+
+  <div class="body">
+
+    <h2 id="charges">What each charge is</h2>
+    <ul>
+      <li><strong>Value for duty:</strong> what you paid, converted to Canadian dollars. Every percentage below starts from this.</li>
+      <li><strong>Customs duty:</strong> 0% for a vehicle that qualifies under CUSMA. A car built outside North America pays the 6.1% Most-Favoured-Nation rate, even when you buy it in the US.</li>
+      <li><strong>US surtax:</strong> 25% on vehicles that originate in the US, new or used. If the car qualifies under CUSMA, 15% of the value is excluded by default (Canadian and Mexican content), so the surtax is 25% of 85%. A larger exclusion needs proof of the content. Cars built in Canada or Mexico don't pay it.</li>
+      <li><strong>Air conditioning excise tax:</strong> $100 on a vehicle with A/C.</li>
+      <li><strong>Green levy:</strong> an excise tax on fuel-inefficient cars, SUVs, station wagons and vans put into service after March 19, 2007. $1,000 at 13 to under 14 L/100 km weighted, rising $1,000 per litre to $4,000 at 16 or more. Pickup trucks, vans for 10 or more passengers, ambulances and hearses are exempt.</li>
+      <li><strong>GST:</strong> 5% at the border on the duty-paid value: the car's value plus the duty, surtax and excise taxes.</li>
+      <li><strong>RIV fee:</strong> $325 plus GST/PST or HST, for vehicles under 15 years old. You pay it to the Registrar of Imported Vehicles after you cross. We apply the tax rate of the province you pick, assuming you cross there.</li>
+      <li><strong>Provincial tax:</strong> collected when you register the car, not at the border.</li>
+    </ul>
+
+    <h2 id="ontario">Ontario and the other HST provinces</h2>
+    <p>The CBSA collects only the 5% GST when you import a vehicle. In Ontario, the 8% provincial part of the HST is paid at ServiceOntario when you register it. Nova Scotia (9% provincial part), New Brunswick, Newfoundland and Labrador and Prince Edward Island (10% each) also collect their part at registration. The province decides the value it taxes, so we estimate it on the purchase price in Canadian dollars.</p>
+    <p>For BC, Quebec, Manitoba and Saskatchewan we don't calculate provincial tax, because each has its own rules for vehicles brought in from outside Canada. Ask your provincial registry before you buy. Alberta and the territories have no provincial sales tax.</p>
+
+    <h2 id="excluded">Not included in this estimate</h2>
+    <ul>
+      <li>repairs or parts needed to pass the federal RIV inspection, such as daytime running lights or a recall fix,</li>
+      <li>US costs: dealer documentation and title fees, US state taxes if charged, and the AES export filing by a freight forwarder or broker,</li>
+      <li>transport, fuel, hotels and time off to pick up the car,</li>
+      <li>a customs broker, if you use one,</li>
+      <li>your provincial safety inspection, plates, registration and insurance,</li>
+      <li>the difference between your bank's or card's exchange rate and the rate you enter.</li>
+    </ul>
+    <p>For the step-by-step process, read <a href="/blog/import-car-from-us-to-canada.html">how to import a car from the US to Canada</a>.</p>
+
+    <h2 id="faq">Common questions</h2>
+
+    <h3>Do I pay duty on a car bought in the US?</h3>
+    <p>Not if it qualifies as originating under CUSMA, which generally covers vehicles built in Canada, the US or Mexico. A car built outside North America, such as a German- or Japanese-built model bought in the US, pays the 6.1% Most-Favoured-Nation duty rate. Duty is separate from the 25% surtax on US-origin vehicles.</p>
+
+    <h3>Is there a 25% tariff on cars imported from the US to Canada?</h3>
+    <p>Yes, as of the latest CBSA notices. Since April 9, 2025, Canada has charged a 25% surtax on new and used motor vehicles that originate in the US. For a CUSMA-qualifying vehicle, 15% of the value is excluded by default, so the surtax works out to 21.25% of the value. Trade measures change, so check the CBSA's current notices in the week you buy.</p>
+
+    <h3>How much is the RIV fee?</h3>
+    <p>$325 plus GST/PST or HST for a vehicle registered with the Registrar of Imported Vehicles on Form 1. Vehicles 15 years old or more are not regulated under the Motor Vehicle Safety Act and skip the RIV program.</p>
+
+    <h3>Do I pay HST at the border when I import a car into Ontario?</h3>
+    <p>No. The CBSA collects only the 5% GST at the border. The 8% provincial part of the HST is paid at ServiceOntario when you register the vehicle.</p>
+
+    <h2 id="sources">Sources</h2>
+    <ul>
+      <li><a href="https://www.cbsa-asfc.gc.ca/publications/dm-md/d19/d19-12-1-eng.html" rel="noopener">Memorandum D19-12-1: Importing vehicles into Canada (A/C tax, green levy, provincial tax at licensing) - CBSA</a></li>
+      <li><a href="https://www.cbsa-asfc.gc.ca/publications/cn-ad/cn25-15-eng.html" rel="noopener">Customs Notice 25-15: United States Surtax Order (Motor Vehicles 2025) - CBSA</a></li>
+      <li><a href="https://www.cbsa-asfc.gc.ca/publications/cn-ad/cn26-23-eng.html" rel="noopener">Customs Notice 26-23: United States Surtax Order (2026) - CBSA</a></li>
+      <li><a href="https://www.cbsa-asfc.gc.ca/trade-commerce/tariff-tarif/2026/html/00/ch87-eng.html" rel="noopener">Customs Tariff 2026, Chapter 87 (6.1% MFN rate, heading 87.03) - CBSA</a></li>
+      <li><a href="https://www.cbsa-asfc.gc.ca/publications/dm-md/d13/d13-10-2-eng.html" rel="noopener">Memorandum D13-10-2: Used automobiles (6.1% on a European-built car imported from the US) - CBSA</a></li>
+      <li><a href="https://www.cbsa-asfc.gc.ca/publications/dm-md/d2/d2-3-6-eng.html" rel="noopener">Memorandum D2-3-6: GST only at import for specified motor vehicles, 5% of duty-paid value - CBSA</a></li>
+      <li><a href="https://www.cbsa-asfc.gc.ca/publications/cn-ad/cn20-26-eng.html" rel="noopener">Customs Notice 20-26: RIV program fee ($325 plus tax) - CBSA</a></li>
+      <li><a href="https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/currate/current-rates-excise-taxes.html" rel="noopener">Current rates of excise taxes (A/C and fuel-inefficient vehicles) - CRA</a></li>
+      <li><a href="https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/charge-collect-which-rate/calculator.html" rel="noopener">GST/HST rates by province - CRA</a></li>
+      <li><a href="https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/b-081/application-hst-imports.html" rel="noopener">Application of the HST to imports (provincial part at registration) - CRA</a></li>
+      <li><a href="https://www.ontario.ca/document/harmonized-sales-tax-hst/hst-motor-vehicles-boats-and-aircraft" rel="noopener">HST: specified motor vehicles - ontario.ca</a></li>
+      <li><a href="https://tc.canada.ca/en/road-transportation/importing-vehicle/importing-vehicle-united-states-mexico" rel="noopener">Importing a vehicle from the United States and Mexico - Transport Canada</a></li>
+      <li><a href="https://www.bankofcanada.ca/rates/exchange/daily-exchange-rates/" rel="noopener">Daily exchange rates - Bank of Canada</a></li>
+    </ul>
+    <p><em>Rates last checked: December 2026.</em></p>
+
+  </div>
+
+  <div class="related">
+    <h3>Related</h3>
+    <div class="related-grid">
+      <a class="related-card" href="/blog/import-car-from-us-to-canada.html">
+        <div class="kicker">Buying</div>
+        <h4>How to import a car from the US to Canada: the 2026 step-by-step guide</h4>
+      </a>
+      <a class="related-card" href="/blog/free-vin-check-ontario.html">
+        <div class="kicker">Buying</div>
+        <h4>How to check a used car's VIN in Ontario for free</h4>
+      </a>
+    </div>
+  </div>
+
+</article>
+
+<footer class="foot">
+  <p style="margin-bottom: 8px;">Drivee Editorial is independent. Not affiliated with the CBSA, the Registrar of Imported Vehicles, Transport Canada, the CRA, ServiceOntario or any government. This calculator gives an estimate only and is not tax, customs or legal advice - rates, tariffs and rules change, so confirm with the CBSA, RIV and your province before you import.</p>
+  <p><a href="/">Home</a> <a href="/calculators/">Calculators</a> <a href="/blog/">Blog</a> <a href="/privacy.html">Privacy</a> <a href="mailto:drivee.canada@gmail.com">Contact</a></p>
+</footer>
+
+<script id="calc-core">
+// US to Canada import charges. Sources: CBSA D19-12-1, CN 25-15, Customs Tariff 2026 ch. 87, D2-3-6, CN 20-26;
+// CRA current rates of excise taxes; CRA GST/HST rates; ontario.ca HST on specified motor vehicles.
+var IM_GST = 0.05;
+var IM_DUTY_MFN = 0.061;
+var IM_SURTAX = 0.25;
+var IM_SURTAX_CUSMA_EXCLUSION = 0.15;
+var IM_AC_TAX = 100;
+var IM_RIV_FEE = 325;
+var IM_PROVINCES = {
+  ON:    { name: 'Ontario', provRate: 0.08, rivTaxRate: 0.13, provLabel: '8% provincial part of HST, paid at ServiceOntario' },
+  NS:    { name: 'Nova Scotia', provRate: 0.09, rivTaxRate: 0.14, provLabel: '9% provincial part of HST, paid at registration' },
+  NB:    { name: 'New Brunswick', provRate: 0.10, rivTaxRate: 0.15, provLabel: '10% provincial part of HST, paid at registration' },
+  NL:    { name: 'Newfoundland and Labrador', provRate: 0.10, rivTaxRate: 0.15, provLabel: '10% provincial part of HST, paid at registration' },
+  PE:    { name: 'Prince Edward Island', provRate: 0.10, rivTaxRate: 0.15, provLabel: '10% provincial part of HST, paid at registration' },
+  AB:    { name: 'Alberta', provRate: 0, rivTaxRate: 0.05, provLabel: 'No provincial sales tax' },
+  TERR:  { name: 'a territory', provRate: 0, rivTaxRate: 0.05, provLabel: 'No territorial sales tax' },
+  OTHER: { name: 'BC, Quebec, Manitoba or Saskatchewan', provRate: null, rivTaxRate: 0.05, provLabel: 'Not calculated: ask your provincial registry' }
+};
+
+function round2(x) { return Math.round((x + Number.EPSILON) * 100) / 100; }
+function greenLevy(type, after2007, city, hwy) {
+  if (type !== 'passenger' || !after2007) return { weighted: null, amount: 0 };
+  if (!(city > 0) || !(hwy > 0)) return { weighted: null, amount: 0 };
+  var w = Math.round((0.55 * city + 0.45 * hwy) * 1000) / 1000;
+  var amt = w >= 16 ? 4000 : w >= 15 ? 3000 : w >= 14 ? 2000 : w >= 13 ? 1000 : 0;
+  return { weighted: w, amount: amt };
+}
+function importCalc(o) {
+  var p = IM_PROVINCES[o.province] || IM_PROVINCES.ON;
+  var vfd = round2(o.priceUsd * o.rate);
+  var northAmerica = o.origin === 'US' || o.origin === 'CA' || o.origin === 'MX';
+  var cusma = northAmerica && o.cusma;
+  var duty = cusma ? 0 : round2(vfd * IM_DUTY_MFN);
+  var surtaxBase = 0, surtax = 0;
+  if (o.origin === 'US') {
+    surtaxBase = cusma ? round2(vfd * (1 - IM_SURTAX_CUSMA_EXCLUSION)) : vfd;
+    surtax = round2(surtaxBase * IM_SURTAX);
+  }
+  var ac = o.ac ? IM_AC_TAX : 0;
+  var gl = greenLevy(o.type, o.after2007, o.city, o.hwy);
+  var dutyPaid = round2(vfd + duty + surtax + ac + gl.amount);
+  var gst = round2(dutyPaid * IM_GST);
+  var border = round2(duty + surtax + ac + gl.amount + gst);
+  var rivTax = o.riv ? round2(IM_RIV_FEE * p.rivTaxRate) : 0;
+  var riv = o.riv ? round2(IM_RIV_FEE + rivTax) : 0;
+  var prov = p.provRate === null ? null : round2(vfd * p.provRate);
+  var charges = round2(border + riv + (prov || 0));
+  return {
+    province: p, vfd: vfd, cusma: cusma, duty: duty, surtaxBase: surtaxBase, surtax: surtax,
+    ac: ac, greenLevy: gl.amount, weighted: gl.weighted, dutyPaid: dutyPaid, gst: gst, border: border,
+    rivFee: o.riv ? IM_RIV_FEE : 0, rivTax: rivTax, riv: riv, prov: prov, charges: charges,
+    landed: round2(vfd + charges)
+  };
+}
+function fmt(x) {
+  return '$' + Number(x).toLocaleString('en-CA', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + ' CAD';
+}
+if (typeof module !== 'undefined') module.exports = { importCalc: importCalc, greenLevy: greenLevy, IM_PROVINCES: IM_PROVINCES, fmt: fmt };
+</script>
+<script>
+(function () {
+  var form = document.getElementById('im-form');
+  var errEl = document.getElementById('im-err');
+  var originEl = document.getElementById('im-origin');
+  var cusmaEl = document.getElementById('im-cusma');
+  function val(id) { return document.getElementById(id).value; }
+  function chk(id) { return document.getElementById(id).checked; }
+  function pct(x) { return (Math.round(x * 1000) / 10) + '%'; }
+  function row(a, b, c, cls) { return '<tr' + (cls ? ' class="' + cls + '"' : '') + '><td>' + a + '</td><td>' + b + '</td><td class="num">' + c + '</td></tr>'; }
+
+  function render() {
+    errEl.textContent = '';
+    var outside = originEl.value === 'OTHER';
+    cusmaEl.disabled = outside;
+    var priceUsd = parseFloat(val('im-price'));
+    var rate = parseFloat(val('im-rate'));
+    if (!(priceUsd > 0)) { errEl.textContent = 'Enter the purchase price in US dollars.'; return; }
+    if (!(rate > 0)) { errEl.textContent = 'Enter the exchange rate (Canadian dollars per US dollar).'; return; }
+    var city = parseFloat(val('im-city')), hwy = parseFloat(val('im-hwy'));
+    if ((city > 0) !== (hwy > 0)) errEl.textContent = 'Enter both the city and highway ratings for the green levy, or leave both blank.';
+
+    var r = importCalc({
+      priceUsd: priceUsd, rate: rate, province: val('im-prov'), origin: originEl.value,
+      cusma: cusmaEl.value === 'yes' && !outside, ac: chk('im-ac'), riv: chk('im-riv'),
+      type: val('im-type'), after2007: chk('im-2007'), city: city, hwy: hwy
+    });
+
+    document.getElementById('im-total').textContent = fmt(r.charges);
+    var s = 'On a car worth <strong>' + fmt(r.vfd) + '</strong>, you pay about <strong>' + fmt(r.border) + '</strong> to the CBSA at the border';
+    if (r.riv) s += ', ' + fmt(r.riv) + ' to RIV';
+    if (r.prov) s += ' and ' + fmt(r.prov) + ' in provincial tax at registration';
+    s += '. All in, with the car: <strong>' + fmt(r.landed) + '</strong>';
+    if (r.prov === null) s += ', plus provincial tax we can\'t estimate for ' + r.province.name;
+    s += '.';
+    document.getElementById('im-summary').innerHTML = s;
+
+    var h = '';
+    h += row('Car price in CAD', priceUsd.toLocaleString('en-CA') + ' USD x ' + rate + ' (value for duty)', fmt(r.vfd));
+    h += row('Customs duty', r.cusma ? '0%: qualifies under CUSMA' : '6.1% MFN rate' + (outside ? ': built outside North America' : ': does not qualify under CUSMA'), fmt(r.duty));
+    if (originEl.value === 'US') h += row('US surtax', '25% of ' + fmt(r.surtaxBase) + (r.cusma ? ' (85% of value: 15% CUSMA exclusion)' : ' (full value)'), fmt(r.surtax));
+    else h += row('US surtax', 'Not US origin', fmt(0));
+    h += row('A/C excise tax', r.ac ? '$100 for a vehicle with air conditioning' : 'No air conditioning', fmt(r.ac));
+    var glText;
+    if (val('im-type') !== 'passenger') glText = 'Exempt vehicle type';
+    else if (!chk('im-2007')) glText = 'Put into service before March 19, 2007';
+    else if (r.weighted === null) glText = 'No fuel ratings entered (assumed under 13 L/100 km)';
+    else glText = r.weighted.toFixed(1) + ' L/100 km weighted (55% city, 45% highway)';
+    h += row('Green levy', glText, fmt(r.greenLevy));
+    h += row('GST', '5% of ' + fmt(r.dutyPaid) + ' (value plus duty, surtax and excise taxes)', fmt(r.gst));
+    h += row('Paid to the CBSA at the border', '', fmt(r.border), 'sub');
+    h += row('RIV fee', r.riv ? '$325 + ' + pct(r.province.rivTaxRate) + ' tax (' + fmt(r.rivTax) + ')' : 'Vehicle 15 years or older: not in the RIV program', fmt(r.riv));
+    h += row('Provincial tax at registration', r.province.provLabel + (r.prov ? ', on ' + fmt(r.vfd) + ' (estimate)' : ''), r.prov === null ? 'Not calculated' : fmt(r.prov));
+    h += row('Government charges', '', fmt(r.charges), 'sub');
+    h += row('Car plus charges', '', fmt(r.landed), 'total');
+    document.getElementById('im-rows').innerHTML = h;
+  }
+
+  form.addEventListener('submit', function (e) { e.preventDefault(); render(); });
+  form.addEventListener('input', render);
+  form.addEventListener('change', render);
+  render();
+})();
+</script>
+
+</body>
+</html>

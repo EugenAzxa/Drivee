@@ -1,0 +1,879 @@
+{
+ "title": "Toronto parking tickets 2025: summary",
+ "source": "https://open.toronto.ca/dataset/parking-tickets/",
+ "source_files": [
+  "https://ckan0.cf.opendata.inter.prod-toronto.ca/dataset/8c233bc2-1879-44ff-a0e4-9b69a9032c54/resource/0c4aa89c-ec26-45f7-86a1-eee89e9e3fb1/download/parking-tickets-2025.zip",
+  "https://ckan0.cf.opendata.inter.prod-toronto.ca/dataset/8c233bc2-1879-44ff-a0e4-9b69a9032c54/resource/3263cbd6-39f8-46c9-8ca6-bd8ffc730157/download/parking-tickets-2024.zip"
+ ],
+ "licence": "Open Government Licence - Toronto",
+ "licence_url": "https://open.toronto.ca/open-data-licence/",
+ "attribution": "Contains information licensed under the Open Government Licence - Toronto.",
+ "processed": "2026-12-13",
+ "notes": "Tickets issued with their set fine; not payments. Location counts merge NR/AT/OPP prefixes for the same address.",
+ "current": {
+  "year": 2025,
+  "rows": 2051175,
+  "total_set_fines": 164705020,
+  "rows_without_usable_location": 252,
+  "rows_without_time": 422,
+  "rows_with_bad_date": 0,
+  "address_level_locations": 205920,
+  "top_locations": [
+   {
+    "key": "4700 KEELE ST",
+    "location": "4700 Keele St",
+    "tickets": 31724,
+    "fines": 2483535,
+    "top_infraction_code": "3",
+    "top_infraction": "PARK ON PRIVATE PROPERTY",
+    "top_infraction_share": 0.9874,
+    "top_infraction_typical_fine": 75,
+    "rank_by_set_fines": 1
+   },
+   {
+    "key": "1750 FINCH AVE E",
+    "location": "1750 Finch Ave E",
+    "tickets": 5763,
+    "fines": 440400,
+    "top_infraction_code": "3",
+    "top_infraction": "PARK ON PRIVATE PROPERTY",
+    "top_infraction_share": 0.9957,
+    "top_infraction_typical_fine": 75,
+    "rank_by_set_fines": 3
+   },
+   {
+    "key": "2075 BAYVIEW AVE",
+    "location": "2075 Bayview Ave",
+    "tickets": 5178,
+    "fines": 388525,
+    "top_infraction_code": "3",
+    "top_infraction": "PARK ON PRIVATE PROPERTY",
+    "top_infraction_share": 0.9998,
+    "top_infraction_typical_fine": 75,
+    "rank_by_set_fines": 4
+   },
+   {
+    "key": "18 HENDON AVE",
+    "location": "18 Hendon Ave",
+    "tickets": 4590,
+    "fines": 355125,
+    "top_infraction_code": "4",
+    "top_infraction": "PARK ON MUNICIPAL PROPERTY",
+    "top_infraction_share": 0.9192,
+    "top_infraction_typical_fine": 75,
+    "rank_by_set_fines": 6
+   },
+   {
+    "key": "400 MUNSTER AVE",
+    "location": "400 Munster Ave",
+    "tickets": 4188,
+    "fines": 318205,
+    "top_infraction_code": "4",
+    "top_infraction": "PARK ON MUNICIPAL PROPERTY",
+    "top_infraction_share": 0.9097,
+    "top_infraction_typical_fine": 75,
+    "rank_by_set_fines": 9
+   },
+   {
+    "key": "1 BRIMLEY RD S",
+    "location": "1 Brimley Rd S",
+    "tickets": 3920,
+    "fines": 364690,
+    "top_infraction_code": "312",
+    "top_infraction": "PARKING MACH-NOT USED/NO FEE",
+    "top_infraction_share": 0.5972,
+    "top_infraction_typical_fine": 75,
+    "rank_by_set_fines": 5
+   },
+   {
+    "key": "31A PARLIAMENT ST",
+    "location": "31A Parliament St",
+    "tickets": 3837,
+    "fines": 291975,
+    "top_infraction_code": "4",
+    "top_infraction": "PARK ON MUNICIPAL PROPERTY",
+    "top_infraction_share": 0.9883,
+    "top_infraction_typical_fine": 75,
+    "rank_by_set_fines": 10
+   },
+   {
+    "key": "81 BAY ST",
+    "location": "81 Bay St",
+    "tickets": 3429,
+    "fines": 673275,
+    "top_infraction_code": "384",
+    "top_infraction": "STOP VEH OTR THN BCYCL-BYCL LN",
+    "top_infraction_share": 0.9554,
+    "top_infraction_typical_fine": 200,
+    "rank_by_set_fines": 2
+   },
+   {
+    "key": "2225 LAKE SHORE BLVD W",
+    "location": "2225 Lake Shore Blvd W",
+    "tickets": 3203,
+    "fines": 287245,
+    "top_infraction_code": "257",
+    "top_infraction": "PARK CONTRARY POSTED CONDITION",
+    "top_infraction_share": 0.4293,
+    "top_infraction_typical_fine": 100,
+    "rank_by_set_fines": 11
+   },
+   {
+    "key": "1675 LAKE SHORE BLVD E",
+    "location": "1675 Lake Shore Blvd E",
+    "tickets": 3133,
+    "fines": 271460,
+    "top_infraction_code": "312",
+    "top_infraction": "PARKING MACH-NOT USED/NO FEE",
+    "top_infraction_share": 0.6246,
+    "top_infraction_typical_fine": 75,
+    "rank_by_set_fines": 12
+   },
+   {
+    "key": "100 ETHENNONNHAWAHSTIHNEN' LANE",
+    "location": "100 Ethennonnhawahstihnen' Lane",
+    "tickets": 3068,
+    "fines": 222305,
+    "top_infraction_code": "337",
+    "top_infraction": "PARK - ON BOULEVARD",
+    "top_infraction_share": 0.5257,
+    "top_infraction_typical_fine": 70,
+    "rank_by_set_fines": 15
+   },
+   {
+    "key": "160 MARINE PARADE DR",
+    "location": "160 Marine Parade Dr",
+    "tickets": 3032,
+    "fines": 329395,
+    "top_infraction_code": "9",
+    "top_infraction": "STOP-SIGNED HWY-PROHIBIT TM/DY",
+    "top_infraction_share": 0.8361,
+    "top_infraction_typical_fine": 120,
+    "rank_by_set_fines": 8
+   },
+   {
+    "key": "15 MARINE PARADE DR",
+    "location": "15 Marine Parade Dr",
+    "tickets": 2974,
+    "fines": 201165,
+    "top_infraction_code": "207",
+    "top_infraction": "PARK MACHINE-REQD FEE NOT PAID",
+    "top_infraction_share": 0.7122,
+    "top_infraction_typical_fine": 50,
+    "rank_by_set_fines": 19
+   },
+   {
+    "key": "2001 LAKE SHORE BLVD W",
+    "location": "2001 Lake Shore Blvd W",
+    "tickets": 2767,
+    "fines": 223670,
+    "top_infraction_code": "312",
+    "top_infraction": "PARKING MACH-NOT USED/NO FEE",
+    "top_infraction_share": 0.7553,
+    "top_infraction_typical_fine": 75,
+    "rank_by_set_fines": 14
+   },
+   {
+    "key": "890 WILLOWDALE AVE",
+    "location": "890 Willowdale Ave",
+    "tickets": 2656,
+    "fines": 202575,
+    "top_infraction_code": "4",
+    "top_infraction": "PARK ON MUNICIPAL PROPERTY",
+    "top_infraction_share": 0.939,
+    "top_infraction_typical_fine": 75,
+    "rank_by_set_fines": 18
+   },
+   {
+    "key": "70 DISTILLERY LANE",
+    "location": "70 Distillery Lane",
+    "tickets": 2542,
+    "fines": 195200,
+    "top_infraction_code": "4",
+    "top_infraction": "PARK ON MUNICIPAL PROPERTY",
+    "top_infraction_share": 0.974,
+    "top_infraction_typical_fine": 75,
+    "rank_by_set_fines": 20
+   },
+   {
+    "key": "115 DANFORTH AVE",
+    "location": "115 Danforth Ave",
+    "tickets": 2492,
+    "fines": 180325,
+    "top_infraction_code": "207",
+    "top_infraction": "PARK MACHINE-REQD FEE NOT PAID",
+    "top_infraction_share": 0.5209,
+    "top_infraction_typical_fine": 50,
+    "rank_by_set_fines": 24
+   },
+   {
+    "key": "6 NUNAVUT RD",
+    "location": "6 Nunavut Rd",
+    "tickets": 2380,
+    "fines": 184125,
+    "top_infraction_code": "4",
+    "top_infraction": "PARK ON MUNICIPAL PROPERTY",
+    "top_infraction_share": 0.9777,
+    "top_infraction_typical_fine": 75,
+    "rank_by_set_fines": 23
+   },
+   {
+    "key": "170 PRINCES' BLVD",
+    "location": "170 Princes' Blvd",
+    "tickets": 2217,
+    "fines": 166650,
+    "top_infraction_code": "4",
+    "top_infraction": "PARK ON MUNICIPAL PROPERTY",
+    "top_infraction_share": 0.9923,
+    "top_infraction_typical_fine": 75,
+    "rank_by_set_fines": 29
+   },
+   {
+    "key": "241 JARVIS ST",
+    "location": "241 Jarvis St",
+    "tickets": 2080,
+    "fines": 157490,
+    "top_infraction_code": "3",
+    "top_infraction": "PARK ON PRIVATE PROPERTY",
+    "top_infraction_share": 0.9976,
+    "top_infraction_typical_fine": 75,
+    "rank_by_set_fines": 32
+   },
+   {
+    "key": "100 COOPERAGE ST",
+    "location": "100 Cooperage St",
+    "tickets": 1987,
+    "fines": 154650,
+    "top_infraction_code": "4",
+    "top_infraction": "PARK ON MUNICIPAL PROPERTY",
+    "top_infraction_share": 0.9482,
+    "top_infraction_typical_fine": 75,
+    "rank_by_set_fines": 38
+   },
+   {
+    "key": "576 FRONT ST W",
+    "location": "576 Front St W",
+    "tickets": 1955,
+    "fines": 155435,
+    "top_infraction_code": "3",
+    "top_infraction": "PARK ON PRIVATE PROPERTY",
+    "top_infraction_share": 0.8803,
+    "top_infraction_typical_fine": 75,
+    "rank_by_set_fines": 36
+   },
+   {
+    "key": "34 HANNA AVE",
+    "location": "34 Hanna Ave",
+    "tickets": 1912,
+    "fines": 150880,
+    "top_infraction_code": "312",
+    "top_infraction": "PARKING MACH-NOT USED/NO FEE",
+    "top_infraction_share": 0.8211,
+    "top_infraction_typical_fine": 75,
+    "rank_by_set_fines": 40
+   },
+   {
+    "key": "50 CHARLES ST E",
+    "location": "50 Charles St E",
+    "tickets": 1775,
+    "fines": 211785,
+    "top_infraction_code": "9",
+    "top_infraction": "STOP-SIGNED HWY-PROHIBIT TM/DY",
+    "top_infraction_share": 0.9837,
+    "top_infraction_typical_fine": 120,
+    "rank_by_set_fines": 16
+   },
+   {
+    "key": "405 DANFORTH AVE",
+    "location": "405 Danforth Ave",
+    "tickets": 1753,
+    "fines": 110500,
+    "top_infraction_code": "207",
+    "top_infraction": "PARK MACHINE-REQD FEE NOT PAID",
+    "top_infraction_share": 0.6475,
+    "top_infraction_typical_fine": 50,
+    "rank_by_set_fines": 92
+   }
+  ],
+  "top_streets": [
+   {
+    "street": "Yonge St",
+    "key": "YONGE ST",
+    "tickets": 54002,
+    "fines": 6162370
+   },
+   {
+    "street": "Keele St",
+    "key": "KEELE ST",
+    "tickets": 35579,
+    "fines": 2840675
+   },
+   {
+    "street": "Queen St W",
+    "key": "QUEEN ST W",
+    "tickets": 34109,
+    "fines": 3857135
+   },
+   {
+    "street": "Dundas St W",
+    "key": "DUNDAS ST W",
+    "tickets": 24135,
+    "fines": 2431805
+   },
+   {
+    "street": "Queen St E",
+    "key": "QUEEN ST E",
+    "tickets": 23386,
+    "fines": 2524085
+   },
+   {
+    "street": "Danforth Ave",
+    "key": "DANFORTH AVE",
+    "tickets": 23347,
+    "fines": 1629240
+   },
+   {
+    "street": "College St",
+    "key": "COLLEGE ST",
+    "tickets": 22424,
+    "fines": 2409115
+   },
+   {
+    "street": "St Clair Ave W",
+    "key": "ST CLAIR AVE W",
+    "tickets": 21382,
+    "fines": 2221140
+   },
+   {
+    "street": "King St W",
+    "key": "KING ST W",
+    "tickets": 20257,
+    "fines": 2507565
+   },
+   {
+    "street": "Bloor St W",
+    "key": "BLOOR ST W",
+    "tickets": 18915,
+    "fines": 1479460
+   },
+   {
+    "street": "Lake Shore Blvd W",
+    "key": "LAKE SHORE BLVD W",
+    "tickets": 16335,
+    "fines": 1314720
+   },
+   {
+    "street": "Ossington Ave",
+    "key": "OSSINGTON AVE",
+    "tickets": 15401,
+    "fines": 1155170
+   },
+   {
+    "street": "Bayview Ave",
+    "key": "BAYVIEW AVE",
+    "tickets": 15111,
+    "fines": 1150150
+   },
+   {
+    "street": "Parliament St",
+    "key": "PARLIAMENT ST",
+    "tickets": 13299,
+    "fines": 1036295
+   },
+   {
+    "street": "Adelaide St W",
+    "key": "ADELAIDE ST W",
+    "tickets": 12386,
+    "fines": 1304880
+   },
+   {
+    "street": "Bay St",
+    "key": "BAY ST",
+    "tickets": 11932,
+    "fines": 1999320
+   },
+   {
+    "street": "Church St",
+    "key": "CHURCH ST",
+    "tickets": 11165,
+    "fines": 1050380
+   },
+   {
+    "street": "Richmond St W",
+    "key": "RICHMOND ST W",
+    "tickets": 10921,
+    "fines": 1195255
+   },
+   {
+    "street": "Mutual St",
+    "key": "MUTUAL ST",
+    "tickets": 10340,
+    "fines": 688990
+   },
+   {
+    "street": "Yorkville Ave",
+    "key": "YORKVILLE AVE",
+    "tickets": 10223,
+    "fines": 713815
+   }
+  ],
+  "top_infractions": [
+   {
+    "code": "3",
+    "description": "PARK ON PRIVATE PROPERTY",
+    "tickets": 387901,
+    "fines": 29091375,
+    "typical_fine": 75,
+    "fine_amounts": [
+     75
+    ]
+   },
+   {
+    "code": "5",
+    "description": "PARK-SIGNED HWY-PROHIBIT DY/TM",
+    "tickets": 286967,
+    "fines": 18652465,
+    "typical_fine": 65,
+    "fine_amounts": [
+     65
+    ]
+   },
+   {
+    "code": "29",
+    "description": "PARK PROHIBITED TIME NO PERMIT",
+    "tickets": 273337,
+    "fines": 12300165,
+    "typical_fine": 45,
+    "fine_amounts": [
+     45
+    ]
+   },
+   {
+    "code": "207",
+    "description": "PARK MACHINE-REQD FEE NOT PAID",
+    "tickets": 270929,
+    "fines": 13546450,
+    "typical_fine": 50,
+    "fine_amounts": [
+     50
+    ]
+   },
+   {
+    "code": "9",
+    "description": "STOP-SIGNED HWY-PROHIBIT TM/DY",
+    "tickets": 144105,
+    "fines": 17292120,
+    "typical_fine": 120,
+    "fine_amounts": [
+     120
+    ]
+   },
+   {
+    "code": "2",
+    "description": "PARK - LONGER THAN 3 HOURS",
+    "tickets": 139059,
+    "fines": 5562360,
+    "typical_fine": 40,
+    "fine_amounts": [
+     40
+    ]
+   },
+   {
+    "code": "403",
+    "description": "STOP-SIGNED HIGHWAY-RUSH HOUR",
+    "tickets": 75710,
+    "fines": 16999710,
+    "typical_fine": 190,
+    "fine_amounts": [
+     190,
+     300
+    ]
+   },
+   {
+    "code": "312",
+    "description": "PARKING MACH-NOT USED/NO FEE",
+    "tickets": 63705,
+    "fines": 4777875,
+    "typical_fine": 75,
+    "fine_amounts": [
+     75
+    ]
+   },
+   {
+    "code": "8",
+    "description": "STAND VEH -PROHIBIT TIME/DAY",
+    "tickets": 61154,
+    "fines": 7338480,
+    "typical_fine": 120,
+    "fine_amounts": [
+     120
+    ]
+   },
+   {
+    "code": "4",
+    "description": "PARK ON MUNICIPAL PROPERTY",
+    "tickets": 47810,
+    "fines": 3584850,
+    "typical_fine": 75,
+    "fine_amounts": [
+     75
+    ]
+   },
+   {
+    "code": "6",
+    "description": "PARK-SIGNED HWY-EXC PERMT TIME",
+    "tickets": 40185,
+    "fines": 2009100,
+    "typical_fine": 50,
+    "fine_amounts": [
+     50
+    ]
+   },
+   {
+    "code": "15",
+    "description": "PARK-WITHIN 3M OF FIRE HYDRANT",
+    "tickets": 28941,
+    "fines": 3617625,
+    "typical_fine": 125,
+    "fine_amounts": [
+     125
+    ]
+   },
+   {
+    "code": "28",
+    "description": "PARK-N YORK 2AM-6AM DEC1-MAR31",
+    "tickets": 27003,
+    "fines": 1350150,
+    "typical_fine": 50,
+    "fine_amounts": [
+     50
+    ]
+   },
+   {
+    "code": "415",
+    "description": "PARK COMMERC LOAD ZONE NOT LDG",
+    "tickets": 21592,
+    "fines": 1079600,
+    "typical_fine": 50,
+    "fine_amounts": [
+     50
+    ]
+   },
+   {
+    "code": "347",
+    "description": "PARK IN A FIRE ROUTE",
+    "tickets": 15691,
+    "fines": 3922750,
+    "typical_fine": 250,
+    "fine_amounts": [
+     250
+    ]
+   }
+  ],
+  "by_hour": [
+   68302,
+   68582,
+   87914,
+   98680,
+   79320,
+   19832,
+   32653,
+   55998,
+   91971,
+   134826,
+   123741,
+   153776,
+   157398,
+   140095,
+   103711,
+   104395,
+   110014,
+   86507,
+   77791,
+   83296,
+   72777,
+   52754,
+   29211,
+   17209
+  ],
+  "by_weekday_mon_first": [
+   305368,
+   335884,
+   333091,
+   311815,
+   327514,
+   243615,
+   193888
+  ],
+  "by_month": [
+   165719,
+   138615,
+   179429,
+   174447,
+   181556,
+   168956,
+   162878,
+   163124,
+   181879,
+   187403,
+   176469,
+   170700
+  ],
+  "fines_by_month": [
+   13057645,
+   11216460,
+   13980605,
+   13370900,
+   14056150,
+   13661025,
+   13067360,
+   12691990,
+   14496790,
+   15664610,
+   14786600,
+   14654885
+  ],
+  "plates": {
+   "ontario": 1968056,
+   "out_of_province": 83119,
+   "other_canada": 51530,
+   "top_out_of_province": [
+    {
+     "code": "QC",
+     "name": "Quebec",
+     "tickets": 32963
+    },
+    {
+     "code": "AZ",
+     "name": "Arizona",
+     "tickets": 9502
+    },
+    {
+     "code": "AB",
+     "name": "Alberta",
+     "tickets": 5433
+    },
+    {
+     "code": "NY",
+     "name": "New York",
+     "tickets": 5391
+    },
+    {
+     "code": "BC",
+     "name": "British Columbia",
+     "tickets": 4185
+    },
+    {
+     "code": "NS",
+     "name": "Nova Scotia",
+     "tickets": 3087
+    },
+    {
+     "code": "MI",
+     "name": "Michigan",
+     "tickets": 2178
+    },
+    {
+     "code": "MB",
+     "name": "Manitoba",
+     "tickets": 2105
+    },
+    {
+     "code": "NB",
+     "name": "New Brunswick",
+     "tickets": 1655
+    },
+    {
+     "code": "OH",
+     "name": "Ohio",
+     "tickets": 1452
+    },
+    {
+     "code": "FL",
+     "name": "Florida",
+     "tickets": 1418
+    },
+    {
+     "code": "NJ",
+     "name": "New Jersey",
+     "tickets": 1284
+    }
+   ]
+  },
+  "night_top_infractions": [
+   {
+    "code": "3",
+    "description": "PARK ON PRIVATE PROPERTY",
+    "tickets": 125980
+   },
+   {
+    "code": "29",
+    "description": "PARK PROHIBITED TIME NO PERMIT",
+    "tickets": 123497
+   },
+   {
+    "code": "2",
+    "description": "PARK - LONGER THAN 3 HOURS",
+    "tickets": 88071
+   },
+   {
+    "code": "28",
+    "description": "PARK-N YORK 2AM-6AM DEC1-MAR31",
+    "tickets": 26981
+   },
+   {
+    "code": "5",
+    "description": "PARK-SIGNED HWY-PROHIBIT DY/TM",
+    "tickets": 23086
+   }
+  ]
+ },
+ "previous": {
+  "year": 2024,
+  "rows": 2147159,
+  "total_set_fines": 145978460,
+  "by_hour": [
+   80033,
+   81933,
+   96688,
+   105115,
+   81873,
+   20780,
+   33443,
+   58558,
+   98215,
+   140464,
+   131018,
+   165688,
+   160792,
+   138835,
+   103592,
+   99746,
+   105430,
+   89249,
+   81111,
+   84983,
+   78799,
+   56279,
+   34674,
+   19609
+  ],
+  "by_weekday_mon_first": [
+   309765,
+   345740,
+   335660,
+   326814,
+   341085,
+   275096,
+   212999
+  ],
+  "by_month": [
+   186602,
+   191638,
+   196324,
+   197986,
+   199731,
+   190376,
+   181263,
+   167811,
+   162185,
+   169974,
+   160388,
+   142881
+  ],
+  "plates": {
+   "ontario": 2061718,
+   "out_of_province": 85441,
+   "other_canada": 52248,
+   "top_out_of_province": [
+    {
+     "code": "QC",
+     "name": "Quebec",
+     "tickets": 31606
+    },
+    {
+     "code": "AZ",
+     "name": "Arizona",
+     "tickets": 9027
+    },
+    {
+     "code": "AB",
+     "name": "Alberta",
+     "tickets": 6647
+    },
+    {
+     "code": "NY",
+     "name": "New York",
+     "tickets": 6087
+    },
+    {
+     "code": "BC",
+     "name": "British Columbia",
+     "tickets": 3887
+    },
+    {
+     "code": "NS",
+     "name": "Nova Scotia",
+     "tickets": 3491
+    },
+    {
+     "code": "MI",
+     "name": "Michigan",
+     "tickets": 2341
+    },
+    {
+     "code": "MB",
+     "name": "Manitoba",
+     "tickets": 2251
+    },
+    {
+     "code": "NB",
+     "name": "New Brunswick",
+     "tickets": 1636
+    },
+    {
+     "code": "OH",
+     "name": "Ohio",
+     "tickets": 1586
+    },
+    {
+     "code": "PA",
+     "name": "Pennsylvania",
+     "tickets": 1582
+    },
+    {
+     "code": "FL",
+     "name": "Florida",
+     "tickets": 1577
+    }
+   ]
+  },
+  "top_locations_current_keys": {
+   "4700 KEELE ST": 35134,
+   "1750 FINCH AVE E": 787,
+   "2075 BAYVIEW AVE": 4570,
+   "18 HENDON AVE": 3902,
+   "400 MUNSTER AVE": 3073,
+   "1 BRIMLEY RD S": 5318,
+   "31A PARLIAMENT ST": 3977,
+   "81 BAY ST": 498,
+   "2225 LAKE SHORE BLVD W": 1809,
+   "1675 LAKE SHORE BLVD E": 3099,
+   "100 ETHENNONNHAWAHSTIHNEN' LANE": 2700,
+   "160 MARINE PARADE DR": 2626,
+   "15 MARINE PARADE DR": 2744,
+   "2001 LAKE SHORE BLVD W": 810,
+   "890 WILLOWDALE AVE": 2267,
+   "70 DISTILLERY LANE": 2370,
+   "115 DANFORTH AVE": 409,
+   "6 NUNAVUT RD": 798,
+   "170 PRINCES' BLVD": 79,
+   "241 JARVIS ST": 883,
+   "100 COOPERAGE ST": 1931,
+   "576 FRONT ST W": 1930,
+   "34 HANNA AVE": 1179,
+   "50 CHARLES ST E": 514,
+   "405 DANFORTH AVE": 98
+  }
+ }
+}
