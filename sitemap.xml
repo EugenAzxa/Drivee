@@ -59,7 +59,7 @@
 
   <url>
     <loc>https://www.drivee.ca/blog/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1169,6 +1169,14 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://www.drivee.ca/assets/img/blog/how-to-dispute-parking-ticket-toronto.webp</image:loc></image:image>
+  </url>
+
+  <url>
+    <loc>https://www.drivee.ca/blog/snow-route-parking-toronto.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://www.drivee.ca/assets/img/blog/snow-route-parking-toronto.webp</image:loc></image:image>
   </url>
 
   <url>

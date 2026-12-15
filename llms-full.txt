@@ -3086,6 +3086,145 @@ No. The APS is specifically designed to be navigated without one. Paid agents (o
 
 ---
 
+URL: https://www.drivee.ca/blog/snow-route-parking-toronto.html
+Category: Winter
+
+# Toronto snow route parking: what happens when a major snowstorm is declared
+
+**The sign doesn’t change. The rule does.**
+
+Snow route signs stay up all year, so a street can look exactly the same on the night the ban starts. The ban begins when the City declares a **major snowstorm condition**, and it lasts until the City announces it’s over. There’s no fixed number of hours anymore.
+
+Every big storm, the same thing happens on streets like Bathurst and Danforth: someone parks the way they always do, wakes up, and the car is gone. Usually they didn’t miss a sign. They missed an announcement. Here’s how Toronto’s snow routes actually work, what it costs to get caught, and how to find your car if it was moved.
+
+🎫
+
+### Got a snow route ticket?
+
+Snap a photo. Drivee reads it in seconds and tells you if it’s worth fighting, how many days you have left, and who can take it for a free case review. No signup.
+
+Check my ticket - free
+
+## What a snow route is, and where they are
+
+A snow route is a street the City needs clear first when a big storm hits, so plows, emergency vehicles and transit can keep moving. The City says they’re mostly in the downtown core and include **every streetcar route**.
+
+But “downtown” undersells it. The official list (Schedule XVIIA of the traffic bylaw) runs well past the core. It includes stretches of Avenue Road up to Wilson Avenue, Bloor Street West out to The East Mall, Danforth Avenue past Main Street, and Bayview Avenue up to Eglinton. If you park on a major street with streetcar tracks, assume it’s a snow route until you’ve checked.
+
+The City publishes both a street list and a map on its major snow event page. Honestly, it’s worth two minutes in November to look up the streets you park on most.
+
+## How snow routes are signed
+
+Snow routes carry permanent “snow route” signs. The City’s own example shows a red crossed-out **P** (no parking) with a yellow tow-away symbol underneath. That tow symbol is the point: during a declared storm, the car gets moved, not just ticketed.
+
+The bylaw only bans parking on a listed snow route “where signs have been erected.” So the sign matters. If you’re not sure what you’re looking at on a crowded pole, our visual guide to Toronto parking signs shows the snow route sign alongside the fire route and tow-away signs.
+
+**Normal days, normal rules**
+
+When no storm is declared, a snow route is just a street. Whatever the other signs on the block say (meters, time limits, rush-hour bans) is what applies.
+
+## When a major snowstorm condition is declared
+
+The Mayor or the General Manager of Transportation Services can declare a major snowstorm condition under section 950-406 of the Municipal Code. Since a 2024 amendment, the declaration can be made when:
+
+- the City’s weather provider forecasts a weather hazard that could require snow clearing or removal on the snow routes,
+- the snow needs to be cleared or removed so road users can move safely, and
+- parked cars and traffic are getting, or will get, in the way of that work.
+
+Two things follow from that wording. First, it can be declared **before** the snow falls. In February 2025 the City declared one in advance, effective 10 p.m. that night. In January 2026 it declared two: one effective at 5 p.m. on the day it was announced, and one effective immediately.
+
+Second, there’s no fixed end time. Older news stories mention a 72-hour ban, but the current bylaw says the condition lasts until the General Manager tells the public it’s over. Then the regular parking rules on that street come back.
+
+While it’s in effect you can’t park or stand on a snow route, and you can’t park or stand on a streetcar track or block a streetcar on the listed streets. In both January 2026 storms the City also declared a Significant Weather Event, which exempts it from the provincial road maintenance standards and means clearing takes longer than usual. Not great if you were hoping to dig out fast.
+
+**How you find out:** the City announces declarations through the media and online. Storm updates go up at toronto.ca/winter and on the City’s X account, and you can watch plows on the PlowTO map (with up to a four-hour delay).
+
+## The orange “No Parking - Snow Removal” signs
+
+This is a separate rule and it catches people who think they’re safe on a side street. After plowing, the City sometimes hauls the snowbanks away. Before it does, crews put up temporary orange “No Parking - Snow Removal” signs.
+
+Under section 950-407, once those signs are up you can’t park on that side of the street until the removal is done and the signs come down. The bylaw sets the timing:
+
+- **Daytime removal** (7 a.m. to 7 p.m.): signs must be posted by 8 p.m. the night before.
+- **Evening removal** (7 p.m. to 7 a.m.): signs must be posted by 3 p.m. the same day.
+
+The City says crews remove the snow within 24 hours of the signs going up. So if you see orange signs when you get home after a storm, move the car tonight.
+
+## Fines
+
+The City’s snow page sums it up as “a fine of up to $500.” The penalty schedule in Chapter 610 breaks it down:
+
+| What you did | Bylaw section | Penalty |
+| Park or stand on a snow route during a major snowstorm condition | 950-406A | $100 |
+| Park or stand on a streetcar track, or block a streetcar, on a snow route during the declaration | 950-406B | $500 |
+| Park where temporary snow removal signs are posted | 950-407A | $100 |
+The streetcar amounts went from $200 to $500 in November 2025. And the ticket is only part of the bill: a towed car means tow and storage charges on top, paid separately.
+
+## If your car was towed
+
+Where it went depends on why it was moved.
+
+- **Moved out of the way.** The City can tow a car that blocks emergency access or snow clearing even if it was legally parked and even if no storm was declared. In those cases it’s usually towed to an **adjacent street**. Walk the block before you panic.
+- **Towed and impounded.** During a declared storm, cars on snow routes are towed at the owner’s expense, and cars ignoring the orange signs can be towed and impounded. That means a storage lot and a bill.
+
+Either way, the number to call is the Toronto Police Service non-emergency line, **416-808-2222**. The City lists it for finding cars towed from major roads and during declared storms.
+
+## Getting it back, and disputing the ticket
+
+Ontario’s towing and storage rules give you some protection at the lot:
+
+- the operator has to post its rates and can’t charge more than its maximum rates,
+- you get to choose how you pay, including credit card, debit or cash,
+- the operator can hold the car until you pay, because it has a lien on it,
+- you (or someone the owner authorizes) can get personal belongings out of the car free of charge during regular hours, unless police have directed otherwise.
+
+For the pound visit itself (what to bring, inspecting for damage) see our guide on what to do when your car gets towed in Toronto.
+
+The ticket is a normal City parking violation. You have **15 days** from the notice date to pay it or request a screening review, and once you pay (even partly) you can’t dispute it. If the block had no snow route sign, or the orange signs went up later than the bylaw allows, that’s worth raising. Here’s how the Toronto dispute process works.
+
+## If you have a permit on a snow route
+
+A residential parking permit doesn’t exempt you. The City asks permit holders to use other streets in their permit area during a major snowstorm condition, and says holders of street-specific permits on snow routes should email permit.parking@toronto.ca. More on how permits work is on our permit parking sign guide.
+
+We see this a lot: someone with a permit for years assumes it covers them in a storm. It doesn’t.
+
+## Common questions
+
+### How do I know if a major snowstorm condition is in effect in Toronto?
+
+The City announces it through the media and online, including a news release on toronto.ca and posts from the City’s X account. Updates during a storm are posted at toronto.ca/winter. The declaration names the date and time it takes effect, and it stays in effect until the City announces it’s over.
+
+### Can I park on a snow route when no storm has been declared?
+
+Yes, if the regular signs on that block allow it. The snow route ban only applies during a declared major snowstorm condition. But the City can still move a car that blocks emergency access or snow clearing, even a legally parked one, and in those cases it’s usually towed to an adjacent street.
+
+### How much is a snow route parking ticket in Toronto?
+
+Under Toronto’s penalty schedule, parking or standing on a snow route during a declared major snowstorm condition is $100. Parking on a streetcar track or blocking a streetcar on a snow route is $500. Parking where temporary orange snow removal signs are posted is $100. Towing and storage costs come on top if the car is removed.
+
+### Where do they tow cars from Toronto snow routes?
+
+Cars moved for snow clearing are usually towed to an adjacent street. Cars towed and impounded for illegal parking go to a storage lot at the owner’s expense. To find a towed car, call the Toronto Police Service non-emergency line at 416-808-2222.
+
+## Sources
+
+- Major snow events and snow routes - toronto.ca
+- Major snow storm condition routes list (Schedule XVIIA) - toronto.ca
+- Municipal Code Chapter 950, Traffic and Parking (sections 950-406 and 950-407) - toronto.ca
+- Municipal Code Chapter 610, Penalties, Administration of - toronto.ca
+- By-law 1381-2025, streetcar snow route penalties - toronto.ca
+- Major snowstorm condition declared, January 15, 2026 - toronto.ca
+- Second major snowstorm condition declared, January 25, 2026 - toronto.ca
+- Major snowstorm condition declared, February 12, 2025 - toronto.ca
+- Residential on-street parking (major snow storm section) - toronto.ca
+- Dispute your parking violation - toronto.ca
+- Know your rights when getting a tow - ontario.ca
+
+Last checked: December 2026.
+
+
+---
+
 URL: https://www.drivee.ca/blog/winter-tire-laws-canada-us.html
 Category: Safety
 
