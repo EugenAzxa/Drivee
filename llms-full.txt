@@ -216,6 +216,156 @@ Yes. The three-hour maximum applies on public roads across Toronto without needi
 
 ---
 
+URL: https://www.drivee.ca/blog/safety-standards-certificate-ontario.html
+Category: Buying
+
+# Safety standards certificate in Ontario: what it checks, what it costs, and what it doesn’t promise
+
+**A safety is a minimum, not a guarantee**
+
+Ontario’s own wording: the certificate confirms the vehicle met minimum safety standards on the date it was issued, and it is **not a warranty or guarantee** of the vehicle’s condition. It lasts 36 days, and you need one to plate a used car.
+
+“Comes with safety” is one of the most common lines in Ontario used-car ads. It sounds reassuring. And it does mean something, just less than most buyers think. Here’s what the safety standards certificate actually covers, who can issue it, what it costs, and how it fits with an as-is sale.
+
+## What a safety standards certificate is
+
+The safety standards certificate (SSC, or just “a safety”) is Ontario’s proof that a vehicle passed a government-set inspection. It confirms the vehicle met the minimum safety standards on the day the certificate was issued.
+
+That’s it. It isn’t a mechanic’s opinion of whether the car is a good buy, and it isn’t a promise about next month.
+
+## Who can issue one
+
+Only a **DriveON Vehicle Inspection Centre** licensed by the Ministry of Transportation (MTO) can do the inspection and issue the certificate. DriveON is Ontario’s digital inspection program. It replaced the old paper-based Motor Vehicle Inspection Station (MVIS) program, which ended on March 31, 2025.
+
+When the car passes, the certificate confirmation is emailed to you. You can find a licensed centre through the DriveON portal, or call the DriveON Contact Centre at 1-833-420-2103. Ontario tells buyers to look for the “Ontario DriveON” sign.
+
+**Tip:** you can look up a car’s safety inspection history by VIN on the DriveON portal. Worth doing if the seller hands you a fresh safety from a shop you’ve never heard of.
+
+## When you need one
+
+According to Ontario, you need a safety inspection and certificate if you are:
+
+- transferring a used vehicle to a new owner (unless the new owner is your spouse),
+- registering a rebuilt vehicle,
+- registering a vehicle in Ontario that was bought in, or came from, another province, territory or country,
+- changing a vehicle’s status from unfit to fit.
+
+Used snowmobiles, off-road vehicles, mopeds and trailers are exempt, and so is a transfer to your spouse.
+
+Here’s the part that trips people up: you can buy a car and register it in your name without a safety. What you can’t do is put plates on it. No plates, no driving it on the road.
+
+If the car is already registered in Ontario with a “FIT” or “TMP” status on the permit, ServiceOntario sells a **10-day temporary licence plate sticker for $15**, meant for short trips like driving it to a garage for the inspection. You need proof of insurance, and you can buy a maximum of 2 per vehicle and owner in a 365-day period.
+
+For where the safety fits in the whole private-sale process (UVIP, bill of sale, the 6-day registration window) see our step-by-step buying checklist.
+
+## How long it’s valid
+
+A safety standards certificate is valid for **36 calendar days after the inspection**. If it runs out before you register the car, you pay for a new inspection and certificate.
+
+So when a seller says the car “has a safety,” ask for the date. A certificate from two months ago is useless for plating, and it tells you nothing about what has happened to the car since.
+
+## What the inspection checks
+
+Inspection centres have to follow the MTO’s Passenger/Light-Duty Vehicle Inspection Standard. It’s a detailed handbook with “reject if” conditions for each item, and it’s organized into these sections:
+
+- powertrain (accelerator, exhaust, mounts, fuel system, gear selector),
+- suspension,
+- brake systems,
+- steering,
+- instruments and auxiliary equipment (horn, speedometer, odometer, wipers, defroster),
+- lamps and headlamp aim,
+- electrical system,
+- body (including structural parts, frame, windshield, mirrors, seats and seatbelts),
+- tires and wheels,
+- coupling devices,
+- a road test.
+
+The standard says most of the inspection is visual, with measurements or disassembly where specific items call for them. The road test has to include driving above 40 km/h, full-lock turns both ways, at least one hard stop from 40 km/h, a parking brake check and a bump of about 5 cm.
+
+The technician also has to complete an inspection report and give it to you. It records things like tire tread depth, brake rotor and pad thickness, and any warning lights that were on. Ask for it. Honestly, that report is often more useful than the certificate, because it shows how close the brakes and tires are to the limit.
+
+## What it doesn’t tell you
+
+The inspection standard is blunt about this: a pass or fail is based on the car’s condition at the time of inspection, and it “does not involve a prediction about a vehicle’s condition in the future.”
+
+A safety is not built to tell you:
+
+- how worn the engine is, or whether it burns oil,
+- how long the transmission will last,
+- whether the air conditioning, heated seats or infotainment work,
+- whether the car was in an accident, flooded or written off and repaired,
+- whether the odometer is honest,
+- whether there’s money owing on it.
+
+The warning lights it focuses on are safety ones, like brakes, airbags and stability control. A car can pass with brakes that are just over the minimum and need doing next month. Not illegal. Just expensive for you.
+
+History questions are answered by the UVIP and a vehicle history report. The condition questions need a mechanic who works for you.
+
+## What it costs
+
+There’s no official price. Ontario says the cost of the inspection and certificate is different at each station and isn’t regulated by the government. So any number you see online is one shop’s price, not a rule.
+
+The inspection fee is also only part of it. If the car fails, the repairs to make it pass are extra, and on an older car they can easily cost more than the inspection itself. Before you book, ask:
+
+- what the inspection costs,
+- whether you get a written estimate if it fails,
+- whether a re-check after repairs costs extra.
+
+## “As-is” sales
+
+“As-is” in an ad means the seller is not giving you a safety. The car may pass easily, or it may need a lot of work. You find out after.
+
+### Buying as-is from a dealer
+
+Registered dealers have specific rules. If a dealer sells a car as-is, the contract must include a set statement that the buyer initials. It says the vehicle “is not represented as being in road worthy condition, mechanically sound or maintained at any guaranteed level of quality,” that it may need substantial repairs at the buyer’s expense, and that it may not be possible to register it to be driven in its current condition.
+
+A dealer also can’t sell a car as-is if a current safety standards certificate has been issued for it. And OMVIC, the dealer regulator, says it isn’t enough for a dealer ad to just say “as is” - the full disclosure has to be there, and if certification is offered at extra cost, the ad should say so.
+
+### Buying as-is privately
+
+Private sellers don’t have those rules. A private as-is car is simply a car with no safety. Before you agree on a price:
+
+- get a pre-purchase inspection, and ask the mechanic what it would likely need to pass,
+- take the cost of those repairs off your offer,
+- plan how you’ll get the car to an inspection centre without plates.
+
+And if a private seller does include a safety, check the date and the VIN on it and look the car up on the DriveON portal. We see this a lot: a safety from the seller’s friend’s shop, done the day before the sale. It may be perfectly fine. But you didn’t choose that shop.
+
+If you think a car was certified when it shouldn’t have been, you can complain to DriveON at info@driveonportal.com or 1-833-420-2103. Also read up on common used car scams before you meet a private seller.
+
+## Common questions
+
+### How long is a safety certificate good for in Ontario?
+
+A safety standards certificate is valid for 36 calendar days after the inspection. If it expires before you register the vehicle, you have to pay for a new inspection and certificate.
+
+### How much does a safety certificate cost in Ontario?
+
+There is no set price. Ontario says the cost of the inspection and certificate is different at each inspection station and is not regulated by the government. Any repairs needed to pass are extra, so ask for the price and what happens if the car fails before you book.
+
+### Can I buy a car without a safety in Ontario?
+
+Yes. You can buy and register a vehicle without a safety standards certificate, but you cannot put plates on it until it passes an inspection at an MTO-licensed DriveON Vehicle Inspection Centre.
+
+### Does a safety certificate mean the car is in good condition?
+
+No. Ontario states that the certificate confirms the vehicle met minimum safety standards on the date it was issued and is not a warranty or guarantee of its condition. It does not judge things like engine wear or how long the transmission will last.
+
+## Sources
+
+- Safety standards certificate - ontario.ca
+- Passenger/Light-Duty Vehicle Inspection Standard (PDF) - Ministry of Transportation
+- DriveON: Emissions and safety inspection program - ontario.ca
+- Temporary licence plate sticker - ontario.ca
+- Buy or sell a used vehicle in Ontario - ontario.ca
+- As-Is Sales Guideline - OMVIC
+- DriveON public portal: find an inspection centre, VIN inspection history
+
+Last checked: December 2026.
+
+
+---
+
 URL: https://www.drivee.ca/blog/how-to-read-a-vin-number.html
 Category: Buying
 
