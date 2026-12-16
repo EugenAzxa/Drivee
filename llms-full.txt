@@ -1775,6 +1775,139 @@ Last checked: October 2026.
 
 ---
 
+URL: https://www.drivee.ca/blog/pay-toronto-parking-ticket-online.html
+Category: Tickets
+
+# How to pay a Toronto parking ticket online, by mail or in person
+
+**Paying is final**
+
+Once you make a full or even a partial payment, the City treats the ticket as resolved and you **can’t dispute it anymore**. If there’s any chance you want to fight it, decide that first.
+
+Paying a Toronto parking ticket takes about five minutes if you do it in the first two weeks. Wait, and the same ticket picks up fees and eventually blocks your plate renewal. Here’s how each payment option works, what you need in hand, and the dates that change the price.
+
+🎫
+
+### Not sure you should pay it?
+
+Snap a photo. Drivee reads it in seconds and tells you if it’s worth fighting, how many days you have left, and who can take it for a free case review. No signup.
+
+Check my ticket - free
+
+## What you need before you pay
+
+Everything starts at the City’s parking violation lookup on toronto.ca. What you search with depends on how old the ticket is:
+
+- **Days 1 to 15:** the parking violation number and the licence plate.
+- **Days 16 to 30:** you can also search by driver’s licence number or registrant identification number (RIN).
+
+Out-of-province plates always need the violation number and plate. Two small things trip people up. Handwritten tickets can take **5 to 10 days** to show up in the system, so “not found” on day two doesn’t mean it was cancelled. And if your plate has an O or a 0 in it, the City suggests trying both.
+
+**Watch for fake payment texts**
+
+The City says it never issues parking violations by email, text, social media or fax, and doesn’t send text or email reminders through third parties. If a message asks you to pay a Toronto ticket through a link, delete it and look the ticket up on toronto.ca yourself.
+
+## Paying online
+
+On the lookup (the City calls it Parking Violation Services) you can view, pay or dispute the notice. The City’s payment page lists **Visa and Mastercard credit cards** for online payment.
+
+There’s a catch: an industry processing fee is added to card payments. The City’s fee page lists it at **2.35%** for credit cards, so about $1.06 on a $45 ticket. Small, but it’s there.
+
+Online is the fastest option. Keep a screenshot of the payment. If anything comes up later, a dated record of the payment is the thing you’ll want.
+
+## Paying by mail
+
+Mail works but it’s the slowest, and the payment has to **reach** the City on or before the due date, not just be sent by then. To pay by mail:
+
+- make a cheque or money order payable to “Treasurer, City of Toronto” (no cash),
+- write the violation number on the front of it,
+- mail it to APS Operations, Box 4282, Postal Station “A”, Toronto, ON M5W 5W5.
+
+The City suggests sending it several days early. We’d send it a week early, honestly.
+
+## Paying in person
+
+You can pay at the City’s inquiry and payment counters, open **Monday to Friday, 8:30 a.m. to 4 p.m.** Bring the ticket. The counters that handle parking violations are at:
+
+- Toronto City Hall, 100 Queen St. W.,
+- East York Civic Centre, 850 Coxwell Ave.,
+- Etobicoke Civic Centre, 399 The West Mall,
+- North York Civic Centre, 5100 Yonge St.,
+- Scarborough Civic Centre, 150 Borough Dr.,
+- York Civic Centre, 2700 Eglinton Ave. W.
+
+In person you can pay by cash, cheque, money order, Visa, Mastercard, American Express or debit. One thing you can’t do at those counters is dispute. They take payments only.
+
+## Deadlines and what waiting costs
+
+The clock runs from the date on the notice. Here’s the City’s collection timeline, with the fee amounts set by the current bylaw:
+
+| When | What happens | Added |
+| Days 1 to 15 | Pay the amount on the notice, or start a dispute | Nothing |
+| Days 16 to 30 | Notice of Overdue Parking Penalty | $15.77 owner/address search fee |
+| Day 31 | Late fee added, with no extra notice | $32.90 late payment fee |
+| Day 40 | Notice of Default showing the total due | Nothing new |
+| Day 60 | Sent to the Ministry of Transportation for plate denial | $32.90 plate denial enforcement fee |
+So a $45 ticket left alone for 60 days becomes $126.57. A by-law passed in July 2026 raised these fees effective March 26, 2026. The City’s fee page still showed the older amounts ($15.39 and $32.10) when we checked, so go by the total on your notice or in the lookup.
+
+After day 60 the City stops taking the payment. It can **only be paid at ServiceOntario**, and until it’s paid your plate won’t renew. Ontario plates renew automatically only if your insurance is valid and you have no outstanding fines or tolls, so one unpaid parking ticket is enough to stop it. More on that in what happens if you ignore a Toronto parking ticket.
+
+## New tickets vs. tickets from before 2017
+
+Toronto parking tickets haven’t gone through provincial court for years. The City moved parking violations to its own **Administrative Penalty System (APS)** in August 2017. Every notice issued since August 28, 2017 is a City parking violation notice, and everything above applies to it.
+
+Tickets issued before that date were parking infraction notices under the Provincial Offences Act. For those, the City says extensions and re-openings go through any Provincial Offences Court office, and you need a screen print of the infraction from a parking tag office or a Notice of Fine and Due Date. If an old fine turns up when your plate won’t renew, the ontario.ca renewal page walks you through paying outstanding vehicle fines first.
+
+Red light camera penalties with a violation date of January 20, 2025 or later also run through the APS, and the same counters take those payments. Our red light camera ticket guide covers the rest.
+
+## Why you might dispute before paying
+
+A lot of people pay on reflex. Fair enough for a ticket you clearly earned. But a few minutes of checking first costs nothing:
+
+- **Paying ends it.** A full or partial payment waives any review, and cancels one you already filed.
+- **You don’t pay while it’s under review.** The City says payment isn’t required until a decision is made, and the collection steps in the table above don’t run while a review request is pending.
+- **There are real grounds.** You can ask to cancel a penalty that didn’t happen or fits the City’s Penalty Notice Cancellation Guidelines, and you can ask for a reduction, more time or a payment plan for undue hardship (with documents like a CRA Notice of Assessment).
+
+The trade-off is time. The City currently lists screening turnaround at up to 10 months, so you’ll be waiting a while for an answer. And you only get **15 days** to file, after that you need extenuating circumstances to get an extension, up to day 60 (and in person after day 30). The full process is in our guide on how to fight a parking ticket in Toronto.
+
+Not sure which way to go? Take a photo of the ticket and run it through the Drivee ticket scanner. It reads the charge and the deadline and gives you a plain-English pay-or-fight verdict.
+
+## Common questions
+
+### Where do I pay a Toronto parking ticket online?
+
+Use the City of Toronto’s parking violation lookup on toronto.ca, where you can view, pay or dispute the notice. You need the violation number and the licence plate. The City lists Visa and Mastercard credit cards for online payment, and an industry processing fee is added.
+
+### How long do I have to pay a Toronto parking ticket?
+
+You have 15 days from the notice date to pay or dispute without extra fees. An address search fee is added after day 15, a late payment fee on day 31, and a plate denial enforcement fee on day 60, when the ticket is sent to the Ministry of Transportation and can only be paid at ServiceOntario.
+
+### Can I dispute a Toronto parking ticket after paying it?
+
+No. Once a full or partial payment is made, the matter is considered resolved and you can no longer dispute it. If a dispute was already submitted, a payment cancels it.
+
+### Does Toronto send parking ticket reminders by text or email?
+
+No. The City says it does not send text messages or email reminders about parking violations, and notices are never issued by email, text, social media or fax. Delete those messages and look up your ticket on toronto.ca instead.
+
+## Sources
+
+- Pay your parking violation - toronto.ca
+- About parking violations - toronto.ca
+- Parking violation fees - toronto.ca
+- By-law 1120-2026, updated administrative fees - toronto.ca
+- Collection process for parking violations - toronto.ca
+- Inquiry and payment counters - toronto.ca
+- Dispute your parking violation or request an extension - toronto.ca
+- Council briefing note: Administrative Penalty System - toronto.ca
+- Key information on provincial offences (pre-2017 parking tickets) - toronto.ca
+- Licence plate renewals - ontario.ca
+
+Last checked: December 2026.
+
+
+---
+
 URL: https://www.drivee.ca/blog/distracted-driving-fines-canada-us.html
 Category: Tickets
 
