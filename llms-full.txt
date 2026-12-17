@@ -216,6 +216,140 @@ Yes. The three-hour maximum applies on public roads across Toronto without needi
 
 ---
 
+URL: https://www.drivee.ca/blog/check-if-car-is-stolen-canada.html
+Category: Buying
+
+# How to check if a car is stolen in Canada before you buy it
+
+**A clean police search is one check, not the answer**
+
+The free CPIC search tells you whether that VIN has been reported stolen. A re-VINed car wears another car’s clean number, so the search comes back clear. You also have to prove the car in front of you really is the car on the paperwork.
+
+Canada has had a rough few years for car theft, and some of those cars end up sold to people who had no idea. The first check is free and takes about a minute. The catch is that the people selling stolen cars know about it too. Here’s the whole routine, in the order we’d do it.
+
+## Run the free CPIC stolen vehicle search
+
+The Canadian Police Information Centre (CPIC) is the national information system police across Canada share. The RCMP runs its public website, cpic-cipc.ca, on behalf of Canadian law enforcement, and anyone can use it to check whether a vehicle has been reported stolen.
+
+How it works right now:
+
+1. Go to cpic-cipc.ca and choose **Search vehicles**.
+2. Accept the terms of use.
+3. Enter the **VIN**, letters and numbers only, no spaces or dashes. It doesn’t take licence plates.
+
+It covers cars, trucks, vans, SUVs and motorcycles, plus snowmobiles, trailers, ATVs, farm vehicles and heavy equipment. CPIC says its vehicle data is updated daily. One small note from the terms: searches may be shared with law enforcement on request. If you’re the buyer doing your homework, that’s fine.
+
+For scale, Public Safety Canada briefing notes from 2024 said the CPIC database held details on about 145,000 vehicles stolen in Canada, and that the RCMP had connected its stolen vehicle records to INTERPOL’s Stolen Motor Vehicle database.
+
+## What the police search can’t catch
+
+A clear result only means that exact 17-character number isn’t on file as stolen. It can miss:
+
+- **re-VINed and cloned cars**, which carry a VIN copied from a legitimate car,
+- **very recent thefts** that haven’t been reported yet, or were reported after the last daily update,
+- **cars stolen outside Canada**. For a US car, our used car scams guide covers the American checks.
+
+So run it, screenshot the result and keep going.
+
+## Match the VIN everywhere on the car
+
+Ontario’s advice to buyers is to physically inspect the VIN and make sure the paperwork matches and hasn’t been altered. Look at:
+
+- the plate at the base of the windshield on the driver’s side, readable from outside,
+- the label on the driver’s door jamb,
+- the vehicle portion of the ownership permit, the UVIP and the insurance slip,
+- the VIN the seller sent you or put in the ad.
+
+Every one of them has to match, character for character. Then run the VIN through a free decoder and compare the result with the car itself: year, body style, engine, drivetrain. A VIN that decodes as a front-wheel-drive four-cylinder on a car with an AWD badge and a V6 is a VIN from a different car.
+
+## Signs of a re-VINed car
+
+Re-VINning means giving a stolen car a new identity, usually a VIN taken from a similar car that’s legitimately registered or was written off. In Canada, altering, removing or obliterating a VIN without a lawful excuse is a Criminal Code offence (section 353.1), with up to five years in prison when it’s prosecuted as an indictable offence.
+
+What to look for:
+
+- a windshield VIN plate that’s scratched, bent, loose or glued, or held by rivets that don’t look factory,
+- a door jamb label that’s missing, peeling, crooked or much newer looking than the rest of the car,
+- a decode that doesn’t match the colour, trim or engine in front of you,
+- one key only, with a vague story about the other one,
+- a price well under market for a model that’s popular with thieves.
+
+Honestly, a good re-VIN job can fool a buyer standing in a driveway. That’s where a mechanic who works for you earns their fee, because they look at the car the way a thief hopes you won’t.
+
+## Check the paperwork and the seller
+
+Ontario notes that stolen vehicles often have errors in their histories, like the wrong colour or odometer readings that don’t make sense. In a private sale the seller must give you a Used Vehicle Information Package (UVIP), which costs $20 from ServiceOntario. Read it against the car:
+
+- Does the colour on the UVIP match the paint?
+- Do the odometer readings only go up, and does today’s reading fit?
+- Is the seller the current registered owner, and does their ID match the name on the permit? OMVIC is blunt about this: they must match.
+- Was the car registered to the seller only recently? That’s one of OMVIC’s curbsider warning signs.
+
+Meet at the address on the ownership if you can, not a mall parking lot. While you have the UVIP open check the lien section too, our guide to checking for a lien explains what to do if there is one. And our Ontario buying checklist covers the rest of the paperwork.
+
+**Stolen and recovered is a different thing**
+
+A car can be stolen, found and returned to its owner, then sold legally later. Ontario dealers must disclose in writing if a vehicle was recovered after being reported stolen. It’s one of the mandatory disclosures under the Motor Vehicle Dealers Act. Private sellers have no such list, so ask.
+
+## If the search says “possible stolen vehicle”
+
+CPIC’s own wording is careful: a positive result means the vehicle may be stolen. The site tells you to contact your local police to confirm and to get help with what to do next.
+
+1. **Don’t pay anything**, not even a deposit.
+2. **Don’t confront the seller.** Just say you’ll pass. Your safety matters more than the car.
+3. **Call your local police** on the non-emergency line with the VIN, screenshots of the ad, the seller’s phone number and where the car is.
+4. **Report the listing** to the platform, and report the fraud to the Canadian Anti-Fraud Centre at reportcyberandfraud.canada.ca or 1-888-495-8501.
+
+## If you already bought it
+
+This is the bad scenario. Call the police and your insurer. If the car is confirmed stolen, expect it to be seized, and buying it in good faith generally doesn’t mean you get to keep it.
+
+What you can recover depends on who sold it to you:
+
+- **An OMVIC-registered dealer.** The Motor Vehicle Dealers Compensation Fund specifically covers a vehicle seized by law enforcement that won’t be returned. Ontario says the fund protects up to $45,000, and you have two years to apply.
+- **A private seller.** No fund. OMVIC says private buyers, including people who bought from a curbsider, aren’t protected by OMVIC or its fund. Your claim is against the seller, and Ontario’s Small Claims Court hears claims up to $50,000.
+
+Either way you’ll want a paper trail: the bill of sale, the ad, every message, and a traceable payment like a bank draft. Cash handed over in a parking lot is very hard to get back.
+
+## Common questions
+
+### Is the CPIC stolen vehicle search free?
+
+Yes. The Canadian Police Information Centre website, run by the RCMP on behalf of Canadian police, has a free public search that checks whether a vehicle has been reported stolen. You enter the VIN and accept the terms of use. No account is needed.
+
+### Can I check if a car is stolen by licence plate in Canada?
+
+Not with the public CPIC search. It only takes a Vehicle Identification Number. Ask the seller for the VIN, then check it against the plate on the dashboard, the door jamb label and the ownership.
+
+### What happens if I unknowingly buy a stolen car in Canada?
+
+Contact your local police. If they confirm the car is stolen, expect it to be seized. If you bought it from an OMVIC-registered dealer in Ontario, you may be able to claim from the Motor Vehicle Dealers Compensation Fund within two years. After a private sale your claim is against the seller, and Ontario’s Small Claims Court hears claims up to $50,000.
+
+### Does a vehicle history report show if a car is stolen?
+
+Many paid reports include theft records, and Drivee’s full report shows theft and brand status. Like any report, it only shows what was reported. A re-VINed car carries another car’s clean identity, so always match the VIN on the car to the paperwork as well.
+
+## Sources
+
+- Canadian Police Information Centre public searches - cpic-cipc.ca
+- Search vehicles - cpic-cipc.ca
+- About the Canadian Police Information Centre - cpic-cipc.ca
+- Actions by RCMP on auto theft, parliamentary committee notes - Public Safety Canada
+- Bill S-9, Criminal Code section 353.1 (tampering with a VIN) - Parliament of Canada
+- Buy or sell a used vehicle in Ontario - ontario.ca
+- Used vehicle information package - ontario.ca
+- Buying a new or used vehicle: your rights - ontario.ca
+- Curbsiders - OMVIC
+- Mandatory disclosures - OMVIC
+- Compensation Fund - OMVIC
+- Small Claims Court - Superior Court of Justice
+- Report fraud - Canadian Anti-Fraud Centre
+
+Last checked: December 2026.
+
+
+---
+
 URL: https://www.drivee.ca/blog/safety-standards-certificate-ontario.html
 Category: Buying
 
