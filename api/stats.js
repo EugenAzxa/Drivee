@@ -174,6 +174,12 @@ module.exports = async function handler(req, res) {
   var letters = { total: 0, today: 0, last7d: 0, last30d: 0, web: 0, app: 0 };
   var lettersByReason = {};
 
+  // Ticket scanner funnel (homepage #scan) and pages people look at.
+  function scanBucket() { return { starts: 0, verdicts: 0, errors: 0, pay: 0, dispute: 0, firmsShown: 0, firmOpened: 0, leadForm: 0, leads: 0, contacts: 0, saved: 0 }; }
+  var scanner = { last30d: scanBucket(), allTime: scanBucket() };
+  var verdictKinds30 = {};
+  var pages30 = {};
+
   // Unique-user buckets (uid → first seen ts)
   var uidsToday = {}, uids7d = {}, uids30d = {}, uids60d = {}, uidsAll = {};
   var uidFirstApp = {};      // uid → ts of FIRST app_open ever — counts "tried the app"
@@ -270,6 +276,29 @@ module.exports = async function handler(req, res) {
       if (isWeb) letters.web++; else letters.app++;
       var lr = isWeb ? String(row.m).slice(4).replace(':', ' · ') : ('app · ' + (row.m || 'unknown'));
       lettersByReason[lr] = (lettersByReason[lr] || 0) + 1;
+    }
+
+    var sb = [scanner.allTime].concat(ts >= monthCutoff ? [scanner.last30d] : []);
+    var sk = null;
+    if (row.event === 'scan_start') sk = 'starts';
+    else if (row.event === 'scan_verdict') sk = 'verdicts';
+    else if (row.event === 'scan_error') sk = 'errors';
+    else if (row.event === 'scan_cta' && /^verdict-pay/.test(row.m || '')) sk = 'pay';
+    else if (row.event === 'scan_cta' && /^verdict-dispute/.test(row.m || '')) sk = 'dispute';
+    else if (row.event === 'firms_shown') sk = 'firmsShown';
+    else if (row.event === 'firm_opened') sk = 'firmOpened';
+    else if (row.event === 'lead_form') sk = 'leadForm';
+    else if (row.event === 'lawyer_lead') sk = 'leads';
+    else if (row.event === 'expert_contact') sk = 'contacts';
+    else if (row.event === 'reminder_added') sk = 'saved';
+    if (sk) sb.forEach(function (b) { b[sk]++; });
+    if (row.event === 'scan_verdict' && ts >= monthCutoff) {
+      var vk = String(row.m || '?').split(':').slice(0, 2).join(' · ');
+      verdictKinds30[vk] = (verdictKinds30[vk] || 0) + 1;
+    }
+    if (row.event === 'page_view' && ts >= monthCutoff && row.m) {
+      var pth = String(row.m).split('?')[0].replace(/\/index\.html$/, '/');
+      pages30[pth] = (pages30[pth] || 0) + 1;
     }
 
     if (row.event === 'tab_click' && row.m && !isAppStore) {
@@ -455,6 +484,8 @@ module.exports = async function handler(req, res) {
     vinFunnel: vinFunnel,
     appStore: Object.assign({ bySource: topN(appStoreBySrc, 12) }, appStore),
     letters: Object.assign({ byReason: topN(lettersByReason, 12) }, letters),
+    scanner: { last30d: scanner.last30d, allTime: scanner.allTime, verdicts30d: topN(verdictKinds30, 12) },
+    topPages30d: topN(pages30, 25),
     recent: recent
   });
 };

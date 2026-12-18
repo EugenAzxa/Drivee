@@ -609,6 +609,31 @@
     </div>
   </div>
 
+  <div class="grid" style="margin-bottom: 22px">
+    <div class="card">
+      <div class="card-title">
+        <span>Ticket scanner · 30 days</span>
+        <span class="hint">homepage #scan · all-time in brackets</span>
+      </div>
+      <div class="bar-list" id="scanner-funnel"></div>
+    </div>
+    <div class="card">
+      <div class="card-title">
+        <span>Scan verdicts · 30 days</span>
+        <span class="hint">verdict · ticket type</span>
+      </div>
+      <div class="bar-list" id="scanner-verdicts"></div>
+    </div>
+  </div>
+
+  <div class="card" style="margin-bottom: 22px">
+    <div class="card-title">
+      <span>Top pages · 30 days</span>
+      <span class="hint">page views counted by the site (blog, tools, sign pages, home)</span>
+    </div>
+    <div class="bar-list" id="top-pages"></div>
+  </div>
+
   <!-- Email signups (people who gave us their email) -->
   <div class="tiles tiles-5" style="margin-bottom: 14px">
     <div class="tile">
@@ -1098,6 +1123,21 @@
     [['appstore-sources', as.bySource || [], 'No App Store clicks yet.'], ['letters-reasons', lt.byReason || [], 'No letters yet.']].forEach(function (b) {
       var el = document.getElementById(b[0]);
       if (!el) return;
+      if (!b[1].length) { el.innerHTML = '<div class="empty">' + b[2] + '</div>'; return; }
+      var mx = Math.max.apply(null, b[1].map(function (x) { return x.count; })) || 1;
+      el.innerHTML = b[1].map(function (x) { return rowHTML(x.key, (x.count / mx) * 100, x.count); }).join('');
+    });
+
+    // Ticket scanner funnel + verdicts + top pages
+    var sc = d.scanner || { last30d: {}, allTime: {}, verdicts30d: [] };
+    var SC_ROWS = [['starts', 'Scans started'], ['verdicts', 'Verdicts shown'], ['errors', 'Scan errors'], ['pay', 'Clicked "Pay it online"'], ['dispute', 'Clicked "Dispute it free"'], ['saved', 'Saved for a reminder'], ['firmsShown', 'Opened lawyer list'], ['firmOpened', 'Opened a firm'], ['leadForm', 'Opened lead form'], ['leads', 'Lead sent to a firm'], ['contacts', 'Called / emailed a firm']];
+    var sc30 = sc.last30d || {}, scAll = sc.allTime || {};
+    var scMax = Math.max.apply(null, SC_ROWS.map(function (r) { return sc30[r[0]] || 0; })) || 1;
+    document.getElementById('scanner-funnel').innerHTML = SC_ROWS.map(function (r) {
+      return rowHTML(r[1] + ' (' + (scAll[r[0]] || 0) + ')', ((sc30[r[0]] || 0) / scMax) * 100, sc30[r[0]] || 0);
+    }).join('');
+    [['scanner-verdicts', sc.verdicts30d || [], 'No scans in the last 30 days.'], ['top-pages', d.topPages30d || [], 'No page views yet.']].forEach(function (b) {
+      var el = document.getElementById(b[0]);
       if (!b[1].length) { el.innerHTML = '<div class="empty">' + b[2] + '</div>'; return; }
       var mx = Math.max.apply(null, b[1].map(function (x) { return x.count; })) || 1;
       el.innerHTML = b[1].map(function (x) { return rowHTML(x.key, (x.count / mx) * 100, x.count); }).join('');

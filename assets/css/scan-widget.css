@@ -372,6 +372,11 @@
 .dv-scan .unlock-ok{ font-size:14px; color:var(--s-green); font-weight:700; margin-top:6px; }
 
 .dv-scan .save-band{ margin-top:14px; background:var(--s-soft); border-color:var(--s-line-2); }
+/* plain parking ticket: pay / dispute yourself, the pro is optional */
+.dv-scan .pk-actions{ margin-top:18px; background:var(--s-green-50); border-color:rgba(21,128,61,.25); }
+.dv-scan .pk-actions .pk-btns{ display:flex; flex-wrap:wrap; gap:10px; flex:none; }
+.dv-scan .pk-pro{ margin-top:14px; background:var(--s-soft); border-color:var(--s-line-2); }
+.dv-scan .pk-pro .block-h{ font-size:15px; }
 .dv-scan .save-band .save-form, .dv-scan .save-band .save-msg{ flex-basis:100%; }
 .dv-scan .save-msg{ font-size:14px; color:var(--s-green); font-weight:700; }
 .dv-scan .save-msg.bad{ color:var(--s-red); }
