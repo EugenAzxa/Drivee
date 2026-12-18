@@ -2427,6 +2427,8 @@ Request a screening review online through the Administrative Penalty Lookup with
 
 Toronto lists two grounds: the contravention **did not occur**, or paying would cause **undue hardship**. A hardship request needs your most recent Canada Revenue Agency Notice of Assessment.
 
+Need the wording? Our free dispute letter generator has a red light camera option. It writes the screening request for you and counts the 30 days from the deemed service date.
+
 **Tip:** look closely at the photos. If the image shows a different vehicle, a misread plate, or a car that was already in the intersection before the light turned red, that is the kind of evidence a “did not occur” argument is built on. “I didn’t see the light” is not.
 
 ### Step 2 - Hearing review
@@ -2500,6 +2502,10 @@ Toronto adds administrative fees after the due date. The city can then send the 
 - Check the status of traffic tickets and fines - ontario.ca
 
 Last checked: October 2026.
+
+### Keep the penalty order on your phone
+
+The Drivee app reads the notice from a photo, files it and reminds you before the 30 days are up. Free on iPhone.
 
 
 ---
@@ -3358,6 +3364,10 @@ If you have an unpaid Toronto parking ticket sitting in your glove compartment o
 - **Over 60 days old** - pay it at ServiceOntario before your plate is due for renewal. The plate-denial flag is the real cost.
 - **Years old** - call the city's parking enforcement line (311) and ask for the current balance on the file. Once a ticket is in plate denial, payment is only accepted at ServiceOntario.
 
+### Still inside the 15 days?
+
+Dispute it instead of paying the late fees. Use our free dispute letter generator, or snap the ticket with the Drivee app and it reminds you before each fee hits.
+
 
 ---
 
@@ -3499,6 +3509,10 @@ Between day 16 and day 60 you can ask for an extension of time to dispute, but o
 ### Do I need a lawyer?
 
 No. The APS is specifically designed to be navigated without one. Paid agents (often called "ticket defenders" or "fight my ticket" services) exist and they're useful for drivers who don't want to write anything - but they're not a requirement, and for a simple dispute they don't have advantages a careful self-represented driver lacks.
+
+### Got the ticket on you? Snap it
+
+The Drivee app reads your ticket from a photo, files it and reminds you before the 15 days run out. Free on iPhone.
 
 
 ---

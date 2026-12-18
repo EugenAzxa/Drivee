@@ -1,0 +1,646 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Free Toronto Parking Ticket Dispute Letter Generator</title>
+<meta name="description" content="Pick what went wrong, add your ticket details and get a ready-to-send dispute letter for a Toronto parking or red light camera ticket, with your deadline and what to attach. Free."/>
+<link rel="canonical" href="https://www.drivee.ca/parking-ticket-dispute-letter/"/>
+
+<meta property="og:type" content="website"/>
+<meta property="og:site_name" content="Drivee"/>
+<meta property="og:title" content="Free Toronto Parking Ticket Dispute Letter Generator"/>
+<meta property="og:description" content="Answer a few questions and get a dispute letter for your Toronto parking or red light camera ticket, plus the deadline and the evidence to attach."/>
+<meta property="og:url" content="https://www.drivee.ca/parking-ticket-dispute-letter/"/>
+<meta property="og:image" content="https://www.drivee.ca/og-image.png"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta property="og:locale" content="en_CA"/>
+
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=IBM+Plex+Serif:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="/blog/blog.css"/>
+<style>
+.calc { background: var(--paper); border: 1px solid var(--line); border-radius: 16px; padding: 24px; margin: 28px 0; }
+.calc h2 { font-size: 20px; font-weight: 700; color: var(--ink); margin: 0 0 16px; }
+.calc .row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 16px; }
+.calc .field { min-width: 0; }
+.calc .field.full { grid-column: 1 / -1; }
+.calc label, .calc legend { display: block; font-size: 14px; font-weight: 600; color: var(--ink); margin-bottom: 6px; }
+.calc fieldset { border: 0; margin: 0 0 16px; padding: 0; }
+.calc .choice { display: inline-flex; align-items: center; gap: 8px; font-weight: 500; margin: 0 18px 6px 0; font-size: 15px; color: var(--ink2); }
+.calc input[type=text], .calc input[type=date], .calc input[type=email], .calc select, .calc textarea {
+  width: 100%; font: inherit; font-size: 16px; color: var(--ink);
+  padding: 10px 12px; border: 1px solid rgba(11,20,48,0.18); border-radius: 10px; background: #fff;
+}
+.calc textarea { min-height: 96px; resize: vertical; line-height: 1.5; }
+.calc input[type=radio] { width: 18px; height: 18px; accent-color: var(--blue); margin: 0; }
+.calc input:focus-visible, .calc select:focus-visible, .calc textarea:focus-visible, .calc button:focus-visible, .out-actions button:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+.calc .hint { font-size: 13px; line-height: 1.45; color: var(--ink3); margin-top: 5px; }
+.calc button, .out-actions button { font: inherit; font-weight: 700; font-size: 15px; background: var(--blue); color: #fff; border: 0; border-radius: 999px; padding: 12px 24px; cursor: pointer; }
+.calc button:hover, .out-actions button:hover { background: var(--blue-d); }
+.out-actions button.ghost { background: transparent; color: var(--blue); border: 1px solid var(--blue); }
+.out-actions button.ghost:hover { background: var(--blue-50); }
+.calc .err { color: var(--red); font-size: 14px; font-weight: 600; margin-top: 10px; }
+.result { margin: 22px 0; background: var(--blue-50); border-radius: 12px; padding: 20px 22px; }
+.result .label { font-size: 13px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: var(--ink2); }
+.result .big { font-family: var(--mono); font-size: 30px; font-weight: 800; color: var(--ink); letter-spacing: -1px; margin: 4px 0 6px; }
+.result p { font-size: 15px; line-height: 1.55; color: var(--ink2); margin: 6px 0 0; }
+.result p strong { color: var(--ink); }
+.result.late { background: rgba(214,69,65,0.08); }
+.letter-box { margin-top: 18px; }
+.letter-box textarea { width: 100%; min-height: 460px; font-family: var(--mono); font-size: 13.5px; line-height: 1.6; color: var(--ink); padding: 16px; border: 1px solid var(--line); border-radius: 12px; background: #fff; resize: vertical; }
+.out-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+.out-actions .ok { align-self: center; font-size: 14px; font-weight: 600; color: var(--green, #1d8a4e); }
+.attach { margin-top: 18px; }
+.attach h3 { font-size: 17px; font-weight: 700; color: var(--ink); margin: 0 0 8px; }
+.attach ul { margin: 0; padding-left: 20px; }
+.attach li { font-size: 15px; line-height: 1.55; color: var(--ink2); margin: 4px 0; }
+.disclaimer { font-size: 13px; line-height: 1.5; color: var(--ink3); margin-top: 14px; }
+@media (max-width: 600px) { .calc { padding: 18px; } .calc .row { grid-template-columns: 1fr; } .result .big { font-size: 26px; } }
+@media print {
+  nav.top, .crumbs, .article-meta, .lead, .calc, .result, .out-actions, .attach, .sign-app, .body, .related, footer { display: none !important; }
+  .letter-box textarea { border: 0; min-height: 0; height: auto; font-size: 12pt; }
+}
+</style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Toronto Parking Ticket Dispute Letter Generator",
+      "url": "https://www.drivee.ca/parking-ticket-dispute-letter/",
+      "description": "Builds a screening review request letter for a City of Toronto parking penalty or red light camera penalty, with the dispute deadline and a list of evidence to attach.",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "isAccessibleForFree": true,
+      "inLanguage": "en-CA",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "CAD"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Drivee",
+        "url": "https://www.drivee.ca/"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How long do I have to dispute a Toronto parking ticket?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "15 days from the date on the penalty notice to request a screening review. After that you can ask for an extension of time up to 60 days from the notice date, and after day 30 that request has to be made in person."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where do I send a Toronto parking ticket dispute letter?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You request a screening review online on the City of Toronto's dispute your parking violation page, or in person at the North York Civic Centre or Metro Hall. Paste your letter into the explanation box and upload your photos and documents with it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I pay the ticket before I dispute it?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Paying any part of the penalty ends the matter and you lose the right to a review. While a screening review is pending you don't have to pay."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long do I have to dispute a Toronto red light camera ticket?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "30 days from the deemed service date. A mailed penalty order is deemed served on the seventh day after it was mailed. You get one screening request per penalty order, so upload all your evidence at once."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Drivee",
+          "item": "https://www.drivee.ca/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Dispute letter generator",
+          "item": "https://www.drivee.ca/parking-ticket-dispute-letter/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script src="/assets/js/dv-analytics.js"></script>
+</head>
+<body>
+
+<nav class="top">
+  <a href="/" class="brand" style="text-decoration:none">Drivee<span class="dot">.</span></a>
+  <div class="links">
+    <a href="/">Home</a>
+    <a href="/calculators/">Calculators</a>
+    <a href="/blog/">Blog</a>
+    <a href="/#app">Get the app</a>
+  </div>
+  <a href="/#scan" class="cta">Scan your ticket →</a>
+</nav>
+
+<article class="article-wrap">
+
+  <div class="crumbs">
+    <a href="/">Drivee</a><span class="sep">/</span>Dispute letter generator
+  </div>
+
+  <h1 class="article-title">Toronto parking ticket dispute letter generator</h1>
+
+  <div class="article-meta">
+    <span class="author">Mike, Drivee Editorial</span>
+    <span class="dot"></span>
+    <span>Rules last checked: December 2026</span>
+  </div>
+
+  <p class="lead">
+    Tell us what went wrong and fill in the details from your ticket. You get a dispute letter you can paste straight into the City's screening review form, the date you have to file by, and a short list of what to attach. It's free, and nothing you type leaves your browser.
+  </p>
+
+  <form class="calc" id="dl-form" novalidate>
+    <h2>1. Your ticket</h2>
+    <fieldset>
+      <legend>What kind of ticket is it?</legend>
+      <label class="choice"><input type="radio" name="kind" value="parking" checked/> Toronto parking ticket</label>
+      <label class="choice"><input type="radio" name="kind" value="redlight"/> Red light camera penalty</label>
+    </fieldset>
+
+    <div class="row">
+      <div class="field full">
+        <label for="dl-reason">What went wrong?</label>
+        <select id="dl-reason" name="reason"></select>
+        <div class="hint" id="dl-reason-hint"></div>
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="field">
+        <label for="dl-number" id="dl-number-label">Penalty notice number</label>
+        <input type="text" id="dl-number" name="number" autocomplete="off" placeholder="As printed on the ticket"/>
+      </div>
+      <div class="field">
+        <label for="dl-plate">Licence plate</label>
+        <input type="text" id="dl-plate" name="plate" autocomplete="off" placeholder="e.g. ABCD 123"/>
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="field">
+        <label for="dl-date" id="dl-date-label">Date on the ticket</label>
+        <input type="date" id="dl-date" name="date"/>
+        <div class="hint" id="dl-date-hint">Used to work out your deadline.</div>
+      </div>
+      <div class="field">
+        <label for="dl-time">Time on the ticket (optional)</label>
+        <input type="text" id="dl-time" name="time" autocomplete="off" placeholder="e.g. 4:15 p.m."/>
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="field full">
+        <label for="dl-location">Location on the ticket</label>
+        <input type="text" id="dl-location" name="location" autocomplete="off" placeholder="e.g. 280 King St W, or Yonge St at Eglinton Ave"/>
+      </div>
+    </div>
+
+    <h2>2. In your own words (optional)</h2>
+    <div class="row">
+      <div class="field full">
+        <label for="dl-story">Anything specific the officer should know</label>
+        <textarea id="dl-story" name="story" placeholder="Short and factual is best. e.g. The no parking sign on the pole was turned to face the building after a collision. Photos attached."></textarea>
+        <div class="hint">Stick to what happened, with times and places. Skip how you feel about it - screening officers read a lot of these.</div>
+      </div>
+    </div>
+
+    <h2>3. Your name</h2>
+    <div class="row">
+      <div class="field">
+        <label for="dl-name">Full name (as on your registration)</label>
+        <input type="text" id="dl-name" name="name" autocomplete="name"/>
+      </div>
+      <div class="field">
+        <label for="dl-contact">Email or phone (optional)</label>
+        <input type="text" id="dl-contact" name="contact" autocomplete="email"/>
+      </div>
+    </div>
+
+    <button type="submit">Write my letter</button>
+    <div class="err" id="dl-err" role="alert"></div>
+  </form>
+
+  <div id="dl-out" hidden>
+    <div class="result" id="dl-deadline">
+      <div class="label">Your deadline</div>
+      <div class="big" id="dl-deadline-big"></div>
+      <p id="dl-deadline-txt"></p>
+    </div>
+
+    <div class="letter-box">
+      <label for="dl-letter" class="label" style="font-size:13px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--ink2)">Your letter - you can edit it here</label>
+      <textarea id="dl-letter" spellcheck="true"></textarea>
+      <div class="hint" style="font-size:13px;color:var(--ink3);margin-top:6px">Delete anything from the attachment list that you're not actually sending.</div>
+      <div class="out-actions">
+        <button type="button" id="dl-copy">Copy letter</button>
+        <button type="button" class="ghost" id="dl-download">Download .txt</button>
+        <button type="button" class="ghost" id="dl-print">Print</button>
+        <span class="ok" id="dl-ok" aria-live="polite"></span>
+      </div>
+    </div>
+
+    <div class="attach">
+      <h3>Attach these with your request</h3>
+      <ul id="dl-attach"></ul>
+      <p class="disclaimer" id="dl-where"></p>
+    </div>
+  </div>
+
+<aside class="sign-app" aria-label="Get the Drivee app">
+  <img class="sign-app-shot" src="/assets/img/store/drivee-app-store-1.webp" width="600" height="1300" loading="lazy" decoding="async" alt="The Drivee app's ticket scanner reading a parking ticket"/>
+  <div class="sign-app-txt">
+    <h3>Next time, just snap the ticket</h3>
+    <p>The Drivee app reads the ticket from a photo, files it for you and reminds you before the dispute window closes. Free on iPhone.</p>
+    <div class="sign-app-badges">
+      <a href="https://apps.apple.com/ca/app/drivee-canada/id6785311044" target="_blank" rel="noopener" aria-label="Download Drivee Canada on the App Store" data-app-cta="dispute-letter"><svg viewBox="0 0 168 54" width="168" height="54" role="img" xmlns="http://www.w3.org/2000/svg">
+          <rect x="0.5" y="0.5" width="167" height="53" rx="11" fill="#000" stroke="rgba(255,255,255,0.4)"/>
+          <path transform="translate(16,13.5)" d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.62-2.2.44-3.06-.35C2.79 15.25 3.51 7.59 9.05 7.31c1.35.07 2.29.74 3.08.8 1.18-.24 2.31-.93 3.57-.84 1.51.12 2.65.72 3.4 1.8-3.12 1.87-2.38 5.98.48 7.13-.57 1.5-1.31 2.99-2.54 4.09l.01-.01M12.03 7.25c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25" fill="#fff"/>
+          <text x="52" y="22" font-family="-apple-system, 'Plus Jakarta Sans', sans-serif" font-size="9.5" fill="#fff">Download on the</text>
+          <text x="51" y="41" font-family="-apple-system, 'Plus Jakarta Sans', sans-serif" font-size="20" font-weight="600" fill="#fff" letter-spacing="-0.4">App Store</text>
+        </svg></a>
+    </div>
+  </div>
+</aside>
+
+  <div class="body">
+
+    <h2 id="how">How to send it</h2>
+    <p>For a parking ticket, go to the City of Toronto's <a href="https://www.toronto.ca/services-payments/tickets-fines-penalties/parking-violations/dispute-your-parking-violation/" rel="noopener">dispute your parking violation</a> page and request a screening review. Paste the letter into the box that asks you to explain, and upload your photos and documents in the same request. You can also file in person at the North York Civic Centre or Metro Hall.</p>
+    <p>For a red light camera penalty, use the City's Administrative Penalty Lookup with the penalty order number and your plate. You only get one screening request per penalty order and you may not be able to add documents later, so upload everything at once.</p>
+    <div class="callout warn">
+      <strong>Don't pay it first</strong>
+      <p>Paying any part of the penalty ends the matter and your right to a review goes with it. While a screening review is pending, you don't have to pay.</p>
+    </div>
+
+    <h2 id="what-wins">What makes a letter work</h2>
+    <p>Screening officers can cancel or reduce a penalty when the facts show the violation didn't happen the way the ticket says, or when paying would cause real financial hardship. A letter that wins usually does three things: it says exactly what you're asking for, it gives the facts with dates and times, and it points to evidence that backs them up. A photo with a timestamp does more than a paragraph of explanation.</p>
+    <p>What doesn't work: "I was only there five minutes", "everyone parks there" or "I didn't notice the sign". There's a real difference between "the sign wasn't visible" and "I didn't see it" - only the first one is a defence. Our full guide goes through the grounds that win, one by one: <a href="/blog/how-to-dispute-parking-ticket-toronto.html">how to dispute a parking ticket in Toronto</a>.</p>
+
+    <h2 id="faq">Common questions</h2>
+
+    <h3>How long do I have to dispute a Toronto parking ticket?</h3>
+    <p>15 days from the date on the penalty notice to request a screening review. After that you can ask for an extension of time up to 60 days from the notice date, and after day 30 that request has to be made in person.</p>
+
+    <h3>Where do I send a Toronto parking ticket dispute letter?</h3>
+    <p>You request a screening review online on the City of Toronto's dispute your parking violation page, or in person at the North York Civic Centre or Metro Hall. Paste your letter into the explanation box and upload your photos and documents with it.</p>
+
+    <h3>Should I pay the ticket before I dispute it?</h3>
+    <p>No. Paying any part of the penalty ends the matter and you lose the right to a review. While a screening review is pending you don't have to pay.</p>
+
+    <h3>How long do I have to dispute a Toronto red light camera ticket?</h3>
+    <p>30 days from the deemed service date. A mailed penalty order is deemed served on the seventh day after it was mailed. You get one screening request per penalty order, so upload all your evidence at once. More in our <a href="/blog/red-light-camera-ticket-toronto.html">red light camera ticket guide</a>.</p>
+
+    <h2 id="sources">Sources</h2>
+    <ul>
+      <li><a href="https://www.toronto.ca/services-payments/tickets-fines-penalties/parking-violations/dispute-your-parking-violation/" rel="noopener">Dispute your parking violation - City of Toronto</a></li>
+      <li><a href="https://www.toronto.ca/services-payments/tickets-fines-penalties/parking-violations/pay-your-parking-violation/collection-process-for-parking-violations/" rel="noopener">Collection process for parking violations - City of Toronto</a></li>
+      <li><a href="https://www.toronto.ca/services-payments/streets-parking-transportation/road-safety/vision-zero/safety-initiatives/red-light-cameras/" rel="noopener">Red Light Cameras - City of Toronto</a></li>
+      <li><a href="https://www.ontario.ca/laws/regulation/r22355" rel="noopener">O. Reg. 355/22, Administrative Penalties for Contraventions Detected Using Camera Systems - e-Laws</a></li>
+    </ul>
+    <p><em>Rules last checked: December 2026.</em></p>
+
+  </div>
+
+  <div class="related">
+    <h3>Related</h3>
+    <div class="related-grid">
+      <a class="related-card" href="/blog/how-to-dispute-parking-ticket-toronto.html">
+        <div class="kicker">Disputes</div>
+        <h4>How to dispute a parking ticket in Toronto</h4>
+      </a>
+      <a class="related-card" href="/calculators/toronto-parking-ticket-late-fee/">
+        <div class="kicker">Calculator</div>
+        <h4>Toronto parking ticket late fee calculator</h4>
+      </a>
+    </div>
+  </div>
+
+</article>
+
+<footer class="foot">
+  <p style="margin-bottom: 8px;">Drivee Editorial is independent. Not affiliated with the City of Toronto, the MTO or ServiceOntario. This tool helps you write your own letter and is not legal advice - check the dates on your notice and the City's current rules before you file.</p>
+  <p><a href="/">Home</a> <a href="/calculators/">Calculators</a> <a href="/blog/">Blog</a> <a href="/privacy.html">Privacy</a> <a href="mailto:drivee.canada@gmail.com">Contact</a></p>
+</footer>
+
+<script id="dl-core">
+// Reasons per ticket kind. ask = what the letter asks for; facts = the
+// statement in first person; attach = evidence list. {details} is replaced
+// by the user's own words when given.
+var DL_REASONS = {
+  parking: [
+    { id: 'sign', label: 'The sign was missing, covered or unreadable',
+      ask: 'cancelled, because the restriction was not clearly signed where I parked',
+      facts: 'When I parked, there was no clearly visible sign showing the restriction on this ticket. The sign was missing, covered or not readable from where my vehicle was.',
+      attach: ['Photos of the spot and the nearest signs, taken from where your car was, with the date and time showing', 'A close-up of the sign if it was faded, turned, or blocked by a tree or construction', 'A wider photo that shows how far the nearest sign was from your car'] },
+    { id: 'conflict', label: 'Two signs on the pole said different things',
+      ask: 'cancelled, because the signs at this location contradicted each other',
+      facts: 'The signs at this location gave conflicting instructions, so a reasonable driver could not tell what was allowed at the time I parked.',
+      attach: ['A photo showing all the signs on the pole together, readable', 'Close-ups of each sign', 'A photo of the curb markings if they don\'t match the signs'] },
+    { id: 'hours', label: 'The ticket was given outside the posted hours',
+      ask: 'cancelled, because the restriction was not in effect at the time on the ticket',
+      facts: 'The time on the ticket falls outside the hours and days shown on the posted sign, so the restriction was not in effect when the ticket was issued.',
+      attach: ['A clear photo of the sign showing the hours and days', 'A copy or photo of the ticket showing the time'] },
+    { id: 'paid', label: 'I paid for parking (meter, machine or app)',
+      ask: 'cancelled, because parking was paid for at the time of the ticket',
+      facts: 'I had paid for parking at this location and the payment covered the time shown on the ticket.',
+      attach: ['The receipt, or a screenshot from the Green P or other parking app showing the zone, start and end time', 'A bank or card statement line if you don\'t have the receipt'] },
+    { id: 'broken', label: 'The meter or pay machine was broken',
+      ask: 'cancelled, because I tried to pay and the equipment would not accept payment',
+      facts: 'I tried to pay at the machine for this location but it was not working and would not accept payment. I had no other way to pay on the spot.',
+      attach: ['A photo or short video of the machine showing the error or the out of order screen', 'The time you tried, and any report you made to the City or Green P'] },
+    { id: 'permit', label: 'I had a valid parking permit displayed',
+      ask: 'cancelled, because a valid permit for this area was displayed',
+      facts: 'At the time of the ticket I held a valid parking permit for this area and it was displayed in my vehicle as required.',
+      attach: ['A copy of the permit showing the area and the valid dates', 'A photo of the permit on the dashboard, if you have one'] },
+    { id: 'accessible', label: 'My accessible parking permit was displayed',
+      ask: 'cancelled, because a valid Accessible Parking Permit was displayed',
+      facts: 'A valid Accessible Parking Permit was displayed in my vehicle at the time of the ticket, and it was being used by or for the permit holder.',
+      attach: ['A copy of the Accessible Parking Permit (front, showing the number and expiry)', 'A photo of the permit on the dash if you took one'] },
+    { id: 'details', label: 'The ticket has wrong details (plate, make, place)',
+      ask: 'cancelled, because the ticket does not correctly describe my vehicle or what happened',
+      facts: 'The ticket contains a factual error. The details recorded do not match my vehicle or the circumstances.',
+      attach: ['A copy of your vehicle registration (the permit) showing the correct plate, make and colour', 'A photo of the ticket with the wrong detail marked'] },
+    { id: 'sold', label: 'I had sold the car before the ticket date',
+      ask: 'cancelled, because I was no longer the owner of the vehicle on that date',
+      facts: 'I sold the vehicle and the ownership was transferred before the date on this ticket.',
+      attach: ['The bill of sale', 'The ownership transfer paperwork from ServiceOntario'] },
+    { id: 'loading', label: 'I was actively loading or unloading',
+      ask: 'cancelled, because I was actively loading or unloading at the time',
+      facts: 'At the time of the ticket I was actively loading or unloading at this location. I was with the vehicle or within sight of it and the stop was only as long as the loading took.',
+      attach: ['A delivery receipt, invoice or log with the time', 'A short statement from the person or business you were delivering to'] },
+    { id: 'emergency', label: 'There was a medical or other emergency',
+      ask: 'cancelled, because I stopped there because of a genuine emergency',
+      facts: 'I stopped at this location because of a genuine emergency. There was no reasonable legal place to stop at the time.',
+      attach: ['A hospital, clinic or 911 record showing the date and time', 'Anything else that shows what happened, like a statement from someone who was there'] },
+    { id: 'hardship', label: 'The ticket is fair, but I can\'t afford it',
+      ask: 'reduced, or that I be given more time to pay, because paying it now would cause me undue financial hardship',
+      facts: 'I am not disputing that the ticket was issued, but paying the full amount now would cause me real financial hardship.',
+      attach: ['Your most recent Canada Revenue Agency Notice of Assessment, or other proof of income', 'Anything that shows your situation, like proof of income support or large unavoidable expenses'] }
+  ],
+  redlight: [
+    { id: 'notmine', label: 'The photos show a different car or a misread plate',
+      ask: 'cancelled, because the vehicle in the photos is not my vehicle',
+      facts: 'The vehicle in the penalty order photos is not my vehicle. The plate appears to have been misread or the vehicle does not match mine.',
+      attach: ['Your vehicle registration showing the make, model and colour', 'Photos of your car, including the plate', 'The penalty order photos with the differences marked'] },
+    { id: 'already', label: 'I was already in the intersection before it turned red',
+      ask: 'cancelled, because the contravention did not occur',
+      facts: 'The penalty order photos show my vehicle was already in the intersection before the signal turned red. I did not enter the intersection on a red light.',
+      attach: ['The penalty order photos, with the position of the car and the signal marked', 'Dashcam video if you have it'] },
+    { id: 'yield', label: 'I moved to let an emergency vehicle through',
+      ask: 'cancelled, because I only moved to make way for an emergency vehicle',
+      facts: 'I moved through the intersection only to clear the way for an emergency vehicle with its lights and siren on, as drivers are required to do.',
+      attach: ['Dashcam video if you have it', 'The penalty order photos, especially if the emergency vehicle is visible'] },
+    { id: 'sold', label: 'The car was sold or the plates were stolen',
+      ask: 'cancelled, because I was not the owner of the vehicle or the plates on that date',
+      facts: 'On the date in the penalty order I was not the owner of the vehicle in the photos. The vehicle had been sold, or the plates had been reported stolen, before that date.',
+      attach: ['The bill of sale and ownership transfer, or the police report number for the stolen plates'] },
+    { id: 'hardship', label: 'The ticket is fair, but I can\'t afford it',
+      ask: 'reduced, or that I be given more time or a payment plan, because paying it now would cause me undue financial hardship',
+      facts: 'I am not disputing the contravention, but paying the full amount now would cause me real financial hardship.',
+      attach: ['Your most recent Canada Revenue Agency Notice of Assessment (the City asks for this for hardship requests)', 'Anything else that shows your situation'] }
+  ]
+};
+
+function dlParseISO(iso) {
+  var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(iso || '');
+  if (!m) return null;
+  return Date.UTC(+m[1], +m[2] - 1, +m[3]);
+}
+function dlAddDaysISO(iso, n) {
+  var t = dlParseISO(iso);
+  if (t === null) return '';
+  return new Date(t + n * 86400000).toISOString().slice(0, 10);
+}
+function dlNiceDate(iso) {
+  var t = dlParseISO(iso);
+  if (t === null) return '';
+  var M = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+  var d = new Date(t);
+  return M[d.getUTCMonth()] + ' ' + d.getUTCDate() + ', ' + d.getUTCFullYear();
+}
+
+// Deadline. Parking: date on the notice is day 1, last day to file is day 15,
+// extension up to day 60 (in person after day 30). Red light camera: deemed
+// served 7 days after mailing, then 30 days; extension up to 60 days from
+// deemed service.
+function dlDeadline(kind, dateISO, todayISO) {
+  var t0 = dlParseISO(dateISO), tn = dlParseISO(todayISO);
+  if (t0 === null || tn === null) return null;
+  var r = { kind: kind };
+  if (kind === 'redlight') {
+    r.served = dlAddDaysISO(dateISO, 7);
+    r.last = dlAddDaysISO(r.served, 30);
+    r.extensionLast = dlAddDaysISO(r.served, 60);
+  } else {
+    r.last = dlAddDaysISO(dateISO, 14);
+    r.extensionLast = dlAddDaysISO(dateISO, 59);
+    r.inPersonAfter = dlAddDaysISO(dateISO, 29);
+  }
+  r.daysLeft = Math.round((dlParseISO(r.last) - tn) / 86400000);
+  r.extDaysLeft = Math.round((dlParseISO(r.extensionLast) - tn) / 86400000);
+  r.status = r.daysLeft >= 0 ? 'open' : (r.extDaysLeft >= 0 ? 'extension' : 'closed');
+  if (kind !== 'redlight' && r.status === 'extension') r.inPerson = tn > dlParseISO(r.inPersonAfter);
+  return r;
+}
+
+function dlFindReason(kind, id) {
+  var list = DL_REASONS[kind] || [];
+  for (var i = 0; i < list.length; i++) if (list[i].id === id) return list[i];
+  return list[0] || null;
+}
+
+function dlClean(s) { return String(s == null ? '' : s).replace(/\s+/g, ' ').trim(); }
+
+function dlLetter(d, todayISO) {
+  var kind = d.kind === 'redlight' ? 'redlight' : 'parking';
+  var reason = dlFindReason(kind, d.reason);
+  var isRL = kind === 'redlight';
+  var num = dlClean(d.number), plate = dlClean(d.plate).toUpperCase(), loc = dlClean(d.location);
+  var time = dlClean(d.time), name = dlClean(d.name), contact = dlClean(d.contact);
+  var story = String(d.story || '').trim();
+  var when = d.date ? dlNiceDate(d.date) + (time ? ' at ' + time : '') : '';
+  var L = [];
+  L.push(dlNiceDate(todayISO));
+  L.push('');
+  L.push('City of Toronto');
+  L.push(isRL ? 'Red Light Camera Program - Screening Review' : 'Administrative Penalty System - Screening Review');
+  L.push('');
+  L.push('Re: Request for a screening review');
+  L.push((isRL ? 'Penalty order number: ' : 'Penalty notice number: ') + (num || '[number from the ticket]'));
+  L.push('Licence plate: ' + (plate || '[your plate]'));
+  if (isRL) L.push('Date mailed: ' + (d.date ? dlNiceDate(d.date) : '[date mailed]'));
+  else L.push('Date and time: ' + (when || '[date and time on the ticket]'));
+  L.push('Location: ' + (loc || '[location on the ticket]'));
+  L.push('');
+  L.push('To the Screening Officer,');
+  L.push('');
+  L.push('I am requesting a screening review of the ' + (isRL ? 'penalty order' : 'penalty notice') + ' above, and I am asking that it be ' + reason.ask + '.');
+  L.push('');
+  L.push(reason.facts);
+  if (story) { L.push(''); L.push(story); }
+  L.push('');
+  L.push('I have attached the following to support this request:');
+  for (var i = 0; i < reason.attach.length; i++) L.push('- ' + reason.attach[i].replace(/,? if you (have|took) (one|it)$| if you don't have the receipt$/, ''));
+  L.push('');
+  L.push('I have not paid any part of this penalty. Thank you for taking the time to review it.');
+  L.push('');
+  L.push('Sincerely,');
+  L.push(name || '[your full name]');
+  if (contact) L.push(contact);
+  return L.join('\n');
+}
+
+if (typeof module !== 'undefined') module.exports = { DL_REASONS: DL_REASONS, dlDeadline: dlDeadline, dlLetter: dlLetter, dlAddDaysISO: dlAddDaysISO, dlNiceDate: dlNiceDate, dlFindReason: dlFindReason };
+</script>
+<script>
+(function () {
+  var form = document.getElementById('dl-form');
+  var reasonEl = document.getElementById('dl-reason');
+  var hintEl = document.getElementById('dl-reason-hint');
+  var errEl = document.getElementById('dl-err');
+  var out = document.getElementById('dl-out');
+  var letterEl = document.getElementById('dl-letter');
+  var okEl = document.getElementById('dl-ok');
+
+  function todayISO() {
+    var d = new Date();
+    return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+  }
+  var today = todayISO();
+  var dateEl = document.getElementById('dl-date');
+  dateEl.max = today;
+
+  function kind() { return form.querySelector('input[name=kind]:checked').value; }
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function track(ev, detail) { try { if (window.dvGa) window.dvGa(ev, detail); } catch (e) {} }
+
+  function fillReasons() {
+    var k = kind(), list = DL_REASONS[k], prev = reasonEl.value;
+    reasonEl.innerHTML = list.map(function (r) { return '<option value="' + r.id + '">' + esc(r.label) + '</option>'; }).join('');
+    if (prev && list.some(function (r) { return r.id === prev; })) reasonEl.value = prev;
+    var isRL = k === 'redlight';
+    document.getElementById('dl-number-label').textContent = isRL ? 'Penalty order number' : 'Penalty notice number';
+    document.getElementById('dl-date-label').textContent = isRL ? 'Date the penalty order was mailed' : 'Date on the ticket';
+    document.getElementById('dl-date-hint').textContent = isRL ? 'Printed on the penalty order. Your 30 days start 7 days after this date.' : 'Your 15 days start from this date.';
+    hintEl.textContent = isRL ? 'Toronto lists two grounds for camera penalties: the contravention did not occur, or paying would cause undue hardship.' : 'Pick the closest one. You can add details in your own words below.';
+  }
+
+  function render() {
+    errEl.textContent = '';
+    var k = kind();
+    var data = {
+      kind: k, reason: reasonEl.value,
+      number: document.getElementById('dl-number').value,
+      plate: document.getElementById('dl-plate').value,
+      date: dateEl.value,
+      time: document.getElementById('dl-time').value,
+      location: document.getElementById('dl-location').value,
+      story: document.getElementById('dl-story').value,
+      name: document.getElementById('dl-name').value,
+      contact: document.getElementById('dl-contact').value
+    };
+    if (data.date && data.date > today) { errEl.textContent = 'That date is in the future. Check the date on the ticket.'; return false; }
+
+    letterEl.value = dlLetter(data, today);
+
+    var box = document.getElementById('dl-deadline');
+    var big = document.getElementById('dl-deadline-big');
+    var txt = document.getElementById('dl-deadline-txt');
+    box.classList.remove('late');
+    var r = data.date ? dlDeadline(k, data.date, today) : null;
+    if (!r) {
+      big.textContent = k === 'redlight' ? '30 days' : '15 days';
+      txt.innerHTML = k === 'redlight' ? 'From the deemed service date, which is 7 days after the penalty order was mailed. Add the date above to see your exact day.' : 'From the date on the ticket. Add the date above to see your exact day.';
+    } else if (r.status === 'open') {
+      big.textContent = dlNiceDate(r.last);
+      txt.innerHTML = (r.daysLeft === 0 ? '<strong>Today is the last day</strong> to request a screening review.' : '<strong>' + r.daysLeft + ' day' + (r.daysLeft === 1 ? '' : 's') + ' left</strong> to request a screening review.') + (k === 'redlight' ? ' Counted from the deemed service date, ' + esc(dlNiceDate(r.served)) + '.' : ' File it even if your evidence isn\'t perfect yet.');
+    } else if (r.status === 'extension') {
+      box.classList.add('late');
+      big.textContent = 'Extension needed';
+      txt.innerHTML = 'The normal window closed on ' + esc(dlNiceDate(r.last)) + '. You can still ask for an extension of time until <strong>' + esc(dlNiceDate(r.extensionLast)) + '</strong>, and you have to explain why you\'re late' + (k === 'redlight' ? '. Send the extension request together with the screening request.' : (r.inPerson ? '. After day 30 the request has to be made in person.' : '. After day 30 it has to be made in person.'));
+    } else {
+      box.classList.add('late');
+      big.textContent = 'Window closed';
+      txt.innerHTML = 'The 60-day limit for an extension passed on ' + esc(dlNiceDate(r.extensionLast)) + '. Check your notice and the City\'s page in case your dates are different.';
+    }
+
+    var reason = dlFindReason(k, data.reason);
+    document.getElementById('dl-attach').innerHTML = reason.attach.map(function (a) { return '<li>' + esc(a) + '</li>'; }).join('');
+    document.getElementById('dl-where').innerHTML = k === 'redlight'
+      ? 'File online through the City of Toronto Administrative Penalty Lookup. You get one screening request per penalty order, so upload everything at once.'
+      : 'File online on the City of Toronto <a href="https://www.toronto.ca/services-payments/tickets-fines-penalties/parking-violations/dispute-your-parking-violation/" rel="noopener">dispute your parking violation</a> page. Paste the letter into the explanation box.';
+    out.hidden = false;
+    return true;
+  }
+
+  form.addEventListener('change', function (e) { if (e.target.name === 'kind') fillReasons(); if (!out.hidden) render(); });
+  form.addEventListener('input', function () { if (!out.hidden) render(); });
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (render()) {
+      track('dispute_letter_built', kind() + ' ' + reasonEl.value);
+      document.getElementById('dl-deadline').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  });
+
+  document.getElementById('dl-copy').addEventListener('click', function () {
+    var t = letterEl.value;
+    function done() { okEl.textContent = 'Copied'; setTimeout(function () { okEl.textContent = ''; }, 2500); }
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(done, function () { letterEl.select(); document.execCommand('copy'); done(); });
+    else { letterEl.select(); document.execCommand('copy'); done(); }
+    track('dispute_letter_copy', kind());
+  });
+  document.getElementById('dl-download').addEventListener('click', function () {
+    var blob = new Blob([letterEl.value], { type: 'text/plain' });
+    var a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = 'dispute-letter.txt';
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(function () { URL.revokeObjectURL(a.href); }, 1000);
+    track('dispute_letter_download', kind());
+  });
+  document.getElementById('dl-print').addEventListener('click', function () {
+    letterEl.style.height = letterEl.scrollHeight + 'px';
+    window.print();
+  });
+  document.querySelectorAll('[data-app-cta]').forEach(function (a) {
+    a.addEventListener('click', function () { track('app_store_click', a.getAttribute('data-app-cta')); });
+  });
+
+  fillReasons();
+})();
+</script>
+
+</body>
+</html>
