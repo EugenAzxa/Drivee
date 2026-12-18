@@ -90,3 +90,4 @@ Check in GSC around 8 Jan 2027: CTR for the two pages (was 0.4% / 0.3%), impress
 | `parking-ticket-dispute-letter/index.html`: each built letter also sends `dispute_generated` with meta `web:<kind>:<reason>` (also pings Telegram like the in-app builder) | `git checkout 1c704e0 -- parking-ticket-dispute-letter/index.html` |
 | `api/stats.js`: new `appStore` and `letters` blocks (today / 7d / 30d / all, by source, web vs app); app-store clicks no longer pollute "top tabs" | `git checkout 1c704e0 -- api/stats.js` |
 | `analytics.html`: two tile rows + two bar lists for those counters | `git checkout 1c704e0 -- analytics.html` |
+| `api/stats.js` paging fix: Supabase returns max 1000 rows per request, so the dashboard only ever saw the last ~2 weeks ("all-time" = 1000). Now reads in pages of 1000 (6,643 rows since 11 May 2026). Note: one test App Store click tagged `qa-test` was sent on 18 Dec to verify the counter | `git checkout 5132de3 -- api/stats.js` |

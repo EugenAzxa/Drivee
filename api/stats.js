@@ -70,30 +70,37 @@ module.exports = async function handler(req, res) {
     || process.env.SUPABASE_KEY
     || 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im9mbnNzc3lpaWVqb2hjbmJlanhxIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzU1MDE4OTcsImV4cCI6MjA5MTA3Nzg5N30._C3k82OSOklVtKaWT4zl1rWGJyaokiRQC9H6y5VhS58';
 
-  // Pull recent rows. Use Range header to override Supabase's default 1000-row cap.
-  var url = supabaseUrl + '/rest/v1/analytics?select=*&order=created_at.desc';
+  // Pull recent rows. Supabase caps every response at 1000 rows (the Range
+  // header alone doesn't lift it), so read in pages of 1000 until a short
+  // page or FETCH_LIMIT.
+  var PAGE = 1000;
   var rows = [];
   try {
-    var resp = await httpsGet(url, {
-      'apikey': supabaseKey,
-      'Authorization': 'Bearer ' + supabaseKey,
-      'Range': '0-' + (FETCH_LIMIT - 1),
-      'Accept': 'application/json'
-    });
-    if (resp.status < 200 || resp.status >= 300) {
-      return res.status(500).json({
-        error: 'Supabase request failed',
-        status: resp.status,
-        body: resp.body.slice(0, 400)
+    for (var offset = 0; offset < FETCH_LIMIT; offset += PAGE) {
+      var url = supabaseUrl + '/rest/v1/analytics?select=*&order=created_at.desc&limit=' + PAGE + '&offset=' + offset;
+      var resp = await httpsGet(url, {
+        'apikey': supabaseKey,
+        'Authorization': 'Bearer ' + supabaseKey,
+        'Accept': 'application/json'
       });
-    }
-    try {
-      rows = JSON.parse(resp.body);
-    } catch (e) {
-      return res.status(500).json({ error: 'Supabase response not JSON', body: resp.body.slice(0, 400) });
-    }
-    if (!Array.isArray(rows)) {
-      return res.status(500).json({ error: 'Supabase response was not an array', body: JSON.stringify(rows).slice(0, 400) });
+      if (resp.status < 200 || resp.status >= 300) {
+        return res.status(500).json({
+          error: 'Supabase request failed',
+          status: resp.status,
+          body: resp.body.slice(0, 400)
+        });
+      }
+      var page;
+      try {
+        page = JSON.parse(resp.body);
+      } catch (e) {
+        return res.status(500).json({ error: 'Supabase response not JSON', body: resp.body.slice(0, 400) });
+      }
+      if (!Array.isArray(page)) {
+        return res.status(500).json({ error: 'Supabase response was not an array', body: JSON.stringify(page).slice(0, 400) });
+      }
+      rows = rows.concat(page);
+      if (page.length < PAGE) break;
     }
   } catch (e) {
     return res.status(500).json({ error: 'Network error', detail: String(e && e.message || e).slice(0, 400) });
