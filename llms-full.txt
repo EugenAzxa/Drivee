@@ -3291,6 +3291,129 @@ Rates and lot pricing in this article are based on publicly posted Toronto Parki
 
 ---
 
+URL: https://www.drivee.ca/blog/407-etr-unpaid-bill-plate-denial.html
+Category: Penalties
+
+# 407 ETR unpaid bill: how plate denial works, and how to dispute it
+
+**Plate denial is slow, then sudden**
+
+407 ETR can’t refer you to the Registrar of Motor Vehicles until at least **90 days** after a Notice of Failure to Pay. But once you’re in plate denial, you can’t renew your plate or get a new one until every referred toll, fee and dollar of interest is paid.
+
+You took the 407 a few times without a transponder, the bills went to an old address, and now there’s a letter about plate denial. Here’s how 407 ETR billing actually works, when an unpaid bill reaches the Registrar, how to dispute it, and how to get your plate renewed again.
+
+## How 407 ETR bills you without a transponder
+
+There are no toll booths on the 407. Without a transponder, cameras record your plate and the bill goes to the registered owner, usually within 45 days of the trip.
+
+On top of the per-kilometre toll, a no-transponder trip picks up extra charges. Under 407 ETR’s 2026 rate chart for light vehicles:
+
+- **Trip toll charge:** $1 per trip (everyone pays this, transponder or not),
+- **Camera charge:** $5.30 per trip without a transponder,
+- **Account fee:** $5 a month, in months when a no-transponder account has trips.
+
+If the system misses your entry or exit, you can get a flat toll instead of a distance-based one. Rates change every January 1, so check the current chart on 407etr.com.
+
+One thing that confuses people: the provincially owned stretch of Highway 407 East, from Brock Road to Highway 35/115, has been toll-free since June 1, 2025. Everything in this guide is about the privately run 407 ETR west of Brock Road.
+
+## What happens when a bill goes unpaid
+
+407 ETR’s billing terms say payment is due when you receive the bill. If it isn’t paid within 37 days of the bill date, interest starts working against you at an effective annual rate of **26.82%**, calculated daily and compounded monthly. Honestly, that rate is how a small bill quietly turns into a big one.
+
+From there the process follows the Highway 407 Act, and 407 ETR lays it out like this:
+
+1. **Notice of Failure to Pay.** Once a bill is outstanding for 35 days, 407 ETR can send this notice to the address on file with the Ministry of Transportation.
+2. **30 days to respond.** You can pay, send a notice of dispute, or both.
+3. **Referral to the Registrar.** At least 90 days must pass between the Notice of Failure to Pay and the referral. When it happens, you get a Notice of Licence Plate Denial, the first one by bonded courier.
+4. **Enforcement fee.** A $25 enforcement fee is added when your account goes to the Registrar.
+
+407 ETR also uses third-party collection agencies, so you may hear from those too.
+
+**The address trap**
+
+The notices go to the address the MTO has for you. If you moved and didn’t update it (Ontario gives you 6 days), the whole timeline can run without you seeing a single letter.
+
+## What plate denial actually blocks
+
+Plate denial means the Registrar won’t renew your licence plate or issue you a new one until all the tolls, fees and interest referred by 407 ETR are paid in full. It doesn’t suspend your driver’s licence. But it hits hard anyway.
+
+- Ontario now renews most passenger plates automatically, but only if you have valid insurance and no outstanding fines or tolls. With a 407 balance in denial, your plate simply won’t renew.
+- You can’t get new plates, which makes registering a newly bought car in your name a problem. If you’re shopping, sort this out before you follow our used car buying checklist to the ServiceOntario counter.
+- Once the plate expires, driving with no currently validated permit carries a $125 set fine under the Highway Traffic Act.
+
+It’s the same lever the City of Toronto uses for unpaid parking tickets, and unpaid red light camera penalties block a renewal too. If one of those is sitting in a drawer, run it through the ticket scanner before it joins the pile.
+
+## How to dispute a 407 bill
+
+There are two tracks, and it matters which one you’re on.
+
+**Before a Notice of Failure to Pay.** Call 407 ETR customer service (1-888-407-0407) with your account number, plate and postal code. If they can’t fix it, ask for a Customer Advocate from the Office of the President. If that fails too, you can write to the 407 ETR Ombudsman. For a camera charge on your latest statement, you can also request an adjustment in My Account, as long as you have as many transponders as plates and don’t share a transponder between cars.
+
+**After a Notice of Failure to Pay.** Now the timelines in the notice are the ones that count, no matter what else you’ve tried. The rules:
+
+- you have 30 days to send a notice of dispute, and it has to name one or more grounds allowed under the Highway 407 Act (the notice lists them),
+- 407 ETR then has 30 days to respond. If it doesn’t, the disputed amount can’t be sent to plate denial,
+- if 407 ETR rejects your dispute, you can appeal to an independent arbitrator appointed by the Ontario government. The dispute appeal fee is $100,
+- while a dispute or arbitration is pending, 407 ETR won’t use a collection agency or go to court on that amount,
+- if the arbitrator sides with you, the disputed amount comes back with interest, even money you already paid.
+
+The catch: plate denial keeps moving while the arbitrator looks at it. So if your plate expires soon, think about paying under protest and fighting for the refund.
+
+We see the same stories a lot: the car was already sold, the camera read the wrong plate, it was a rental, or the bill was paid. Keep the paperwork that proves yours. And tell 407 ETR within 6 days when your plate changes or expires, because its billing terms leave you on the hook otherwise.
+
+## Getting out of plate denial
+
+The simple way is to pay everything that was referred: tolls, fees and interest. You can pay 407 ETR directly, and ontario.ca says outstanding tolls can also be paid at a ServiceOntario centre when you renew. Then renew the plate yourself, online or in person, because the automatic renewal won’t pick it up again on its own.
+
+If the balance is big, 407 ETR has two programs:
+
+- **Financial Hardship Program:** for personal customers in plate denial who owe more than $5,000. You pay 30% up front, then the rest in equal monthly payments (12 months for balances up to $9,999.99, 18 months above $10,000). Plate denial is lifted and interest stops while you’re enrolled.
+- **Exceptional Hardship Plan:** for balances over $1,000 where you can prove plate denial puts your health and safety, or someone in your care, at risk. New trips have to be paid in full to stay in it, and a decision can take up to 30 days.
+
+## Out-of-province plates and rentals
+
+Plate denial runs through Ontario’s Registrar of Motor Vehicles, so it works on Ontario plates. Driving the 407 on plates from another province or a U.S. state doesn’t make the trip free though. The registered owner is still the one billed, and 407 ETR still has its collection agencies. If you have an old balance and you’re moving to Ontario, call 407 ETR before you register a car here.
+
+For rentals, 407 ETR bills the rental company, and the rental company decides how to bill you, including any admin fees. Read the toll section of your rental agreement before you get on.
+
+## Common questions
+
+### How long before an unpaid 407 bill goes to plate denial?
+
+If a bill is outstanding for 35 days, 407 ETR can send a Notice of Failure to Pay. You then have 30 days to pay, dispute, or both. At least 90 days must pass between that notice and the referral to the Registrar of Motor Vehicles, so plate denial can’t happen the week after you miss a bill.
+
+### Can I renew my plate if I’m in 407 plate denial?
+
+No. You can’t renew your plate or get a new one until all the tolls, fees and interest referred to the Registrar are paid in full. Ontario’s automatic plate renewal also skips anyone with outstanding tolls, so you will have to renew manually once it’s cleared.
+
+### Does disputing a 407 bill stop plate denial?
+
+Partly. If you send a notice of dispute, 407 ETR has 30 days to respond, and if it doesn’t respond the disputed amount can’t be sent to plate denial. But if your dispute is rejected and you appeal to the arbitrator, the plate denial process keeps going during the appeal.
+
+### What if I can’t afford to pay the whole 407 balance?
+
+407 ETR has a Financial Hardship Program for personal customers in plate denial who owe more than $5,000. You pay 30% up front and the rest over 12 or 18 monthly payments, and plate denial is lifted while you’re enrolled. There is also an Exceptional Hardship Plan for balances over $1,000 where plate denial puts someone’s health and safety at risk.
+
+## Sources
+
+- Licence plate denial - 407etr.com
+- Billing and payment terms - 407etr.com
+- 2026 rates and fees for light vehicles - 407etr.com
+- Frequently asked questions - 407etr.com
+- Dispute resolution - 407etr.com
+- Collections Code of Conduct - 407etr.com
+- Financial Hardship Program - 407etr.com
+- Exceptional Hardship Plan - 407etr.com
+- Licence plate renewals - ontario.ca
+- Paying defaulted fines and vehicle fines, penalties or tolls - ontario.ca
+- Taking tolls off Highway 407 East - news.ontario.ca
+- Set fines, Highway Traffic Act (Schedule 43) - Ontario Court of Justice
+
+Last checked: December 2026.
+
+
+---
+
 URL: https://www.drivee.ca/blog/toronto-parking-ticket-late-fees.html
 Category: Penalties
 

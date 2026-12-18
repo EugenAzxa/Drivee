@@ -59,7 +59,7 @@
 
   <url>
     <loc>https://www.drivee.ca/blog/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1184,6 +1184,14 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://www.drivee.ca/assets/img/blog/green-p-parking-rates-2026.webp</image:loc></image:image>
+  </url>
+
+  <url>
+    <loc>https://www.drivee.ca/blog/407-etr-unpaid-bill-plate-denial.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://www.drivee.ca/assets/img/blog/407-etr-unpaid-bill-plate-denial.webp</image:loc></image:image>
   </url>
 
   <url>
