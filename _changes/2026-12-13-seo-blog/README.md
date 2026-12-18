@@ -81,3 +81,12 @@ Why: dispute and red-light pages had ~20K impressions each in 28 days at 0.3-0.4
 | Links: home footer, calculators index card, `tools/build-seo.py` extra_pages (sitemap 170 URLs) | revert those lines, rerun `python3 tools/build-seo.py` |
 
 Check in GSC around 8 Jan 2027: CTR for the two pages (was 0.4% / 0.3%), impressions for the generator page.
+
+## 18 Dec 2026: counters for App Store clicks and dispute letters
+
+| Change | Undo |
+|---|---|
+| `assets/js/dv-analytics.js`: one click listener for every App Store / Google Play link on all 192 pages that load it. Sends GA4 `app_store_click` and the site counter `/api/track` event `tab_click` with meta `app-store:<ios/android>:<source>` (track.js is protected, so an allowed event name is reused) | `git checkout 1c704e0 -- assets/js/dv-analytics.js` |
+| `parking-ticket-dispute-letter/index.html`: each built letter also sends `dispute_generated` with meta `web:<kind>:<reason>` (also pings Telegram like the in-app builder) | `git checkout 1c704e0 -- parking-ticket-dispute-letter/index.html` |
+| `api/stats.js`: new `appStore` and `letters` blocks (today / 7d / 30d / all, by source, web vs app); app-store clicks no longer pollute "top tabs" | `git checkout 1c704e0 -- api/stats.js` |
+| `analytics.html`: two tile rows + two bar lists for those counters | `git checkout 1c704e0 -- analytics.html` |

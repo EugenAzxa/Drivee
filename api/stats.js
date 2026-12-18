@@ -158,6 +158,15 @@ module.exports = async function handler(req, res) {
   };
   var recent  = [];
 
+  // App Store / Google Play clicks (tab_click tagged "app-store:<store>:<source>"
+  // by assets/js/dv-analytics.js) and dispute letters (dispute_generated: meta
+  // "web:<kind>:<reason>" from /parking-ticket-dispute-letter/, anything else
+  // comes from the in-app builder).
+  var appStore = { total: 0, today: 0, last7d: 0, last30d: 0, ios: 0, android: 0 };
+  var appStoreBySrc = {};
+  var letters = { total: 0, today: 0, last7d: 0, last30d: 0, web: 0, app: 0 };
+  var lettersByReason = {};
+
   // Unique-user buckets (uid → first seen ts)
   var uidsToday = {}, uids7d = {}, uids30d = {}, uids60d = {}, uidsAll = {};
   var uidFirstApp = {};      // uid → ts of FIRST app_open ever — counts "tried the app"
@@ -234,7 +243,29 @@ module.exports = async function handler(req, res) {
       }
     }
 
-    if (row.event === 'tab_click' && row.m) {
+    var isAppStore = row.event === 'tab_click' && /^app-store:/.test(row.m || '');
+    if (isAppStore) {
+      var ap = String(row.m).split(':');
+      appStore.total++;
+      if (ts >= todayCutoff) appStore.today++;
+      if (ts >= weekCutoff)  appStore.last7d++;
+      if (ts >= monthCutoff) appStore.last30d++;
+      if (ap[1] === 'android') appStore.android++; else appStore.ios++;
+      var apSrc = ap.slice(2).join(':') || 'unknown';
+      appStoreBySrc[apSrc] = (appStoreBySrc[apSrc] || 0) + 1;
+    }
+    if (row.event === 'dispute_generated') {
+      var isWeb = /^web:/.test(row.m || '');
+      letters.total++;
+      if (ts >= todayCutoff) letters.today++;
+      if (ts >= weekCutoff)  letters.last7d++;
+      if (ts >= monthCutoff) letters.last30d++;
+      if (isWeb) letters.web++; else letters.app++;
+      var lr = isWeb ? String(row.m).slice(4).replace(':', ' · ') : ('app · ' + (row.m || 'unknown'));
+      lettersByReason[lr] = (lettersByReason[lr] || 0) + 1;
+    }
+
+    if (row.event === 'tab_click' && row.m && !isAppStore) {
       var tabName = String(row.m).replace(/^tab-/, '') || 'unknown';
       byTab[tabName] = (byTab[tabName] || 0) + 1;
     }
@@ -415,6 +446,8 @@ module.exports = async function handler(req, res) {
     dailyTrend: dailyTrend,
     funnel: funnel,
     vinFunnel: vinFunnel,
+    appStore: Object.assign({ bySource: topN(appStoreBySrc, 12) }, appStore),
+    letters: Object.assign({ byReason: topN(lettersByReason, 12) }, letters),
     recent: recent
   });
 };
