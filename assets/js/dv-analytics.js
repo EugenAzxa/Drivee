@@ -167,4 +167,30 @@
       }, { eventID: o.sessionId });
     }
   };
+
+  // App Store / Google Play clicks, on every page that loads this file.
+  // GA4 gets "app_store_click"; the site's own counter (/api/track ->
+  // analytics.html) gets an allowed event name, tab_click, tagged
+  // "app-store:<store>:<source>" so api/stats.js can count it separately.
+  function internalTrack(event, m) {
+    try {
+      var sid = load('dv_sid');
+      if (!sid) { sid = Math.random().toString(36).slice(2) + Date.now().toString(36); store('dv_sid', sid); }
+      var payload = JSON.stringify({ event: event, meta: String(m || '').slice(0, 190), sid: sid, uid: '', auth: false });
+      if (navigator.sendBeacon) navigator.sendBeacon('/api/track', new Blob([payload], { type: 'application/json' }));
+      else fetch('/api/track', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: payload, keepalive: true }).catch(function () {});
+    } catch (e) {}
+  }
+  window.dvInternalTrack = internalTrack;
+
+  document.addEventListener('click', function (e) {
+    var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+    if (!a) return;
+    var href = a.href || '';
+    var storeName = /apps\.apple\.com\/.*drivee/i.test(href) ? 'ios' : (/play\.google\.com\/store\/apps\/details\?id=ca\.drivee/i.test(href) ? 'android' : '');
+    if (!storeName) return;
+    var src = a.getAttribute('data-app-cta') || location.pathname;
+    window.dvGa('app_store_click', storeName + ' ' + src);
+    internalTrack('tab_click', 'app-store:' + storeName + ':' + src);
+  }, true);
 })();

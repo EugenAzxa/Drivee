@@ -547,6 +547,68 @@
     </div>
   </div>
 
+  <!-- App Store clicks + dispute letters -->
+  <div class="tiles" style="margin-bottom: 14px">
+    <div class="tile">
+      <div class="tile-label">App Store clicks · today</div>
+      <div class="tile-value" id="tile-appstore-today">—</div>
+      <div class="tile-sub" id="tile-appstore-today-sub">last 24h</div>
+    </div>
+    <div class="tile">
+      <div class="tile-label">App Store clicks · 7 days</div>
+      <div class="tile-value" id="tile-appstore-7d">—</div>
+      <div class="tile-sub" id="tile-appstore-7d-sub">rolling week</div>
+    </div>
+    <div class="tile">
+      <div class="tile-label">App Store clicks · 30 days</div>
+      <div class="tile-value" id="tile-appstore-30d">—</div>
+      <div class="tile-sub" id="tile-appstore-30d-sub">rolling month</div>
+    </div>
+    <div class="tile">
+      <div class="tile-label">App Store clicks · all-time</div>
+      <div class="tile-value" id="tile-appstore-all">—</div>
+      <div class="tile-sub" id="tile-appstore-all-sub">since tracking started</div>
+    </div>
+  </div>
+  <div class="tiles" style="margin-bottom: 14px">
+    <div class="tile">
+      <div class="tile-label">Dispute letters · today</div>
+      <div class="tile-value" id="tile-letters-today">—</div>
+      <div class="tile-sub" id="tile-letters-today-sub">last 24h</div>
+    </div>
+    <div class="tile">
+      <div class="tile-label">Dispute letters · 7 days</div>
+      <div class="tile-value" id="tile-letters-7d">—</div>
+      <div class="tile-sub" id="tile-letters-7d-sub">rolling week</div>
+    </div>
+    <div class="tile">
+      <div class="tile-label">Dispute letters · 30 days</div>
+      <div class="tile-value" id="tile-letters-30d">—</div>
+      <div class="tile-sub" id="tile-letters-30d-sub">rolling month</div>
+    </div>
+    <div class="tile">
+      <div class="tile-label">Dispute letters · all-time</div>
+      <div class="tile-value" id="tile-letters-all">—</div>
+      <div class="tile-sub" id="tile-letters-all-sub"></div>
+    </div>
+  </div>
+  <div class="grid" style="margin-bottom: 22px">
+    <div class="card">
+      <div class="card-title">
+        <span>App Store clicks by page</span>
+        <span class="hint">where people tapped the badge</span>
+      </div>
+      <div class="bar-list" id="appstore-sources"></div>
+    </div>
+    <div class="card">
+      <div class="card-title">
+        <span>Dispute letters by reason</span>
+        <span class="hint">web generator vs in-app builder</span>
+      </div>
+      <div class="bar-list" id="letters-reasons"></div>
+    </div>
+  </div>
+
   <!-- Email signups (people who gave us their email) -->
   <div class="tiles tiles-5" style="margin-bottom: 14px">
     <div class="tile">
@@ -1019,6 +1081,27 @@
     document.getElementById('tile-30d').textContent   = fmt(d.totals.last30d);
     document.getElementById('tile-60d').textContent   = fmt(d.totals.last60d);
     document.getElementById('tile-all').textContent   = fmt(d.totals.allTime);
+
+    // App Store clicks + dispute letters
+    var as = d.appStore || { today:0, last7d:0, last30d:0, total:0, ios:0, android:0, bySource:[] };
+    var lt = d.letters  || { today:0, last7d:0, last30d:0, total:0, web:0, app:0, byReason:[] };
+    document.getElementById('tile-appstore-today').textContent = fmt(as.today);
+    document.getElementById('tile-appstore-7d').textContent    = fmt(as.last7d);
+    document.getElementById('tile-appstore-30d').textContent   = fmt(as.last30d);
+    document.getElementById('tile-appstore-all').textContent   = fmt(as.total);
+    document.getElementById('tile-appstore-all-sub').textContent = as.ios + ' App Store · ' + as.android + ' Google Play';
+    document.getElementById('tile-letters-today').textContent = fmt(lt.today);
+    document.getElementById('tile-letters-7d').textContent    = fmt(lt.last7d);
+    document.getElementById('tile-letters-30d').textContent   = fmt(lt.last30d);
+    document.getElementById('tile-letters-all').textContent   = fmt(lt.total);
+    document.getElementById('tile-letters-all-sub').textContent = lt.web + ' on the website · ' + lt.app + ' in the app';
+    [['appstore-sources', as.bySource || [], 'No App Store clicks yet.'], ['letters-reasons', lt.byReason || [], 'No letters yet.']].forEach(function (b) {
+      var el = document.getElementById(b[0]);
+      if (!el) return;
+      if (!b[1].length) { el.innerHTML = '<div class="empty">' + b[2] + '</div>'; return; }
+      var mx = Math.max.apply(null, b[1].map(function (x) { return x.count; })) || 1;
+      el.innerHTML = b[1].map(function (x) { return rowHTML(x.key, (x.count / mx) * 100, x.count); }).join('');
+    });
 
     // Email signups
     var sg = d.signups || { totalEmails:0, today:0, last7d:0, last30d:0, last60d:0, recent:[] };

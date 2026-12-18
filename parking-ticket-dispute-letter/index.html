@@ -610,6 +610,7 @@ if (typeof module !== 'undefined') module.exports = { DL_REASONS: DL_REASONS, dl
     e.preventDefault();
     if (render()) {
       track('dispute_letter_built', kind() + ' ' + reasonEl.value);
+      try { if (window.dvInternalTrack) window.dvInternalTrack('dispute_generated', 'web:' + kind() + ':' + reasonEl.value); } catch (e) {}
       document.getElementById('dl-deadline').scrollIntoView({ behavior: 'smooth', block: 'start' });
     }
   });
@@ -633,9 +634,6 @@ if (typeof module !== 'undefined') module.exports = { DL_REASONS: DL_REASONS, dl
   document.getElementById('dl-print').addEventListener('click', function () {
     letterEl.style.height = letterEl.scrollHeight + 'px';
     window.print();
-  });
-  document.querySelectorAll('[data-app-cta]').forEach(function (a) {
-    a.addEventListener('click', function () { track('app_store_click', a.getAttribute('data-app-cta')); });
   });
 
   fillReasons();
