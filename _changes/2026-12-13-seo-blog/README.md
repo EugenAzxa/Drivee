@@ -66,3 +66,18 @@ Bing (3 months): 118 clicks, 6.5K impressions, sitemap fine (33 URLs, crawled 12
 | 2026-12-13 | Branch, brief, 14 images generated (14 credits), publish script + workflow, price fixes, index thumbnails |
 | 2026-12-13 | 12 more articles (26 queued), old-page facts fixed, hotspots data page, calculators, recalls section, 12 more images (26 credits total) |
 | 2026-12-13 | Descriptions reverted, report wording, Product schema, Mike byline, IndexNow, GSC sitemap resubmitted |
+| 2026-12-18 | CTR pass + dispute letter generator (see below) |
+
+## 18 Dec 2026: titles, dispute letter generator, App Store blocks
+
+Why: dispute and red-light pages had ~20K impressions each in 28 days at 0.3-0.4% CTR (position ~7). The iOS app wasn't linked from the articles people actually read.
+
+| Change | Undo |
+|---|---|
+| `blog/how-to-dispute-parking-ticket-toronto.html`: title "How to Dispute a Parking Ticket in Toronto (+ Free Letter)", new meta/og description, "Drivee writes this letter" box now links to the generator, App Store block before Related | `git checkout 284227f -- blog/how-to-dispute-parking-ticket-toronto.html` |
+| `blog/red-light-camera-ticket-toronto.html`: title "Red Light Camera Ticket Toronto: $328.25, No Points, Dispute", new meta/og, one paragraph linking the generator, App Store block | `git checkout 284227f -- blog/red-light-camera-ticket-toronto.html` |
+| `blog/toronto-parking-ticket-late-fees.html`: App Store block + generator link before Related | `git checkout 284227f -- blog/toronto-parking-ticket-late-fees.html` |
+| New `parking-ticket-dispute-letter/index.html`: free, client-side letter generator (12 parking reasons, 5 red light reasons), deadline, evidence list, copy/download/print. No API, nothing sent to a server. GA events `dispute_letter_built/copy/download`, `app_store_click` | `git rm -r parking-ticket-dispute-letter` |
+| Links: home footer, calculators index card, `tools/build-seo.py` extra_pages (sitemap 170 URLs) | revert those lines, rerun `python3 tools/build-seo.py` |
+
+Check in GSC around 8 Jan 2027: CTR for the two pages (was 0.4% / 0.3%), impressions for the generator page.

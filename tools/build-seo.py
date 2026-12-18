@@ -265,6 +265,7 @@ def extra_pages():
     out = []
     for path, f, freq, prio in [
         ('/toronto-parking-ticket-hotspots/', 'toronto-parking-ticket-hotspots/index.html', 'monthly', '0.8'),
+        ('/parking-ticket-dispute-letter/', 'parking-ticket-dispute-letter/index.html', 'monthly', '0.8'),
         ('/calculators/', 'calculators/index.html', 'monthly', '0.7'),
     ]:
         if os.path.exists(os.path.join(ROOT, f)):
