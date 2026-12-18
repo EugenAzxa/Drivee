@@ -33,7 +33,11 @@
   ];
 
   function normalizeCity(name) {
-    return String(name || '').toLowerCase().replace(/[^a-z .]/g, '').trim();
+    // "City of Toronto", "Town of Ajax", "Toronto, ON" -> "toronto", "ajax"
+    return String(name || '').toLowerCase()
+      .replace(/,.*$/, '')
+      .replace(/^(the\s+)?(city|town|township|municipality|regional municipality|region)\s+of\s+/, '')
+      .replace(/[^a-z .]/g, '').trim();
   }
 
   function parkingRegime(municipality) {

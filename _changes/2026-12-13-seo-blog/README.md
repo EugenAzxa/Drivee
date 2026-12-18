@@ -99,7 +99,7 @@ Problem (Eugen's test scan + data): 6 of 9 scans in the last 30 days were parkin
 | Change | Undo |
 |---|---|
 | `assets/js/scanner.js`: plain parking / meter tickets get our own verdict (no AI one-liner): "Pay it yourself" with "Pay it online" (toronto.ca) + "Dispute it free" (letter generator); lawyer block becomes optional. Toronto age from the issue date: day 1-15 normal, last 3 days "days left", 16-60 "Late fees added" (extension till day 60), 60+ "Plate denial" with ServiceOntario button, owed-today amount, current fee row highlighted. Tracking now goes through dv-analytics (session id + GA4) and only uses event names /api/track accepts (ticket_saved -> reminder_added, partner_contact_* -> expert_contact); new clicks: scan_cta `verdict-pay*` / `verdict-dispute` | `git checkout e31e9e8 -- assets/js/scanner.js` |
-| `assets/js/ontario.js`: Toronto ladder 15.77 / 32.90 (By-law 1120-2026) | `git checkout e31e9e8 -- assets/js/ontario.js` |
+| `assets/js/ontario.js`: Toronto ladder 15.77 / 32.90 (By-law 1120-2026); municipality match ignores "City of" / "Town of" / ", ON" | `git checkout e31e9e8 -- assets/js/ontario.js` |
 | `assets/css/scan-widget.css`: `.pk-actions`, `.pk-pro` | `git checkout e31e9e8 -- assets/css/scan-widget.css` |
 | `assets/js/dv-analytics.js`: internal `page_view` on every page without its own tracker (blog, tools, signs, recalls...) | `git checkout e31e9e8 -- assets/js/dv-analytics.js` |
 | `api/stats.js` + `analytics.html`: scanner funnel (30 days + all-time), scan verdicts, top pages (30 days) | `git checkout e31e9e8 -- api/stats.js analytics.html` |
