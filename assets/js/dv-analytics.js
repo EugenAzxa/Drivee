@@ -183,6 +183,17 @@
   }
   window.dvInternalTrack = internalTrack;
 
+  // Page views for the site's own counter on every page. Pages with their
+  // own inline tracker (index, report, contact, mechanic) define dvTrack and
+  // already send page_view, so skip those.
+  function pageView() {
+    if (typeof window.dvTrack === 'function') return;
+    if (/\/vin-admin(\.html)?$/.test(location.pathname)) return;
+    internalTrack('page_view', location.pathname);
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', pageView);
+  else setTimeout(pageView, 0);
+
   document.addEventListener('click', function (e) {
     var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
     if (!a) return;

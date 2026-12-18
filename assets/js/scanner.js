@@ -48,7 +48,18 @@
     zone.setAttribute('aria-label', on ? 'Scan another ticket' : 'Upload a photo of your ticket to scan it');
   }
 
+  // /api/track (protected) only accepts a fixed list of event names, so map
+  // the scanner's own names onto allowed ones. dvInternalTrack (from
+  // dv-analytics.js) adds the session id so the dashboard can tie events
+  // together; dvGa mirrors everything into GA4.
   function track(event, detail) {
+    if (/^partner_contact_/.test(event)) {
+      detail = event.replace('partner_contact_', '') + ':' + (detail || '');
+      event = 'expert_contact';
+    }
+    if (event === 'ticket_saved') event = 'reminder_added';
+    try { if (window.dvGa) window.dvGa(event, detail); } catch (e) {}
+    if (window.dvInternalTrack) { window.dvInternalTrack(event, detail); return; }
     try {
       fetch('/api/track', {
         method: 'POST', headers: { 'Content-Type': 'application/json' },
@@ -149,6 +160,58 @@
       head: 'This is a Criminal Code charge — get a lawyer',
       why: 'Impaired driving is prosecuted under the Criminal Code, not the Highway Traffic Act. A conviction means a criminal record. Licensed paralegals cannot represent you on this; you need a lawyer, and soon.'
     };
+    // Plain parking / meter tickets: no points, no insurance. The honest
+    // answer is pay it yourself, or dispute it yourself for free.
+    if (isPlainParking(t)) {
+      var age = torontoPkDay(t);
+      if (age !== null && age > 60) {
+        var lad = ON.torontoFeeLadder(t.amount);
+        return {
+          key: 'parking_denial', label: 'Plate denial', tone: 'red',
+          head: 'This ticket is in plate denial - pay it at ServiceOntario',
+          why: 'It was issued ' + age + ' days ago. Toronto has added all the late fees' +
+               (lad ? ' (total now ' + money(lad.rows[3].total) + ')' : '') +
+               ' and sent it to the Ministry of Transportation, so your plate can\'t be renewed until it\'s paid. ' +
+               'At this stage you pay it at ServiceOntario, not on the City site. The 60-day limit to ask for a dispute extension has passed, and a lawyer usually can\'t change that, so just pay it.'
+        };
+      }
+      if (age !== null && age > 15) return {
+        key: 'parking_late', label: 'Late fees added', tone: 'red',
+        head: 'Past the 15 days - pay it now before more fees',
+        why: 'It was issued ' + age + ' days ago, so the City has started adding late fees. Paying it now stops the next one. ' +
+             'If it was genuinely issued wrongly, you can still ask for more time to dispute, up to day 60 from the ticket date' +
+             (age > 30 ? ' (in person now, since it\'s past day 30)' : '') + '. You don\'t need a lawyer for this.'
+      };
+      if (age !== null) {
+        var left = 15 - age;
+        if (left <= 3) return {
+          key: 'parking_due', label: left === 0 ? 'Last day' : left + (left === 1 ? ' day left' : ' days left'), tone: 'red',
+          head: 'A regular parking ticket - pay it or dispute it in the next ' + (left === 0 ? 'few hours' : (left + 1) + ' days'),
+          why: 'No demerit points and nothing goes to your insurer. Pay it yourself online before day 15, ' +
+               'or, if it was issued wrongly, request a review yourself for free. You don\'t need a lawyer for this.'
+        };
+      }
+      if (overdue) return {
+        key: 'parking_overdue', label: 'Past due', tone: 'red',
+        head: 'Past the date - pay it now to stop the late fees',
+        why: 'The date on this ticket passed ' + (days === -1 ? 'yesterday' : Math.abs(days) + ' days ago') +
+             ', so late fees may already be added. Paying it yourself online is the quickest way to stop them. ' +
+             'If it was genuinely issued wrongly, you can still ask the city for more time to dispute. You don\'t need a lawyer for this.'
+      };
+      if (days !== null && days <= 3) return {
+        key: 'parking_due', label: days === 0 ? 'Due today' : 'Due in ' + days + (days === 1 ? ' day' : ' days'), tone: 'red',
+        head: 'A regular parking ticket - pay it or dispute it before the deadline',
+        why: 'No demerit points and nothing goes to your insurer. Pay it yourself online before the date on the ticket, ' +
+             'or, if it was issued wrongly, request a review yourself for free. You don\'t need a lawyer for this.'
+      };
+      return {
+        key: 'parking_pay', label: 'Pay it yourself', tone: 'green',
+        head: 'A regular parking ticket - you don\'t need a lawyer',
+        why: 'Parking tickets carry no demerit points and aren\'t reported to your insurer. The simplest thing is to pay it yourself online. ' +
+             'If you think it was issued wrongly - the sign was missing or covered, you had paid, or the details are wrong - you can dispute it yourself for free.'
+      };
+    }
+
     if (overdue) return {
       key: 'urgent', label: 'Act now', tone: 'red',
       head: 'Past the date on this ticket',
@@ -182,6 +245,62 @@
       head: 'Worth a second look before you pay',
       why: 'There is a reasonable dispute path here. A free case review costs nothing and tells you whether it is worth filing.'
     };
+  }
+
+  // Day number of a Toronto parking ticket (issue date = day 1), or null
+  // when it isn't Toronto or the issue date wasn't read.
+  function torontoPkDay(t) {
+    var reg = ON.parkingRegime(t.municipality);
+    if (!reg.hasFeeLadder) return null;
+    var m = String(t.issued_date || '').match(/^(\d{4})-(\d{2})-(\d{2})/);
+    if (!m) return null;
+    var iss = new Date(+m[1], +m[2] - 1, +m[3]);
+    var now = new Date();
+    var today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+    var d = Math.round((today - iss) / 86400000) + 1;
+    return d >= 1 ? d : null;
+  }
+
+  function isPlainParking(t) {
+    return ['parking', 'meter'].indexOf(String(t.doc_type || '').toLowerCase()) !== -1;
+  }
+
+  var TORONTO_PAY = 'https://www.toronto.ca/services-payments/tickets-fines-penalties/parking-violations/pay-your-parking-violation/';
+
+  // Pay / dispute buttons for a plain parking ticket.
+  function parkingActionsHtml(t, regime) {
+    var isToronto = regime && regime.key === 'aps' && regime.hasFeeLadder;
+    var age = torontoPkDay(t);
+    if (age !== null && age > 60) {
+      return '<div class="cta-band pk-actions">' +
+        '<div>' +
+          '<h4 class="block-h">What we\'d do</h4>' +
+          '<p class="cta-sub"><b>Pay it at ServiceOntario</b>, in person or when you renew your plate. Bring the penalty notice number. Once it\'s paid, the plate block comes off.</p>' +
+        '</div>' +
+        '<div class="pk-btns">' +
+          '<a class="btn btn-amber btn-lg" href="https://www.ontario.ca/locations/serviceontario" target="_blank" rel="noopener" data-pk-action="pay-serviceontario">Find a ServiceOntario →</a>' +
+        '</div>' +
+      '</div>';
+    }
+    var pay = isToronto
+      ? '<a class="btn btn-amber btn-lg" href="' + TORONTO_PAY + '" target="_blank" rel="noopener" data-pk-action="pay">Pay it online →</a>'
+      : '';
+    return '<div class="cta-band pk-actions">' +
+      '<div>' +
+        '<h4 class="block-h">What we\'d do</h4>' +
+        '<p class="cta-sub">' +
+          (isToronto
+            ? '<b>Pay it</b> on the City of Toronto site with the penalty notice number and your plate. Takes 2 minutes. '
+            : '<b>Pay it</b> where the ticket says - the back of the ticket names the website or office. ') +
+          (age !== null && age > 15
+            ? '<b>Think it\'s wrong?</b> You can still ask for an extension to dispute until day 60. Our letter generator writes the request for you.'
+            : '<b>Think it\'s wrong?</b> Dispute it yourself, it\'s free. Our letter generator writes the request for you.') +
+        '</p>' +
+      '</div>' +
+      '<div class="pk-btns">' + pay +
+        '<a class="btn btn-ghost btn-lg" href="/parking-ticket-dispute-letter/" data-pk-action="dispute">Dispute it free →</a>' +
+      '</div>' +
+    '</div>';
   }
 
   function row(label, value) {
@@ -281,6 +400,7 @@
     var v       = verdictFor(t, o);
     var regime  = ON.parkingRegime(t.municipality);
     var parking = ON.isParking(t.doc_type);
+    var plainPk = isPlainParking(t);
     var firms   = window.driveeMatchFirms(t.doc_type);
     var priced  = window.driveeCheapestPriced(firms);
     var partnerIdx = -1;
@@ -312,7 +432,8 @@
           '<h4 class="block-h">The cost of waiting <span class="tag-exact">exact</span></h4>' +
           '<div class="fee-rows">' +
             ladder.rows.map(function (f, i) {
-              return '<div class="fee-row' + (i === 0 ? ' now' : '') + '">' +
+              var pkd = torontoPkDay(t), cur = pkd === null ? 0 : (pkd >= 60 ? 3 : pkd >= 31 ? 2 : pkd >= 16 ? 1 : 0);
+              return '<div class="fee-row' + (i === cur ? ' now' : '') + '">' +
                 '<span class="fee-when mono">' + f.when + '</span>' +
                 '<span class="fee-note">' + f.note + '</span>' +
                 '<span class="fee-total mono">' + money(f.total) + '</span>' +
@@ -331,7 +452,12 @@
     }
 
     /* the pricing picture */
-    var costHtml = renderCostBlock(cost, o, priced);
+    var owedNow = null;
+    if (ladder) {
+      var pkAge = torontoPkDay(t);
+      if (pkAge !== null && pkAge >= 16) owedNow = ladder.rows[pkAge >= 60 ? 3 : pkAge >= 31 ? 2 : 1].total;
+    }
+    var costHtml = renderCostBlock(cost, o, priced, plainPk, owedNow);
 
     show(
       '<div class="verdict card" data-tone="' + v.tone + '">' +
@@ -344,8 +470,11 @@
           confidenceHtml +
           '<div class="verdict-badge">' + esc(v.label) + '</div>' +
           '<h3 class="verdict-h">' + esc(v.head) + '</h3>' +
-          '<p class="lede">' + esc(t.advice || v.why) + '</p>' +
-          (t.advice ? '<p class="verdict-why">' + esc(v.why) + '</p>' : '') +
+          // For plain parking the AI's one-liner can drift into "see a lawyer";
+          // our own wording is the advice there.
+          '<p class="lede">' + esc(plainPk ? v.why : (t.advice || v.why)) + '</p>' +
+          (t.advice && !plainPk ? '<p class="verdict-why">' + esc(v.why) + '</p>' : '') +
+          (plainPk ? parkingActionsHtml(t, regime) : '') +
 
           '<div class="td-grid mt-24">' +
             row('Offence', o.label) +
@@ -363,7 +492,15 @@
           deadlineHtml +
           costHtml +
 
-          (partnerIdx >= 0
+          (plainPk
+            ? '<div class="cta-band pk-pro">' +
+                '<div>' +
+                  '<h4 class="block-h">Want a pro to fight it for you instead?</h4>' +
+                  '<p class="cta-sub">Optional. A paralegal can handle the dispute, but for most parking tickets the fee is more than the ticket.</p>' +
+                '</div>' +
+                '<button class="btn btn-ghost" type="button" data-firms>See who can help →</button>' +
+              '</div>'
+            : partnerIdx >= 0
             ? '<div class="verdict-lawyer">' +
                 '<h4 class="block-h">Talk to a lawyer about this ticket — free</h4>' +
                 partnerCard(firms[partnerIdx], partnerIdx) +
@@ -385,6 +522,11 @@
 
     var more = $('[data-firms]', stage);
     if (more) more.addEventListener('click', function () { renderFirms(); });
+    stage.querySelectorAll('[data-pk-action]').forEach(function (el) {
+      el.addEventListener('click', function () {
+        track('scan_cta', 'verdict-' + el.getAttribute('data-pk-action') + ':' + (t.municipality || '?'));
+      });
+    });
     stage.querySelectorAll('[data-contact-firm]').forEach(function (el) {
       el.addEventListener('click', function () { renderLeadForm(+el.getAttribute('data-contact-firm')); });
     });
@@ -461,12 +603,16 @@
   }
 
   /* ── the pricing block — "help them with pricing" ──────────────── */
-  function renderCostBlock(cost, o, cheapest) {
+  function renderCostBlock(cost, o, cheapest, plainPk, owedNow) {
     if (!cost.fine && !cost.hasInsuranceImpact) return '';
 
     var rows = '';
     rows += '<div class="cost-row"><span class="cost-l">The fine itself</span>' +
             '<span class="cost-v mono">' + (cost.fine ? money(cost.fine) : '—') + '</span></div>';
+    if (owedNow && owedNow > cost.fine) {
+      rows += '<div class="cost-row cost-total"><span class="cost-l">Owed today, with late fees</span>' +
+              '<span class="cost-v mono">' + money(owedNow) + '</span></div>';
+    }
 
     if (cost.demerit > 0) {
       rows += '<div class="cost-row"><span class="cost-l">Demerit points</span>' +
@@ -484,7 +630,7 @@
     var repLow = o.repCost ? o.repCost[0] : null;
     var repHigh = o.repCost ? o.repCost[1] : null;
     var repHtml = '';
-    if (repLow) {
+    if (repLow && !plainPk) {
       repHtml =
         '<div class="cost-row cost-rep"><span class="cost-l">Typical representation ' +
           '<span class="tag-est">estimate</span></span>' +
@@ -494,7 +640,10 @@
     }
 
     var callout = '';
-    if (cost.representationPaysOff) {
+    if (plainPk && cost.fine) {
+      callout = '<p class="cost-callout">No demerit points and no insurance consequence, so the only thing at stake is ' + (owedNow ? 'the amount owed. ' : 'the fine itself. ') +
+        (repLow ? 'A paralegal typically charges ' + money0(repLow) + '–' + money0(repHigh) + ', usually more than the ticket, so paying or disputing it yourself is the cheaper route.' : '') + '</p>';
+    } else if (cost.representationPaysOff) {
       callout = '<p class="cost-callout pays">On these numbers, representation costs less than the insurance increase you would otherwise absorb.</p>';
     } else if (!cost.hasInsuranceImpact && cost.fine) {
       callout = '<p class="cost-callout">No demerit points and no insurance consequence, so the only thing at stake is the fine itself.</p>';

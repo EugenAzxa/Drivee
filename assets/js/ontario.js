@@ -80,12 +80,12 @@
     if (!base) return null;
     return {
       exact: true,
-      source: 'City of Toronto published fee schedule',
+      source: 'City of Toronto fees, By-law 1120-2026',
       rows: [
         { when: 'Day 1–15',  note: 'Pay now, or request a screening review',  total: base },
-        { when: 'Day 16',    note: 'Address search fee (+$15.39)',            total: base + 15.39 },
-        { when: 'Day 31',    note: 'Late payment fee (+$32.10)',              total: base + 47.49 },
-        { when: 'Day 60',    note: 'Plate denial — renewal blocked (+$32.10)', total: base + 79.59 }
+        { when: 'Day 16',    note: 'Address search fee (+$15.77)',            total: base + 15.77 },
+        { when: 'Day 31',    note: 'Late payment fee (+$32.90)',              total: base + 48.67 },
+        { when: 'Day 60',    note: 'Plate denial — renewal blocked (+$32.90)', total: base + 81.57 }
       ]
     };
   }
