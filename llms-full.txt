@@ -216,6 +216,142 @@ Yes. The three-hour maximum applies on public roads across Toronto without needi
 
 ---
 
+URL: https://www.drivee.ca/blog/used-car-test-drive-checklist.html
+Category: Buying
+
+# Used car test drive checklist: what to check, from cold start to highway
+
+**Not just around the block**
+
+A short loop on quiet streets hides most problems. Plan a route with a cold start, bumps, a hard stop in a safe spot and a few minutes at highway speed, and leave time to look under the car afterwards.
+
+The test drive is the one part of buying a used car you can’t do online. It’s also where most people go easy, because the seller is sitting right there. This checklist follows the drive in the order you’ll actually do it, so you can keep it open on your phone and work down the list.
+
+If you’re buying privately in Ontario, the paperwork side (UVIP, liens, bill of sale, registration) is covered in our step-by-step buying checklist. This one is only about the drive.
+
+## Before you get in
+
+- **Book it for daylight.** OMVIC, Ontario’s dealer regulator, points out that scratches, dents and bodywork are much easier to spot during the day. It also warns that an early-morning drive can mean rush hour, which makes it hard to get up to highway speed.
+- **Ask the seller not to start the car before you arrive.** You want a cold engine. When you get there, put your hand on the hood. Warm? Ask why.
+- **Bring someone.** A second person hears things you miss, and if you go alone, tell someone where you’re meeting.
+- **Check the car is plated and insured.** Ontario has compulsory auto insurance. Bring your licence, and don’t take an unplated car on the road “just around the block.”
+- **Bring a cheap OBD2 scanner** (a plug-in reader that pairs with your phone is fine) and a flashlight.
+- **Adjust the seat and mirrors first.** Can you reach everything comfortably?
+
+Plan about 30 minutes. A quiet lot or side street, some city driving with a few bumps, and an on-ramp to a highway.
+
+## The cold start
+
+Switch the ignition on without starting the engine (on most push-button cars, press start without your foot on the brake). Every warning light should come on for a moment. The check engine light should light up with the key on, then go out once the engine is running. If it never lights up at all, the bulb may have been removed or disabled. Not a good sign.
+
+Now start it and listen to the first few seconds:
+
+- a slow or hesitant crank,
+- rattling or knocking that fades as the engine warms,
+- blue or thick white smoke from the exhaust that keeps going (a little vapour on a cold Canadian morning is normal),
+- a rough or hunting idle.
+
+Then glance at the dash again. All the lights from the bulb check should be off.
+
+## In the parking lot
+
+Do the slow stuff first, before you’re in traffic.
+
+- **Full-lock turns both ways.** Ontario’s own safety inspection road test includes full-lock turns. Listen for clicking or grinding, which often points to worn axle joints.
+- **Reverse.** It should engage without a clunk or a long delay. Try the backup camera and parking sensors while you’re at it.
+- **Shift through the gears at a stop.** Park to reverse to drive should be quick and smooth. On a manual, notice where the clutch bites. Very high up can mean a worn clutch.
+- **Parking brake.** Set it on a slope if you can and make sure it holds.
+
+## City streets
+
+Drive normally for a few minutes, then pay attention to the specifics.
+
+- **Transmission.** Shifts should be smooth at every speed. Watch for slipping (revs jump but the car doesn’t speed up), harsh bangs into gear, or a delay when you press the gas from a stop.
+- **Steering.** On a straight, level road, does the car pull to one side? After a turn, the wheel should come back most of the way to centre on its own. Both are on Ontario’s inspection road test too.
+- **Bumps.** Find a speed bump or some rough pavement. Clunks and knocks point to suspension parts. If the car keeps bouncing after the bump, the shocks or struts are tired.
+- **Everything with a switch.** OMVIC’s list: air conditioning, heat, radio, Bluetooth, power windows and locks. Add the heated seats, wipers and defroster. In a Canadian winter, a weak defroster matters.
+
+Keep the radio off. Honestly, this is the single easiest thing to forget and it hides a lot of noises.
+
+## The brake test
+
+Find a safe, empty spot with nobody behind you. From around 40 to 50 km/h, brake firmly to a stop. Ontario’s safety inspection does a heavy stop from at least 40 km/h, so this isn’t abuse.
+
+- The car should stop straight, without pulling left or right.
+- The pedal should feel firm and stay firm. If it sinks toward the floor, stop the test.
+- A pulsing pedal or a shaking steering wheel under braking usually means warped or worn rotors.
+- Squealing or grinding means pads or rotors are due.
+
+A small amount of brake work isn’t a reason to walk away. It is a reason to adjust the price.
+
+## Highway speed
+
+OMVIC is clear on this: don’t hesitate to take the car on the highway, because you need to see how it handles at regular speeds.
+
+- **Merging.** Accelerate hard on the on-ramp. The transmission should kick down quickly, and the engine should pull smoothly without stumbling.
+- **At 100 km/h.** Vibration in the steering wheel often means tires need balancing or something is worn. Does the car wander and need constant small corrections?
+- **Noises.** A hum or growl that rises with speed and changes when you change lanes is a classic wheel bearing symptom.
+- **Gauges.** The temperature needle should settle in the middle and stay there.
+
+## After the drive
+
+Don’t switch off and start talking price. The next five minutes are some of the most useful.
+
+- **Leave it idling and look underneath.** Fresh drips after a drive are easier to see than on a car that’s been parked. Check the smell too: coolant smells sweet, burning oil smells acrid.
+- **Pop the hood.** Look for fresh leaks, a suspiciously clean engine and the oil level and colour.
+- **Sniff the cabin.** A damp, musty smell can mean water got in. Our guide to spotting a flood-damaged car covers what to check next.
+- **Restart it hot.** It should fire right up.
+
+### The OBD scan
+
+Most cars from the mid-1990s on have an OBD2 port under the dashboard. Plug in your scanner and check two things:
+
+1. **Stored or pending codes.** Even with no check engine light, a pending code can show something on its way.
+2. **Readiness monitors.** These show whether the car has finished its own self-tests. California’s Air Resources Board explains that monitors go back to “incomplete” after a repair or when the battery dies, is disconnected or is replaced, and that normal driving for about a week usually completes them.
+
+So several “not ready” monitors on a car that’s supposedly been driven daily is worth a question. Clearing codes switches the check engine light off too. Maybe the battery really was just replaced. Ask, and see if the story holds up.
+
+One more thing: a blinking check engine light is more serious than a steady one. CARB says it signals a problem that can damage the catalytic converter. On a test drive, that’s a stop.
+
+## What a test drive can’t tell you
+
+You can’t see rust on the frame or subframe from the driver’s seat, or a slow leak, or a worn ball joint that hasn’t started clunking yet. And no drive will show you a rolled-back odometer or a past write-off. That’s what a vehicle history report is for. Use the drive to decide if the car is worth the next step. Not as the final word.
+
+**Tip:** a seller who won’t allow a test drive or an independent inspection is a red flag. OMVIC says legitimate sellers should allow both. See our guide to used car scams for other warning signs.
+
+## Common questions
+
+### How long should a used car test drive be?
+
+Long enough to cover a cold start, city streets, a few bumps, a hard stop in a safe spot and a stretch at highway speed. For most cars that means at least 20 to 30 minutes, not a loop around the block.
+
+### Why should the engine be cold for a test drive?
+
+Some problems, like hard starting, rattles in the first seconds, rough idle or smoke, are easiest to notice on a cold start and can disappear once the engine is warm. Ask the seller not to run the car before you arrive, and feel the hood when you get there.
+
+### What does it mean if OBD readiness monitors say not ready?
+
+It means the car has not finished its own self-tests. That is normal after a battery was disconnected or replaced, or after codes were cleared, and usually sorts itself out with about a week of normal driving. On a car for sale, ask why, because clearing codes also hides a check engine light.
+
+### Is a test drive enough, or do I need an inspection?
+
+A test drive tells you how the car feels. It can’t show rust underneath, leaks, worn suspension parts or stored fault codes the way a mechanic on a lift or with a scan tool can. Use the test drive to decide whether the car is worth an inspection.
+
+## Sources
+
+- Test drive tips - OMVIC
+- Spotting warning signs when shopping for a vehicle - OMVIC
+- Passenger/Light-Duty Vehicle Inspection Standard, Section 11 Road Test (PDF) - Ministry of Transportation
+- Buy or sell a used vehicle in Ontario - ontario.ca
+- Vehicle insurance and registration, MTO Driver’s Handbook - ontario.ca
+- On-Board Diagnostic II (OBD II) Systems Fact Sheet - California Air Resources Board
+- On-Board Diagnostic Test Reference - California Bureau of Automotive Repair
+
+Last checked: December 2026.
+
+
+---
+
 URL: https://www.drivee.ca/blog/check-if-car-is-stolen-canada.html
 Category: Buying
 
