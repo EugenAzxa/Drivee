@@ -59,7 +59,7 @@
 
   <url>
     <loc>https://www.drivee.ca/blog/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1192,6 +1192,14 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://www.drivee.ca/assets/img/blog/green-p-parking-rates-2026.webp</image:loc></image:image>
+  </url>
+
+  <url>
+    <loc>https://www.drivee.ca/blog/no-insurance-ticket-ontario.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://www.drivee.ca/assets/img/blog/no-insurance-ticket-ontario.webp</image:loc></image:image>
   </url>
 
   <url>

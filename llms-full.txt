@@ -3427,6 +3427,130 @@ Rates and lot pricing in this article are based on publicly posted Toronto Parki
 
 ---
 
+URL: https://www.drivee.ca/blog/no-insurance-ticket-ontario.html
+Category: Penalties
+
+# Driving without insurance in Ontario: the fines, the suspension, and the forgotten pink slip
+
+**Two charges that sound alike**
+
+Having no insurance at all is a **$5,000 minimum** fine on a first conviction. Having insurance but not the card in the car has a $50 set fine. Check which one is on your paperwork before you panic, or before you relax.
+
+Driving without insurance in Ontario carries a minimum fine most people don’t expect. But a lot of people who search for it actually just left the pink slip at home. Here’s what each charge means, what it costs, and what to do next.
+
+🎫
+
+### Got the ticket in front of you?
+
+Snap a photo. Drivee reads it in seconds and tells you if it’s worth fighting, how many days you have left, and who can take it for a free case review. No signup.
+
+Check my ticket - free
+
+## No policy vs. no card
+
+Both offences live in the same law, the **Compulsory Automobile Insurance Act** (CAIA). They’re very different though.
+
+- **Section 2: no insurance.** An owner or lessee can’t drive their vehicle, or let anyone else drive it, unless it’s insured under a contract of automobile insurance.
+- **Section 3: no card.** Whoever is driving has to have an insurance card in the vehicle and hand it over when a police officer asks.
+
+Notice who section 2 is aimed at: the owner or lessee. Lending your uninsured car to a friend doesn’t get you off the hook. It’s exactly what the law calls “cause or permit.”
+
+## The fine for driving without insurance
+
+Under section 2(3) of the CAIA:
+
+- **First conviction:** $5,000 to $25,000,
+- **Subsequent conviction:** $10,000 to $50,000.
+
+And that’s before extras. Ontario adds a victim fine surcharge to provincial offence fines, and for any fine over $1,000 it’s 25% of the fine. So the floor on a first conviction is $6,250, plus court costs.
+
+There’s no set fine for this offence on Ontario’s set fine schedule, so it isn’t a pay-at-the-counter ticket. The amount is decided by the court. And the charge doesn’t have to come at the roadside: the CAIA allows proceedings to start up to three years after the offence.
+
+## Licence suspension and impound
+
+The fine isn’t the only thing the court can hand down. On a conviction under section 2:
+
+- **Licence suspension:** your driver’s licence may be suspended for up to one year,
+- **Impound:** the justice may order the vehicle seized and impounded for up to three months, and the storage costs become a lien on the vehicle.
+
+Then there’s the fine itself. A CAIA fine that goes unpaid can lead to a separate licence suspension under the Highway Traffic Act until it’s paid, plus a reinstatement fee on top. And without valid insurance your licence plate won’t renew automatically either, because Ontario’s automatic renewal requires it.
+
+**Don’t drive home on a cancelled policy**
+
+If your insurer cancelled for non-payment and you’re not sure the cancellation took effect, call them before you drive. “I didn’t know” is a hard argument to win when the cancellation notice went to your address.
+
+## Fake or expired pink slips
+
+This is where it gets worse, fast.
+
+- Handing a police officer an insurance card that makes the car look insured when it isn’t carries the **same** $5,000 to $25,000 fine, suspension and impound as driving uninsured.
+- Having, using, selling or giving out a false or invalid insurance card is its own offence: **$10,000 to $50,000** on a first conviction and **$20,000 to $100,000** after that.
+- Falsely certifying that a car is insured when you register or renew a plate is also covered by the CAIA.
+
+An old pink slip from a policy you cancelled proves nothing, and handing one over when the car isn’t insured is exactly the first bullet above. Toss them when they expire.
+
+## “I forgot my pink slip”
+
+Honestly, this is the most common version of the story, and it’s a much smaller problem. If your policy was in force but you couldn’t produce the card, the charge is under section 3: “fail to have insurance card” or “fail to surrender insurance card.” The set fine for each is **$50**, and the maximum under the Act is $400.
+
+Ontario also lets insurers issue an electronic insurance card, so showing it on your phone is fine if your insurer offers one. But it’s on you to make it work at the roadside. Dead battery, no signal, cracked screen: none of those count as an excuse. Keep the paper one in the glovebox anyway.
+
+What to do with the ticket:
+
+1. **Get proof the policy was active on that date.** Your insurer or broker can give you a letter or a copy of the policy showing the dates.
+2. **Pick an option within 15 days.** If you do nothing, you can be convicted without a hearing.
+3. **Consider a meeting with the prosecutor** (early resolution) and bring the proof. Whether the charge gets withdrawn or reduced is up to the prosecutor, but showing up with paperwork helps.
+
+One thing to check: make sure the officer actually wrote a section 3 charge. If the ticket or summons says section 2, you’re in the $5,000 bracket even if you think it was “just the card.”
+
+## What it does to your future insurance
+
+Insurers look at your convictions and at gaps in your coverage when they quote you. A conviction for driving uninsured shows both, and it’s one of the charges that can push you out of the regular market. We can’t give you a number because every insurer rates it differently, but expect to shop around hard.
+
+If no regular insurer will take you, the CAIA sets up the **Facility Association**, a pool that provides auto insurance to drivers who otherwise can’t get it. It’s a safety net. Not a cheap one.
+
+For how accidents and tickets move your rate in general, see will a car accident raise my insurance in Ontario. And if the stop also came with a moving violation, our guides to careless driving tickets and speeding tickets and demerit points cover what those add.
+
+## If you’ve been charged
+
+For a section 3 card charge, most people can sort it out themselves with proof of the policy. For a section 2 no-insurance charge, the stakes are high enough that a licensed paralegal or lawyer is usually worth at least a conversation, before your first court date.
+
+The paperwork you were given tells you which court process you’re in and the deadlines that apply. If you’re not sure what it says, scan it with Drivee: you’ll get the charge in plain English, your deadlines, and matches to Ontario defence firms that offer a free case review. Drivee takes no commission.
+
+## Common questions
+
+### What is the fine for driving without insurance in Ontario?
+
+Under the Compulsory Automobile Insurance Act, a first conviction carries a fine of $5,000 to $25,000, and a subsequent conviction $10,000 to $50,000. A 25% victim fine surcharge is added to fines over $1,000, so the minimum on a first conviction is $6,250 before court costs.
+
+### What happens if I forgot my pink slip but I have insurance?
+
+That is a different, much smaller offence: failing to have or surrender an insurance card. The set fine is $50 and the maximum under the Act is $400. It is not the same as having no insurance, as long as a policy was actually in force when you were stopped.
+
+### Can my licence be suspended for driving without insurance?
+
+Yes. On a conviction, the court can suspend your driver’s licence for up to one year and order the vehicle impounded for up to three months. If you don’t pay the fine, your licence can also be suspended for the unpaid fine.
+
+### Can I show my insurance on my phone in Ontario?
+
+Yes, if your insurer offers an electronic insurance card. Paper is still valid too. A dead battery or cracked screen is not an excuse, so it’s worth keeping a paper copy in the car.
+
+## Sources
+
+- Compulsory Automobile Insurance Act, R.S.O. 1990, c. C.25 - ontario.ca
+- Set fines, Compulsory Automobile Insurance Act (Schedule 1) - Ontario Court of Justice
+- O. Reg. 161/00, Victim fine surcharges - ontario.ca
+- Highway Traffic Act, s. 46 (suspension for unpaid fines) - ontario.ca
+- Provincial Offences Act, s. 9 (failing to respond to a ticket) - ontario.ca
+- Electronic proof of auto insurance - news.ontario.ca
+- Licence plate renewals - ontario.ca
+- Reinstate a suspended driver’s licence - ontario.ca
+
+Last checked: December 2026.
+
+
+---
+
 URL: https://www.drivee.ca/blog/407-etr-unpaid-bill-plate-denial.html
 Category: Penalties
 
