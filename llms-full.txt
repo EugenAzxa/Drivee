@@ -216,6 +216,151 @@ Yes. The three-hour maximum applies on public roads across Toronto without needi
 
 ---
 
+URL: https://www.drivee.ca/blog/buy-used-car-dealer-vs-private-ontario.html
+Category: Buying
+
+# Buying a used car in Ontario: dealer or private sale?
+
+**The private-sale discount is the price of your protection**
+
+Buy from an OMVIC-registered dealer and Ontario law gives you written disclosures, all-in pricing, some cancellation rights and a compensation fund. Buy privately and you get none of that. The price gap should be big enough to cover the risk you’re taking on.
+
+Same model, same year, similar kilometres. One is on a dealer lot, the other is in someone’s driveway in Scarborough for a couple of thousand less. Which one is the better deal depends on what you’re getting for that difference, and in Ontario the rules on each side are quite different.
+
+## What you get at a registered dealer
+
+Every car dealer and salesperson in Ontario, new or used, must be registered with OMVIC, the Ontario Motor Vehicle Industry Council. OMVIC enforces the Motor Vehicle Dealers Act, and that act is where your protections come from.
+
+OMVIC lists them as:
+
+- all-in price advertising,
+- full disclosure of the vehicle’s history and condition,
+- cancellation rights for specific non-disclosures,
+- access to the Motor Vehicle Dealers Compensation Fund.
+
+Check the dealer and the salesperson on OMVIC’s dealer search before you sign. It takes a minute and it also shows enforcement history.
+
+**One thing you don’t get:** a cooling-off period. Ontario doesn’t have one for vehicle contracts, so once you sign it’s binding, unless the dealer broke the rules or a condition you wrote into the contract isn’t met. If you want the sale to depend on an inspection or financing, write that condition in before you sign.
+
+## All-in pricing: the ad price is the price
+
+A dealer’s advertised price has to include every fee and charge the dealer intends to collect, except HST and licensing. That covers online listings, social media and the sign on the windshield. OMVIC’s examples of what must be in the price:
+
+- freight and PDI,
+- admin fees and the OMVIC transaction fee ($22 per vehicle since September 1, 2025),
+- government levies,
+- the safety inspection, unless the ad says the car is sold as is or unfit,
+- pre-installed extras like nitrogen in the tires, etching or a warranty.
+
+If a dealer tries to add a fee on top of the ad price, OMVIC’s advice is simple: walk away, shop elsewhere and report them. Honestly this rule alone saves people a lot of money.
+
+**“As is” at a dealer**
+
+Dealers can sell a car as is, without a safety. The ad has to say so in specific wording, and you’ll sign a statement on the bill of sale that the car may need substantial repairs and may not be registrable to drive in its current condition. Take that statement literally.
+
+## Mandatory disclosures and the 90-day cancellation
+
+Dealers have to put 25 specific disclosures in writing on the contract. A few that matter most on a used car:
+
+- the total distance driven, or a statement that it’s unknown,
+- past use as a daily rental, police or emergency vehicle, taxi or limo,
+- fire damage, or flood damage that reached at least the interior floorboards,
+- structural damage or repairs,
+- damage from a single incident that cost more than $3,000 to repair,
+- an insurance total loss, even if the car was never branded salvage,
+- registration outside Ontario, unless it’s been registered here for at least the past seven years in a row,
+- a salvage, rebuilt or irreparable brand, and recovery after being reported stolen.
+
+There’s also a catch-all for anything that could reasonably affect your decision to buy.
+
+If the dealer fails to disclose certain items, you can cancel within **90 days** of delivery: past use as a taxi, limo, police, emergency or daily rental vehicle; the make, model and year; a brand; or the true distance driven. For used cars, the distance disclosure counts as accurate if it’s within the lesser of 5% or 1,000 km. Separately, the Consumer Protection Act lets you ask to cancel within one year if you were misled by false or deceptive representations.
+
+## The compensation fund
+
+The Motor Vehicle Dealers Compensation Fund is paid for by Ontario dealers and pays back buyers who suffered a proven financial loss on a dealer transaction. Ontario says it protects up to $45,000, and you must apply within two years.
+
+It can cover things like a deposit the dealer never returned, a court judgment the dealer won’t or can’t pay, a dealer going bankrupt, misrepresentation that would let you cancel the contract, or a car seized by police that won’t be returned.
+
+It doesn’t cover private purchases, business purchases, or buyers who were in on something shady.
+
+## Private sale: the UVIP is your main protection
+
+Buy privately and OMVIC is out of the picture. No disclosure list, no all-in pricing, no fund. OMVIC says plainly that it doesn’t regulate private sales. And if the “private seller” turns out to be a curbsider, an unlicensed dealer posing as a private seller, you’re just as unprotected. Our used car scams guide covers the warning signs.
+
+What you do get is the **Used Vehicle Information Package (UVIP)**. In a private sale the seller is legally required to give you one, and it costs $20 from ServiceOntario. It shows the Ontario owner history with odometer readings, lien information, the average wholesale value, and whether the car is registered as unfit or has been reported wrecked. You can order your own with the VIN or plate if you’d rather not trust a printout.
+
+Dealers don’t have to provide a UVIP, by the way. Their disclosures go on the contract instead.
+
+A private sale also puts the homework on you: lien check, history report, inspection, paperwork. Our private sale checklist walks through it step by step, and the lien side is covered in how to check for a lien. You must register the car in your name within 6 days of buying it.
+
+## The safety standards certificate
+
+To put plates on a used car after a change of owner, you need a safety standards certificate from a DriveON Vehicle Inspection Centre licensed by MTO. The exception is a transfer to your spouse. You can buy and register a car without one, you just can’t plate it.
+
+- It’s valid for 36 calendar days after the inspection.
+- The price isn’t regulated, so it varies by shop.
+- It confirms minimum safety standards on the day. It’s not a warranty.
+
+At a dealer, the cost of the safety is in the all-in price unless the car is sold as is. In a private sale, ask whether the seller is including one. Some do, others sell as is. Ontario also lets you look up a vehicle’s safety inspection history by VIN through the DriveON portal, which is worth a look either way.
+
+## Tax: HST at a dealer, RST in a private sale
+
+**At a dealer** you pay 13% HST to the dealer on the sale.
+
+**In a private sale** you don’t pay tax to the seller. You pay 13% retail sales tax at ServiceOntario when you register. It’s charged on the purchase price or the car’s wholesale value in the Canadian Red Book, whichever is greater. So writing a low number on the bill of sale doesn’t help.
+
+- If the car is excessively worn or badly damaged and its Red Book value is $1,000 or more, you can get it appraised. Get it done within 60 days of the purchase if you want a refund of the extra tax already paid.
+- A car 20 years old or older needs an appraisal.
+- A gift from a close family member can be tax-free.
+
+## So which should you pick?
+
+A **dealer** makes sense when you want the legal backstop, when you’re financing, or when you just don’t have the time to do all the checks yourself. Compare all-in prices, because that number already includes the fees.
+
+A **private sale** makes sense when the price difference is real and you’re willing to do the work: UVIP, history report, lien check, and an independent inspection. Skip the inspection and the saving can disappear with one bad transmission.
+
+Either way the VIN check and the mechanic are the same. We see a lot of buyers who trusted a dealer’s safety or a seller’s smile and skipped both.
+
+## Common questions
+
+### Do you pay tax on a private used car sale in Ontario?
+
+Yes. You don’t pay tax to the seller, but you pay 13% retail sales tax at ServiceOntario when you register the car. It is charged on the purchase price or the car’s Red Book wholesale value, whichever is greater. At a registered dealer you pay 13% HST to the dealer instead.
+
+### Is there a cooling-off period when buying a used car in Ontario?
+
+No. Ontario has no cooling-off period for vehicle contracts, from a dealer or anyone else. You can cancel a dealer contract within 90 days only if the dealer failed to disclose certain facts, such as a salvage or rebuilt brand, past use as a daily rental, taxi or police car, or the true distance driven.
+
+### Does a dealer have to give me a UVIP?
+
+No. The UVIP requirement applies to private sales. A registered dealer instead has to disclose the vehicle’s history and condition in writing on the purchase agreement, under the Motor Vehicle Dealers Act.
+
+### Can a dealer charge fees on top of the advertised price in Ontario?
+
+Only HST and licensing. Under OMVIC’s all-in pricing rule, the advertised price must include every other fee the dealer intends to collect, including freight, PDI, admin fees, the OMVIC transaction fee and pre-installed add-ons. If a dealer tries to add fees, OMVIC says to walk away and report it.
+
+## Sources
+
+- Buying a new or used vehicle: your rights - ontario.ca
+- Registered dealers - OMVIC
+- All-in price advertising - OMVIC
+- Transaction fees - OMVIC
+- Mandatory disclosures - OMVIC
+- Cancelling an agreement - OMVIC
+- Compensation Fund - OMVIC
+- Shopping options, buying privately and buying as is - OMVIC
+- Curbsiders - OMVIC
+- Used vehicle information package - ontario.ca
+- Buy or sell a used vehicle in Ontario - ontario.ca
+- Safety standards certificate - ontario.ca
+- Retail sales tax: specified vehicles - Ontario Ministry of Finance
+- Which GST/HST rate to charge - Canada Revenue Agency
+
+Last checked: December 2026.
+
+
+---
+
 URL: https://www.drivee.ca/blog/used-car-test-drive-checklist.html
 Category: Buying
 
