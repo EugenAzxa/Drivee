@@ -216,6 +216,130 @@ Yes. The three-hour maximum applies on public roads across Toronto without needi
 
 ---
 
+URL: https://www.drivee.ca/blog/high-mileage-used-car-canada.html
+Category: Buying
+
+# How many km is too many for a used car in Canada?
+
+**There’s no magic number**
+
+A well-maintained car with 200,000 km can be a smarter buy than a neglected one with 90,000. Judge the km against the car’s age, the service records and the model’s track record, and make sure the number is real.
+
+Search any used-car site in Canada and you’ll see the same pattern: prices drop hard once the odometer passes 150,000 or 200,000 km. Lots of buyers filter those cars out without looking. Sometimes that’s right. Often it means skipping a good car. Here’s how to tell the difference.
+
+## What’s normal in Canada
+
+The most useful number here comes from Natural Resources Canada. In its energy use data, the average passenger vehicle in Canada travelled **15,033 km in 2019**, down from 18,213 km in 2000.
+
+So a rough rule: about **15,000 km a year** is average. Multiply that by the car’s age and you have a baseline.
+
+- a 5-year-old car: around 75,000 km,
+- a 10-year-old car: around 150,000 km,
+- a 15-year-old car: around 225,000 km.
+
+Well above that line means a hard-working car. Well below it can mean a lightly used one, or a problem (more on that below).
+
+Don’t treat the average as a rule, though. Government sources themselves draw the line in different places. Alberta’s odometer fraud guidance, for example, lists a reading under 20,000 km a year as “unusually low”. Someone commuting into Toronto from Barrie or Oshawa can rack up far more than average, while a car that lives downtown might barely move.
+
+## Not all kilometres are equal
+
+Two cars with 180,000 km can be in very different shape. A few things that change the picture:
+
+- **Highway vs city.** Long steady highway runs are generally easier on an engine, transmission and brakes than short stop-and-go trips where the engine barely warms up.
+- **Winter and salt.** In most of Canada, age matters almost as much as km. A low-km car that sat through ten salted winters can have more rust underneath than a newer, high-km one. Look under it.
+- **What it was used for.** Delivery, ride-hailing or towing put a different kind of wear on a car than a family commute. Ask.
+- **Number of owners.** One owner with records for 200,000 km is usually a better story than four owners in five years.
+
+## Service history matters more than the number
+
+Honestly, if we had to pick one thing over the odometer reading, it’s a stack of service invoices. Ask for them. What you want to see:
+
+- **Regular oil changes** at roughly the intervals in the owner’s manual, with dates and km on each invoice.
+- **The big scheduled items** done on time. Depending on the car, that can mean a timing belt, spark plugs, transmission fluid, coolant and brake fluid. The intervals vary by model, so check the maintenance schedule for that exact car.
+- **Wear parts** like brakes, tires, shocks and the battery. If they were just done that’s money you won’t spend this year.
+
+The invoices also double as odometer records, which helps with the next section.
+
+No records at all on a high-km car isn’t automatically a deal-breaker. But it means you’re pricing in the unknown, and a mechanic’s opinion becomes even more important.
+
+## Model-specific weak points
+
+Some engines and transmissions are known for going a very long way. Others have a known failure that tends to show up somewhere in the middle of their life, and an expensive repair that may or may not have been done yet.
+
+So before you decide whether 160,000 km is a lot, find out what that model tends to need. A few places to look:
+
+- Drivee’s free VIN check shows the model’s known weak points along with open recalls.
+- Transport Canada’s Motor Vehicle Safety Recalls Database lists recalls by make, model and year.
+- Owner forums for that model can help too. Just read them with some scepticism, since people with problems post more than people without.
+
+**Tip:** if the known weak point is something like a transmission, ask the seller directly whether it’s been repaired or replaced, and ask for the invoice. Hybrid and electric cars are a special case: ask about the high-voltage battery and check the manufacturer’s battery warranty terms for that model.
+
+## Make sure the km are real
+
+Everything above assumes the odometer is telling the truth. And on a car priced well below others because of “low km,” that’s worth checking. OMVIC, Ontario’s dealer regulator, calls odometer rollback one of the most common tactics used by curbsiders.
+
+Here’s how to check:
+
+- **The UVIP.** In Ontario, the Used Vehicle Information Package from ServiceOntario lists each registered owner with an odometer reading. It costs $20, and a private seller is legally required to give you one.
+- **A full history report.** Drivee’s vehicle history report ($17) lines up odometer readings from different records and runs a rollback check.
+- **The invoices.** Service and inspection paperwork usually records the km.
+- **The wear.** A shiny worn steering wheel, worn seat bolsters, worn pedal rubber and a pitted windshield don’t fit a low reading.
+
+OMVIC notes that small differences between the UVIP, a history report and the dash can happen because of reporting timelines. Larger gaps, or a later reading that’s lower than an earlier one, are the red flag. Our full guide on how to spot odometer rollback goes through the details, including km-vs-miles mix-ups on cars from the US.
+
+## When high km is fine
+
+A high-km car can be a good buy when most of these are true:
+
+- the km fit the car’s history and wear,
+- there are service records, or at least a clear story you can check,
+- the model has a good long-term track record and its known weak points are already dealt with,
+- the underbody is solid, with no serious rust,
+- an independent inspection comes back without major surprises,
+- the price reflects the km.
+
+That last one matters. You’re accepting more risk, so the price should be lower. The free VIN check gives you an estimated market value to compare against.
+
+## When to walk away
+
+- The km don’t match the paperwork, or the seller can’t explain a gap.
+- A known expensive weak point is coming due and the price doesn’t account for it.
+- Serious rust on the frame, subframe or brake lines.
+- The seller won’t allow an independent inspection. Simple as that.
+
+For the rest of the private-sale process in Ontario, from the UVIP to registration, see our used car buying checklist.
+
+## Common questions
+
+### How many km does the average Canadian drive per year?
+
+Natural Resources Canada puts the average passenger vehicle at 15,033 km a year in 2019, down from 18,213 km in 2000. As a rough rule, about 15,000 km a year is a normal starting point when you judge a used car’s odometer.
+
+### Is 200,000 km too much for a used car?
+
+Not automatically. A car with 200,000 km, full service records and a model with a good track record can be a better buy than a lower-km car that was neglected. Price it as a high-km car, get it inspected, and budget for the repairs that come with age and distance.
+
+### Is a low-km used car always better?
+
+No. Very low km for the car’s age can be genuine, but it is also what a rolled-back odometer looks like. Alberta’s odometer fraud guidance lists a reading under 20,000 km a year as unusually low. Check the recorded readings and the wear before you pay extra for low km.
+
+### How can I check that a used car’s km are real?
+
+Line up every recorded odometer reading with its date, from the Ontario UVIP, service invoices and a vehicle history report. The numbers should only go up, at a believable pace. Then compare the wear on the pedals, seats and steering wheel with the reading.
+
+## Sources
+
+- Energy Use in the Transportation Sector (key drivers for passenger energy use, 2000 and 2019) - Natural Resources Canada
+- Odometer fraud - alberta.ca
+- That low mileage listing deserves a second look - OMVIC
+- Used vehicle information package - ontario.ca
+- Motor Vehicle Safety Recalls Database - Transport Canada
+
+Last checked: December 2026.
+
+
+---
+
 URL: https://www.drivee.ca/blog/buy-used-car-dealer-vs-private-ontario.html
 Category: Buying
 
