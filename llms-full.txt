@@ -3819,6 +3819,145 @@ Rates and lot pricing in this article are based on publicly posted Toronto Parki
 
 ---
 
+URL: https://www.drivee.ca/blog/ontario-licence-plate-sticker-renewal.html
+Category: Penalties
+
+# Ontario licence plate sticker renewal: free, mostly automatic, and what still blocks it
+
+**Free doesn’t mean you can forget about it**
+
+There’s no sticker and no fee for most cars now, and the plate usually renews on its own. But if you owe a fine or a toll, or your insurance has lapsed, it **won’t renew**, and an expired plate is a $125 ticket.
+
+A lot of Ontario drivers haven’t thought about their plate sticker since the fees disappeared. Mostly that’s fine. But automatic renewal has conditions, and the people it skips are often the ones who don’t know they owe something. Here’s how it works in 2026.
+
+🎫
+
+### Is an old ticket holding up your plate?
+
+Upload a photo of the ticket. Drivee works out your deadline, what it costs if you wait, and whether it’s worth disputing before it ends up on your renewal.
+
+Check my ticket - free
+
+## What changed: no sticker, no fee
+
+On **March 13, 2022** Ontario eliminated licence plate renewal fees and the requirement to have a sticker for passenger vehicles, light-duty trucks, motorcycles and mopeds. Before that, a passenger car cost $120 a year in southern Ontario and $60 in Northern Ontario. Eligible owners also got refund cheques for renewal fees paid since March 2020.
+
+What didn’t go away is the renewal itself. The province was clear at the time: owners still had to renew every one or two years, at no cost, so the system could confirm the car is insured and collect unpaid 407 tolls and municipal fines. That’s the part people miss.
+
+So if you still have an old sticker on the plate, it doesn’t matter either way. Your plate’s status lives in the ministry’s database now, not on the sticker.
+
+## Automatic renewal and who gets it
+
+Since **July 1, 2024**, Ontario renews eligible plates automatically 90 days before they expire. According to ontario.ca, it covers:
+
+- passenger vehicles,
+- light commercial vehicles under 3,000 kg,
+- motorcycles,
+- mopeds.
+
+When it works, the plate is good for one year, police can see right away that it was renewed, you don’t get a sticker, you don’t pay anything and nobody contacts you. Quiet is good here.
+
+These plates **don’t** renew automatically, and still have to be renewed online or at ServiceOntario:
+
+- commercial and business vehicles,
+- motorhomes,
+- vehicles made before 1983,
+- buses and school buses,
+- snowmobiles.
+
+## What blocks your renewal
+
+For an eligible plate to renew on its own, ontario.ca says you need to:
+
+- **pay defaulted driver fines and fees**: unpaid moving violations like speeding or careless driving that went into default,
+- **pay outstanding vehicle fines, penalties or tolls**: parking, red light camera, automated speed enforcement, passing a stopped school bus or streetcar, and highway tolls such as 407 ETR,
+- **have valid vehicle insurance.**
+
+Old licensing debts count too, like a cheque to ServiceOntario that bounced.
+
+Parking is the one that catches people. In Toronto, an unpaid parking violation picks up fees and, around day 60, gets a plate denial enforcement fee and is referred to the Ministry of Transportation. After that you can only pay it at ServiceOntario. We walk through every step in what happens if you ignore a Toronto parking ticket. Camera tickets go the same way: see our guides to red light camera tickets and speed camera tickets.
+
+**What about emissions tests?**
+
+Not for regular cars. Under Ontario’s current DriveON program, emissions tests are for heavy-duty diesel commercial vehicles. An emissions test isn’t on the list of things that block a passenger car’s renewal.
+
+## How you’ll find out
+
+If your plate can’t renew automatically, ServiceOntario contacts you:
+
+- **Signed up for reminders** (text, email or phone): notices at 90, 45 and 10 days before expiry.
+- **Not signed up:** a letter in the mail 90 days before expiry.
+- **After it expires:** a final reminder 72 hours later.
+
+All of that goes to the address the ministry has for you, and you’re supposed to update it within 6 days of moving. Honestly, a stale address is how a lot of people end up finding out at a traffic stop instead of from a letter.
+
+You don’t have to wait for mail. Ontario has a free online check for your plate’s expiry date, for vehicles 3,000 kg or less. Takes a minute.
+
+## Renewing manually
+
+If you got a “can’t renew” notice, it’s three steps:
+
+1. **Clear the problem.** Pay the defaulted fines and fees, pay the outstanding vehicle fines, penalties or tolls, and make sure your insurance is valid. Vehicle fines and tolls are paid at a ServiceOntario centre.
+2. **Renew the plate yourself** online or at a ServiceOntario centre. Fixing the issue doesn’t trigger the renewal for you.
+3. **Check the new expiry date** online once it’s done.
+
+For passenger cars, light commercial vehicles, motorcycles and mopeds the validation fee is still $0 even when you renew by hand. You just pay whatever you owed.
+
+If you think a ticket blocking you is wrong, you can still dispute it in some cases, but the clock matters. Our Toronto parking dispute guide covers the deadlines.
+
+## Done with the plate?
+
+Sold the car and not putting the plate on another one? Or moved out of the province? Ontario wants the plate back, not just left to expire. Return both plates to any ServiceOntario centre. If you’ve already moved away, you can mail both plates, or a copy of the Out of Province Surrender form, to ServiceOntario in Kingston (the address is on ontario.ca).
+
+Both plates have to come back before the status changes to terminated. If one is missing, lost or stolen, there’s a replacement declaration form for that. Worth doing properly though, because a plate that’s still active in your name is still tied to you.
+
+## The ticket for an expired plate
+
+Driving without a currently validated permit is an offence under section 7 of the Highway Traffic Act, and since 2024 the Act spells out that an expired permit isn’t currently validated. The set fines:
+
+- **$125** for “drive motor vehicle, no currently validated permit,”
+- **$400** if it’s a commercial motor vehicle.
+
+Court costs and the victim fine surcharge get added on top. And since police can see right away whether a plate was renewed, an expired one isn’t hard to spot.
+
+Buying a car? The seller’s renewal problems aren’t yours, but yours will follow you to the ServiceOntario counter when you register it. Our used car checklist covers the rest of that visit.
+
+## Common questions
+
+### Do I still need to renew my licence plate sticker in Ontario?
+
+Stickers and renewal fees were eliminated for passenger vehicles, light-duty trucks, motorcycles and mopeds on March 13, 2022, but the plate still has to be renewed. Since July 1, 2024 most of those plates renew automatically, as long as you have valid insurance and no outstanding fines or tolls.
+
+### How do I know if my plate renewed automatically?
+
+If it renewed, Ontario won’t contact you. You can check your plate’s expiry date online on ontario.ca. If it can’t renew, you’ll get a letter 90 days before expiry, or digital reminders at 90, 45 and 10 days if you signed up for them.
+
+### Will an unpaid parking ticket stop my plate renewal?
+
+Yes. Outstanding vehicle fines and penalties, including parking, red light camera and automated speed enforcement penalties, plus 407 ETR tolls, block automatic renewal. In Toronto, an unpaid parking violation is referred to the Ministry of Transportation for plate denial around day 60.
+
+### What is the fine for driving with an expired plate in Ontario?
+
+Driving a motor vehicle with no currently validated permit has a set fine of $125 under the Highway Traffic Act, or $400 for a commercial motor vehicle. An expired permit does not count as currently validated.
+
+## Sources
+
+- Licence plate renewals - ontario.ca
+- Paying defaulted fines and vehicle fines, penalties or tolls - ontario.ca
+- Driver and vehicle fees - ontario.ca
+- Ontario eliminating licence plate renewal fees and stickers (2022) - news.ontario.ca
+- Ontario begins automatic licence plate renewals (2024) - news.ontario.ca
+- Return plates, refunds and credits - ontario.ca
+- Collection process for parking violations - toronto.ca
+- DriveON vehicle inspection program - ontario.ca
+- Highway Traffic Act, s. 7 - ontario.ca
+- Set fines, Highway Traffic Act (Schedule 43) - Ontario Court of Justice
+
+Last checked: December 2026.
+
+
+---
+
 URL: https://www.drivee.ca/blog/no-insurance-ticket-ontario.html
 Category: Penalties
 
