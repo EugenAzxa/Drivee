@@ -216,6 +216,130 @@ Yes. The three-hour maximum applies on public roads across Toronto without needi
 
 ---
 
+URL: https://www.drivee.ca/blog/used-ev-battery-health-check.html
+Category: Buying
+
+# How to check a used EV’s battery health before you buy
+
+**100% on the dash is not a health report**
+
+A fully charged battery doesn’t mean a healthy one. Even OMVIC, Ontario’s dealer regulator, reminded dealers of this in November 2026. What you want is a state-of-health number, a range test you ran yourself, and the warranty terms for that exact VIN.
+
+On a used gas car you worry about the engine. On a used EV the battery is the engine, the fuel tank and a big part of the car’s value, all in one sealed box under the floor. You can’t see inside it. But you can get real numbers on it before you pay, and that’s what this guide is about.
+
+## Charge vs health: know the difference
+
+These two get mixed up all the time, including by sellers.
+
+- **Charge** is how much energy is in the battery right now. That’s the percentage on the dash.
+- **Health**, usually called state of health or SoH, is how much energy the battery can hold today compared with when it was new.
+
+A battery at 80% health still shows 100% when it’s full. It just holds about 80% of the energy it did new, so you get roughly 80% of the range. That’s the number that matters, and it’s the one nobody puts in the ad.
+
+In Ontario, a dealer’s disclosure duty covers anything that could reasonably affect your decision to buy. OMVIC told dealers in November 2026 that this extends to EV battery condition, and that they should verify what they say about battery health, range and warranty before they say it. So at a dealer, ask for the battery information in writing.
+
+## Get a state-of-health reading
+
+How you get the number depends on the car:
+
+- **The car itself.** Some models show battery capacity or health in a menu or the owner’s app. Nissan’s LEAF, for example, has a battery capacity gauge made of bars.
+- **A dealer for that brand.** Ask whether they can run a battery health test on the VIN, and what it costs. Book it before you agree on a price.
+- **An EV-savvy shop.** On many models a shop with the right scan tool can read the battery data directly.
+- **The seller.** Owners who looked after their EV often have a recent battery report. Ask. A seller who won’t let anyone check the battery is telling you something.
+
+Whatever you get, it should be dated and show the VIN. A screenshot with no VIN could be from any car.
+
+## Do a range test that means something
+
+The range estimate on the dash is a guess based on recent driving and temperature. It moves a lot, so it can’t tell you much about health on its own. A short test drive with your own math is better:
+
+1. Ask the seller to have the car well charged when you arrive. Note the percentage.
+2. Drive a loop you know the length of, with some city and some highway. Thirty or forty kilometres is plenty.
+3. Note the percentage again. Divide the kilometres driven by the percentage used, then multiply by 100.
+
+That gives you a rough full-battery range for that day’s weather and driving. Compare it with the official range for that model and year. If it’s far below even after allowing for the season, push for a proper health reading.
+
+And watch for the weird stuff too: the percentage dropping in big jumps, warning lights, or the car limiting power.
+
+## Winter range in Canada
+
+If you’re testing in January, don’t panic at a low number. And if you’re testing in July, don’t get too excited.
+
+CAA tested 14 EVs in February 2025 at temperatures between -7 and -15°C. The cars drove **14% to 39% less** than their official range, depending on the model. CAA also points out that official Canadian range figures are year-round averages.
+
+A few things help a lot: a heat pump, which some EVs have and others don’t, and warming the cabin while the car is still plugged in. In CAA’s survey, 4 in 10 EV drivers said much slower charging in extreme cold was a problem. So if you need a certain range on the coldest day of the year, check the model’s winter results, not just the sticker number. Proper winter tires matter too, and our winter tire guide covers the rules province by province.
+
+## Read the battery warranty carefully
+
+Eight years or 160,000 km is a common battery warranty in Canada, but it isn’t universal. Two examples:
+
+- **Hyundai Canada** lists an 8-year/160,000 km Electric Vehicle System Warranty that includes the high-voltage battery.
+- **Nissan Canada** says the LEAF battery pack is covered against defects for 8 years or 160,000 km, and against capacity loss below nine bars on the gauge for the same period.
+
+Other brands use different terms, and some vary by model and trim. Questions to ask for the exact VIN:
+
+- **When did the clock start?** Usually when the car was first sold new, not when you buy it.
+- **Does it cover capacity loss**, or only defects? If capacity is covered, below what level?
+- **Does it transfer to you**, and is there anything that would void it?
+
+Time catches people out more than kilometres. OMVIC’s note to dealers cited a reported Ontario case: a 2018 Volkswagen e-Golf with about 133,000 km, well under its 160,000 km limit, got a battery repair estimate of roughly $10,800 just five months after the 8-year warranty ran out on time. Ouch.
+
+## Ask about charging history
+
+You won’t get a perfect record, but the answers are still useful:
+
+- Was it charged mostly at home on Level 2, or mostly at DC fast chargers?
+- Was it usually kept at 100%, or set to a lower daily limit?
+- Was it often run close to empty?
+- Where did it live? A car from a much hotter climate has had a different life.
+
+There’s no simple rule for how many fast charges is too many, and it varies a lot between models. Treat the story as context. The measured health number beats it every time.
+
+## Check for battery recalls
+
+Some EV recalls involve the battery itself, and they can be serious. Transport Canada recall 2021-449, for example, covered 2017-2019 Chevrolet Bolt EVs whose high-voltage battery could overheat when charged above 90%, a fire risk. GM’s fix was to replace defective battery modules, and until then owners were told to limit charging to about 90%, avoid running below about 113 km of range, and park outside after charging. Later Bolt recalls followed.
+
+Run the VIN through a recall check (Drivee’s free VIN check lists open recalls), then ask a dealer for that brand to confirm what’s been done on that VIN. Transport Canada itself notes that not every car in a model year is included in a given recall. If a battery or module was replaced under a recall, get the paperwork. It tells you how old the cells really are, which is useful.
+
+## Get the rest of the car inspected
+
+An EV still has brakes, suspension, tires, a body that can rust and a 12-volt system that can act up. It also has a charging port and cable that should work on the first try. Plug it in during the viewing if you can.
+
+And the history still matters. A full history report shows accident and damage records, odometer readings and brand status, our guide to reading a vehicle history report explains what to look for.
+
+## Common questions
+
+### Does a full charge mean an EV battery is healthy?
+
+No. Charge is how much energy is in the battery right now. Health is how much the battery can hold compared with when it was new. A worn battery still shows 100% when it is full, it just holds less energy at 100%. Ask for a state-of-health reading instead.
+
+### How much range does an EV lose in a Canadian winter?
+
+It depends on the model. In CAA’s winter test of 14 EVs at -7 to -15°C, the cars drove 14% to 39% less than their official range. Official Canadian range figures are year-round averages, so compare a winter range test against winter expectations.
+
+### How long is an EV battery warranty in Canada?
+
+It varies by brand and model. Eight years or 160,000 km is common: Hyundai Canada and Nissan Canada both use it, for example. The clock usually starts when the car was first sold new, and some warranties cover capacity loss while others only cover defects, so check the terms for the exact VIN.
+
+### Do I need to check recalls on a used EV?
+
+Yes. Some EV recalls involve the high-voltage battery itself. Transport Canada recall 2021-449, for example, covered 2017-2019 Chevrolet Bolt EVs whose batteries could overheat. Run the VIN through a recall check and ask a dealer for that brand to confirm the work was done.
+
+## Sources
+
+- EV battery condition: what dealers should know about disclosure - OMVIC
+- Mandatory disclosures - OMVIC
+- CAA road test of EV range and charging in winter conditions - CAA
+- New vehicle limited warranty, Hybrid and EV system coverage - Hyundai Canada
+- 2024 Nissan LEAF press kit, battery warranty - Nissan Canada
+- Transport Canada recall 2021-449, Chevrolet Bolt EV - Government of Canada
+- Motor Vehicle Safety Recalls Database - Transport Canada
+
+Last checked: December 2026.
+
+
+---
+
 URL: https://www.drivee.ca/blog/high-mileage-used-car-canada.html
 Category: Buying
 
