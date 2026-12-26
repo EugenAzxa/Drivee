@@ -3943,6 +3943,137 @@ Rates and lot pricing in this article are based on publicly posted Toronto Parki
 
 ---
 
+URL: https://www.drivee.ca/blog/licence-suspension-unpaid-fines-ontario.html
+Category: Penalties
+
+# Licence suspended for unpaid fines in Ontario: how it happens, and how to get it back
+
+**This suspension doesn’t run out**
+
+A demerit point suspension ends after a set number of days. A suspension for an unpaid fine lasts until the fine is paid, plus a **$281 reinstatement fee**. Driving in the meantime is a separate offence with a $1,000 minimum fine.
+
+Most people with a suspended licence for unpaid fines didn’t decide to ignore anything. A ticket got lost, the court notice went to an old address, and months later a letter from the Ministry of Transportation shows up. Here’s how that chain works, how to check where you stand, and what it takes to get driving again.
+
+🎫
+
+### Still have the ticket?
+
+If it’s not in default yet, you have options. Snap a photo and Drivee tells you if it’s worth fighting, how many days you have left, and who can take it for a free case review.
+
+Check my ticket - free
+
+## How an unpaid ticket becomes a suspension
+
+It happens in steps, under the Provincial Offences Act and the Highway Traffic Act.
+
+1. **You get a ticket.** You have 15 days to pay it, ask for a meeting with the prosecutor (early resolution) or ask for a trial.
+2. **You do nothing.** After 15 days you’re deemed not to dispute the charge, and the court can convict you without a hearing and impose the set fine.
+3. **Notice of Fine and Due Date.** The court sends this out. A fine is normally due 15 days after it’s imposed.
+4. **Default.** If any part of the fine is still unpaid 15 days or more after it’s due, it’s in default. For fines imposed since January 1, 2016 a $40 administrative fee is added.
+5. **Suspension.** The court can direct that your licence be suspended until the fine is paid, and the Registrar of Motor Vehicles then suspends it.
+
+Notice how many of those steps involve mail. If your address is out of date, you can go from ticket to suspension without opening a single envelope. Ontario requires you to update your address within 6 days of moving, and this is the reason why.
+
+## Which fines can suspend your licence
+
+The suspension power applies to fines for offences under the Highway Traffic Act and a list of other laws, including the Compulsory Automobile Insurance Act. In practice that means moving violations: speeding, careless driving, distracted driving, driving without insurance and so on.
+
+It doesn’t cover what ontario.ca calls vehicle fines: parking tickets, red light camera and speed camera penalties, and highway tolls. Those are tied to the plate, not the driver, so instead of a suspension they block your plate renewal. Different problem, different fix. Our guide on ignoring a Toronto parking ticket covers that side.
+
+## How to find out if you’re suspended
+
+- **The letter.** The Ministry of Transportation mails a Notice of Suspension. It has a suspension number you’ll need later.
+- **Free licence check.** ontario.ca has a free online check of whether a driver’s licence is valid.
+- **Your fines.** Ontario’s Provincial Offences Act online portal shows the status of tickets and fines (not parking tickets) and what you owe.
+- **Driver record.** A 3-year uncertified driver record costs $12 from ServiceOntario and shows your status, like licensed or suspended, plus your convictions.
+
+In Toronto, the City says it sends a courtesy notice before a licence suspension is enforced for a defaulted fine. Don’t count on seeing it if you’ve moved though.
+
+## Paying and getting reinstated
+
+Here’s the order ontario.ca lays out:
+
+1. **Pay the defaulted fines in full.** Online or at a ServiceOntario centre. Online you’ll need your licence number, your name, date of birth and postal code, licence class, and either the suspension number or the offence number from the Notice of Fine and Due Date.
+2. **Pay the $281 reinstatement fee.** Same place. It applies to suspensions other than medical ones.
+3. **Get your temporary licence.** If you’re eligible to drive, you can download and print a temporary licence at the end of the online payment, and a new card arrives in 4 to 6 weeks.
+
+One warning from ontario.ca: paying doesn’t guarantee you’re eligible to drive. If there’s another suspension on your record, like demerit points or an unpaid civil judgment, that has to be dealt with separately.
+
+And if the licence has been invalid for a long time, there’s more. Suspended for 1 to 3 years: an eye test. 3 to 10 years: an eye test, a knowledge test and both road tests. More than 10 years: you start over as a new driver.
+
+**Can’t pay it all at once?**
+
+Under the Provincial Offences Act you can apply at any time for an extension of time to pay a fine, by filing the form at the court office that handles it. The clerk can grant it if the request is in good faith. Ask before the fine goes into default if you can.
+
+## Collections, credit and wages
+
+A suspension is only one of the tools. The City of Toronto, which collects provincial offence fines for tickets handled in Toronto, lists these for defaulted fines:
+
+- sending the file to a private collection agency,
+- adding the fine to the property tax bill of real estate you own,
+- asking a court to garnish your wages or your bank account,
+- seizing and selling property,
+- a lower credit score.
+
+On credit, the Provincial Offences Act lets the Ministry of the Attorney General report a fine to a credit bureau once it’s been in default for at least 90 days. And the City is blunt about timing: there’s no time limit on collecting a provincial offence fine. A ticket from years ago is still owed.
+
+## Driving while suspended
+
+Don’t. Driving while your licence is suspended under Ontario law is an offence under section 53 of the Highway Traffic Act:
+
+- **first offence:** $1,000 to $5,000,
+- **subsequent offence within five years:** $2,000 to $5,000,
+- up to six months in jail is also possible, and a conviction adds another **six months** of suspension on top of the one you already have.
+
+Ontario passed amendments in 2026 that raise these fines, but they weren’t in force when we checked. Either way, you end up much worse off than the original ticket ever would have left you. Not worth it.
+
+## How this differs from a demerit suspension
+
+People mix the two up all the time, so here’s the short version.
+
+- **Demerit suspension:** based on points from convictions, which stay on your record for two years. A fully licensed driver who reaches 15 points is suspended for 30 days. A novice driver with 9 or more points gets 60 days. It ends when the time is up and you go through reinstatement.
+- **Unpaid fine suspension:** no points involved. It lasts until the fine and fees are paid. Could be a week, could be ten years.
+
+You can have both at once, and paying the fine doesn’t shorten the demerit suspension. Our guide to speeding tickets and demerit points explains how points add up, and the careless driving guide covers one of the bigger ones.
+
+The cheapest fix is always earlier in the chain. If you have a fresh ticket, scan it with Drivee and you’ll see your deadline and whether it’s worth fighting, before it ever gets near default.
+
+## Common questions
+
+### Can my licence be suspended for an unpaid ticket in Ontario?
+
+Yes. If a fine for a Highway Traffic Act offence, or another listed offence like driving without insurance, goes into default, the court can direct that your licence be suspended until the fine is paid. Unpaid parking tickets, camera tickets and 407 tolls don’t suspend your licence. They block your plate renewal instead.
+
+### How much does it cost to reinstate a suspended licence in Ontario?
+
+You pay the defaulted fine in full, including any default fee, plus a $281 reinstatement fee. You can pay both online or at a ServiceOntario centre. If your licence was invalid for more than a year, you may also have to take tests.
+
+### How do I know if my licence is suspended for unpaid fines?
+
+The Ministry of Transportation mails a Notice of Suspension to the address on your licence. You can also check your licence status for free on ontario.ca, look up provincial offence fines on the Ontario court portal, or order a driver record from ServiceOntario.
+
+### Do unpaid fines in Ontario ever expire?
+
+No. The City of Toronto says there is no time limit on collecting provincial offence fines. A suspension for an unpaid fine lasts until the fine is paid, unlike a demerit point suspension, which runs for a set period.
+
+## Sources
+
+- Paying defaulted fines and driver’s licence reinstatement - ontario.ca
+- Reinstate a suspended driver’s licence - ontario.ca
+- Driver and vehicle fees - ontario.ca
+- Get a driving record - ontario.ca
+- Check the status of traffic tickets and fines - ontario.ca
+- Understanding demerit points - ontario.ca
+- Provincial Offences Act, ss. 9, 66, 66.0.1, 69, 69.1 - ontario.ca
+- O. Reg. 679/92, Fee for late payment of fines - ontario.ca
+- Highway Traffic Act, ss. 46 and 53 - ontario.ca
+- Collection of unpaid Provincial Offences Act fines - toronto.ca
+
+Last checked: December 2026.
+
+
+---
+
 URL: https://www.drivee.ca/blog/ontario-licence-plate-sticker-renewal.html
 Category: Penalties
 
