@@ -216,6 +216,133 @@ Yes. The three-hour maximum applies on public roads across Toronto without needi
 
 ---
 
+URL: https://www.drivee.ca/blog/free-vin-check-usa.html
+Category: Buying
+
+# Free VIN check in the USA: NICB, NMVTIS, recalls and what they miss
+
+**Free checks find red flags, not a clean bill of health**
+
+NICB VINCheck, an NMVTIS title report and NHTSA’s recall lookup each answer one narrow question. None of them shows repaired accidents that never became a write-off, cash repairs, or the car’s condition today.
+
+Buying a car in the US, or eyeing one across the border from Toronto? The VIN is where every check starts. A few official tools will look it up for free or close to it: one for theft and write-offs, one for title brands, one for recalls. Here’s what each one actually checks, and the gaps that still need a paid report or a mechanic.
+
+## What does NICB VINCheck show?
+
+The National Insurance Crime Bureau is a non-profit backed by US insurers. Its VINCheck tool is free and only asks for the VIN. It looks for two things:
+
+- a theft that a participating insurer reported and that hasn’t been recovered,
+- a total loss or salvage record reported by a participating insurer.
+
+NICB says its participating member insurers cover more than 92% of the market. That’s good coverage, but it isn’t everyone. And you only get five searches per IP address in 24 hours, so save them for cars you’re actually serious about.
+
+Two things to keep in mind. A total loss isn’t automatically a salvage title. NICB itself points out that not every total loss becomes salvage, because that depends on the insurer’s policy and state law. And a theft hit isn’t proof on its own: NICB tells you to confirm with them or local police that the stolen report is still active before you do anything about it.
+
+**Tip:** honestly, the most useful hit here is a total-loss record on a car advertised as “clean title, never in an accident.” That’s a conversation the seller needs to have with you before you drive anywhere.
+
+## What is an NMVTIS check, and what does it show?
+
+NMVTIS is the National Motor Vehicle Title Information System, run under the U.S. Department of Justice. It pulls together state title records and reports from the industries the Anti-Car Theft Act covers. Auto recyclers, junk yards and salvage yards, for example, have to report the vehicles they take in every month.
+
+The report is short on purpose. According to the official NMVTIS site, it covers:
+
+- current and previous title data, including the title issue date,
+- title brands, such as junk, salvage and flood,
+- the latest odometer reading on record,
+- any salvage or total-loss determination by an insurer,
+- any sale to an auto recycler, junk yard or salvage yard,
+- theft history, in some cases.
+
+You don’t order it from the government. You buy it from one of the approved providers listed on vehiclehistory.bja.ojp.gov, and each one sets its own price. The official FAQ said fees ran from $8 to $12.99 per report as of May 2020, so expect a small fee, not a full history report price. One catch from that same list: consumers can’t get NMVTIS reports from CARFAX, DMVDesk or Experian.
+
+The limits are spelled out on the official site too. Not every state reports everything, brand rules differ from state to state, and NMVTIS doesn’t hold everything a state keeps in its title record. So “no junk or salvage history” can be wrong if the data was never reported. It has no repair history either.
+
+## How do you check recalls on a US car?
+
+NHTSA, the US federal road safety agency, has a free lookup at nhtsa.gov/recalls. Type in the VIN and it lists any safety recall that hasn’t been repaired on that vehicle.
+
+Per NHTSA, the VIN search covers unrepaired safety recalls from the past 15 calendar years by the major automakers, motorcycle makers included. It doesn’t show recalls that were already fixed, non-safety campaigns or customer service programs, recalls by small manufacturers, or very new recalls where the VINs haven’t been loaded yet.
+
+Under federal law the manufacturer has to fix a safety defect without charge. That duty doesn’t apply if the first buyer bought the car more than 15 calendar years before the recall notice. And the ban on selling cars with open recalls covers new cars, not used ones, so a used car lot can legally sell you one with a recall that’s still open. Check it yourself.
+
+## Can you check a title with the state DMV?
+
+Each state titles cars its own way, so the title is a primary document. Ask to see the actual paper title, not a photo of it, and look for:
+
+- brand words printed on it, like salvage, rebuilt or flood (the wording varies by state),
+- a lienholder named on the title,
+- the seller’s name, matching the ID they show you.
+
+Some states run their own free online lookup. Florida’s highway safety department, for example, has a Motor Vehicle Information Check that looks up a Florida title by VIN or title number and shows brands. Others sell a title record through the DMV. Ask the motor vehicle agency in the state where the car is titled. If a lender shows up, our guide to checking a car for a lien covers how to deal with it before you pay.
+
+## What do free US VIN checks miss?
+
+Quite a lot, to be fair. Free and low-cost checks are built around theft, write-offs and title brands. They won’t show:
+
+- **Accidents that were repaired.** If no insurer totalled the car, NICB and NMVTIS have nothing to say about it.
+- **Cash repairs.** No claim, no record anywhere.
+- **An odometer trail.** NMVTIS gives the latest reading, not a reading every year. Our odometer rollback guide explains why the trail matters.
+- **Records from Canada.** NMVTIS is a US system built from US states, insurers and salvage yards. A car that lived in Ontario has provincial records it won’t include.
+- **Condition.** Rust, leaks, a tired transmission. Only someone looking at the car finds those.
+
+Flood cars are the classic trap. A brand from one state can go missing when the car is retitled in another, and our guide to spotting a flood-damaged car shows what to look for in person.
+
+## Buying a US car to bring back to Canada?
+
+This is where the free US checks really earn their keep, because Canada adds its own requirements on top of the US paperwork.
+
+- **Recalls.** Transport Canada says its recall database only covers vehicles built for the Canadian market. For a US car, use NHTSA or the manufacturer’s US lookup. You also need proof that there are no outstanding recalls, sent to the Registrar of Imported Vehicles (RIV), and Transport Canada is clear that you can’t import the car without a recall clearance.
+- **Salvage history.** Transport Canada warns that a salvage title may severely limit your ability to license and insure the car here. Salvage vehicles with flood damage aren’t eligible under its salvage vehicle program, and some manufacturers won’t issue a recall clearance for a car that was declared salvage. Run NICB and NMVTIS before you send a deposit, not after.
+- **Liens.** A lender on the title means extra paperwork at US Customs.
+
+Our step-by-step guide to importing a car from the US to Canada covers the 72-hour export rule, the border and the RIV inspection. Read it before you commit, it’s a lot easier to walk away from a US car while it’s still in the US.
+
+## A sensible order to do it in
+
+1. **Decode the VIN from the ad** with a free VIN check. If the year, engine or trim doesn’t match the listing, you’re done.
+2. **Run NICB VINCheck.** Free, and it takes a minute.
+3. **Check recalls** on NHTSA or the manufacturer’s site.
+4. **Buy an NMVTIS report** for title brands and the latest odometer reading.
+5. **See the paper title** and the seller’s ID in person.
+6. **Get a full history report** on the one car you’re serious about.
+7. **Have a mechanic inspect it** before any money changes hands.
+
+Not every car needs all seven. But the cheap steps come first for a reason: they knock out the bad cars before you spend real money on the good ones.
+
+## Common questions
+
+### Is there a truly free VIN check in the USA?
+
+Yes. NICB VINCheck is free and flags theft and total-loss records reported by participating insurers, and NHTSA’s recall lookup is free. An NMVTIS title report costs a small fee from an approved provider. None of them shows repaired accidents or repair history.
+
+### What is the difference between NMVTIS and NICB VINCheck?
+
+NICB VINCheck looks for unrecovered theft and total-loss or salvage records from participating insurers. An NMVTIS report covers title and brand history from state records, the latest odometer reading, insurer salvage or total-loss determinations, and sales to junk or salvage yards.
+
+### Does an NMVTIS report show accidents?
+
+Not as such. It shows brands like salvage or flood and insurer total-loss determinations, but not accidents that were repaired without a write-off, and it contains no repair history.
+
+### Can I use US VIN checks on a car I want to import to Canada?
+
+Yes, and you should. Transport Canada’s recall database only covers vehicles built for the Canadian market, so use NHTSA or the manufacturer’s US lookup for recalls, and check NICB and NMVTIS for theft, write-offs and brands before you pay.
+
+## Sources
+
+- NMVTIS for consumers - U.S. Department of Justice
+- NMVTIS approved data providers - U.S. Department of Justice
+- NMVTIS frequently asked questions - U.S. Department of Justice
+- NMVTIS reporting entities - U.S. Department of Justice
+- VINCheck - National Insurance Crime Bureau
+- Check for recalls - NHTSA
+- 49 U.S.C. 30120, remedy without charge - Cornell LII
+- Importing vehicles purchased in the United States, FAQ - Transport Canada
+
+Last checked: December 2026.
+
+
+---
+
 URL: https://www.drivee.ca/blog/used-ev-battery-health-check.html
 Category: Buying
 
