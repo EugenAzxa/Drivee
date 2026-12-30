@@ -216,6 +216,116 @@ Yes. The three-hour maximum applies on public roads across Toronto without needi
 
 ---
 
+URL: https://www.drivee.ca/blog/vin-cloning-scam.html
+Category: Buying
+
+# VIN cloning: how to spot a cloned car before you buy (Canada and US)
+
+**A clean report can describe a different car**
+
+A cloned car carries a real VIN copied from a legally registered twin. Every check you run on that number comes back clean, because it’s checking the twin. You catch a clone by comparing the car itself with its VIN, not by running the number alone.
+
+VIN cloning is identity theft for cars. A stolen car gets the VIN of a similar, legal one, plus plates and paperwork to match, and then it’s sold to someone who did everything “right” and ran the VIN. The GTA has been dealing with this for years. Here’s how cloning works, where it slips up, and what to look at on the car itself.
+
+## How does VIN cloning work?
+
+A stolen car can’t be registered or sold under its own VIN. So thieves borrow one. They pick a “donor” VIN from a similar car, ideally the same make, model, year and colour. The donor can be a car that’s still on the road somewhere else, or one that was written off, scrapped or shipped overseas.
+
+Then they make a fake windshield plate and door label with the donor’s number, and pair them with forged or fraudulently obtained registration. From the outside, the stolen car now looks like a legitimate one with a clean history. Because, on paper, it is one.
+
+People use “cloning” and “re-VINning” loosely. Strictly, cloning copies a real VIN, while a re-VIN can also use a number that was simply made up. Transport Canada describes re-VINning as using fraudulent vehicle registrations to resell stolen vehicles. Either way you end up with a car whose number belongs to something else.
+
+## Why should Ontario buyers care?
+
+Ontario has been at the centre of Canada’s auto theft problem, and not every stolen car leaves the country. Public Safety Canada’s auto theft action plan says the CBSA intercepted 2,277 stolen vehicles in 2024 and 1,590 in 2025. The ones that stay here need a new identity to be sold, and that’s where cloning comes in.
+
+Ontario responded. Since January 1, 2026, the Highway Traffic Act has a provincial offence for knowingly providing a false VIN in a vehicle transaction. Penalties include fines of up to $100,000, up to six months in jail, and a driver’s licence or vehicle permit suspension of up to a year. Altering, removing or obliterating a VIN without a lawful excuse is also a Criminal Code offence.
+
+But none of that helps much if you’re the buyer. If police later identify the car you bought as stolen, you can lose the car and still be out the money. Our guide to used car scams in Canada and the US covers the other tricks that often travel with a clone, like curbsiders and fake deposits.
+
+## Where does the VIN appear on a car?
+
+More places than most buyers check. A thief has to fake every one of them, and that’s hard to do well.
+
+- **The windshield plate.** The US VIN rule requires the VIN inside the passenger compartment, readable through the glass from outside next to the driver-side windshield pillar, in characters at least 4 mm tall.
+- **The door jamb label.** Under US rules the certification label goes on the driver’s door hinge pillar, the door-latch post or the edge of the door. It shows the VIN and the month and year of manufacture, and it has to be fixed so it can’t be removed without destroying or defacing it.
+- **Major body parts.** On many US-market passenger cars, the VIN is also marked on parts like the engine, transmission, hood, front fenders, doors, bumpers and quarter panels. It’s either on a label that destroys itself and leaves residue when peeled off, or inscribed into the part.
+- **The car’s computer.** On most modern cars a scan tool plugged into the diagnostic port can read the VIN stored in the engine computer. A mismatch there is a big red flag.
+- **The paperwork.** The ownership or title, the UVIP in Ontario, the insurance slip, and the VIN the seller texted you.
+
+Every copy has to match, character for character. One caveat: a body part replaced after a collision may not carry this car’s VIN, so a single odd panel isn’t proof of anything. A windshield plate that doesn’t match the door label is a different story.
+
+## What are the signs a VIN plate or label was swapped?
+
+- **The windshield plate** is scratched, bent, loose or glued, sits crooked, or is held by rivets that don’t look like factory ones. Look at the dash trim around it too. Pry marks there are a bad sign.
+- **The door label** is missing, peeling, crooked, painted over, or looks much newer than the paint around it. The font or layout looks different from the other labels on the car.
+- **The decode doesn’t fit.** The VIN says front-wheel drive and a four-cylinder, and you’re looking at an AWD badge and a V6. Or the VIN’s model year doesn’t fit the build date on the door label.
+- **The keys.** One key only, a key that looks aftermarket, or damage around the ignition or steering column, with a vague story about why.
+- **The colour.** Thieves try to match colour, but they don’t always manage it. Paint in the door jambs or under the hood that doesn’t match the outside deserves a question.
+
+Honestly, a good clone can fool a buyer standing in a driveway. That’s the case for a second set of eyes that works for you and knows where to look.
+
+## Does the check digit catch a cloned VIN?
+
+No, and this trips people up. The 9th character of a VIN is a check digit. Each of the other 16 characters is turned into a number, multiplied by a fixed weight for its position, and the total is divided by 11. The remainder, 0 to 9 or X for 10, is the check digit.
+
+That catches typos and lazy made-up numbers. A decoder like NHTSA’s vPIC, which our free VIN check uses, flags a VIN whose check digit doesn’t work out. But a cloned VIN is a real VIN. It passes. Every time.
+
+So a passing check digit means the number is well formed, nothing more. It’s still worth running, because some re-VIN jobs use invented numbers that fail. Just don’t treat a pass as a clean bill of health.
+
+## What paperwork and price red flags point to a clone?
+
+- **The price is well under market** for a popular model that thieves like.
+- **The seller isn’t the registered owner**, their ID doesn’t match the ownership, or the car was registered to them only recently.
+- **You’re meeting in a parking lot**, not at the address on the ownership.
+- **The paperwork comes as a printout or a photo.** In Ontario, don’t rely on a UVIP the seller prints. Order your own for $20 from ServiceOntario with the VIN.
+- **The history doesn’t fit the car.** A report that shows the car registered in another province while the seller says it’s been in Mississauga since new. A different colour on record. An odometer reading on file that’s higher than today’s.
+
+That last one matters. With a clone you’re looking at two cars’ stories mixed together, so a full history report that doesn’t match what the seller tells you is often the giveaway, even when it looks “clean.” Our Ontario buying checklist covers the rest of the paperwork for a private sale.
+
+## What should you do if you think it’s a clone?
+
+1. **Don’t pay anything**, not even a deposit.
+2. **Don’t confront the seller.** Just say you’ll pass. The car isn’t worth an argument with people who steal cars.
+3. **Write it all down**: the VIN in each location, photos, the ad, the seller’s phone number and where the car is.
+4. **Call police on the non-emergency line.** In Canada you can also report the fraud to the Canadian Anti-Fraud Centre. In the US, report to local police, and the NICB takes reports of suspected stolen or cloned vehicles.
+5. **Report the listing** to the platform so it comes down.
+
+Keep in mind that a police stolen-vehicle search on the VIN won’t help here. The donor car isn’t stolen, so its number comes back clear. That’s the whole point of cloning.
+
+## Common questions
+
+### What is VIN cloning?
+
+VIN cloning is when criminals give a stolen car the VIN of a similar, legally registered vehicle, using fake VIN plates and labels and forged or fraudulently obtained paperwork, so the stolen car can be registered and sold.
+
+### Will a VIN check or history report detect a cloned VIN?
+
+Usually not on its own. The cloned number belongs to a real car, so a stolen-vehicle search or history report describes that other car and often comes back clean. You catch a clone by comparing the VIN in every location on the car, and the car’s details, with the paperwork and the report.
+
+### Where should I look for the VIN on a used car?
+
+Check the plate at the base of the windshield on the driver’s side, the label on the driver’s door jamb, the ownership or title, and the insurance slip. On many cars the VIN is also marked on major body parts, and a scan tool can read it from the engine computer.
+
+### Is VIN fraud illegal in Ontario?
+
+Yes. Altering or removing a VIN without a lawful excuse is a Criminal Code offence, and since January 1, 2026 Ontario’s Highway Traffic Act has an offence for knowingly providing a false VIN in a vehicle transaction, with fines of up to $100,000.
+
+## Sources
+
+- National Action Plan on Combatting Auto Theft, status updates - Public Safety Canada
+- Criminal Code, section 353.1, tampering with a VIN - Justice Laws
+- 49 CFR 565.13, VIN location and characters - Cornell LII
+- 49 CFR 565.15, VIN content and check digit - Cornell LII
+- 49 CFR 567.4, certification label - Cornell LII
+- 49 CFR 541.5, parts marking with the VIN - Cornell LII
+- 49 CFR 541.3, which vehicles need parts marking - Cornell LII
+
+Last checked: December 2026.
+
+
+---
+
 URL: https://www.drivee.ca/blog/free-vin-check-usa.html
 Category: Buying
 

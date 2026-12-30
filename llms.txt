@@ -29,6 +29,7 @@ Key facts:
 
 ### Buying
 
+- [VIN cloning: how to spot a cloned car before you buy (Canada and US)](https://www.drivee.ca/blog/vin-cloning-scam.html): VIN cloning gives a stolen car a legal car’s identity. Where the VIN appears on a car, signs a plate or label was swapped, and red flags in Canada and the US.
 - [Free VIN check in the USA: NICB, NMVTIS, recalls and what they miss](https://www.drivee.ca/blog/free-vin-check-usa.html): How to run a free VIN check in the USA: NICB VINCheck for theft and write-offs, an NMVTIS title report, NHTSA recalls, state title records and what they miss.
 - [How to check a used EV’s battery health before you buy](https://www.drivee.ca/blog/used-ev-battery-health-check.html): How to check a used EV’s battery health in Canada: state of health, a real range test, battery warranty terms, winter range, charging history and recalls.
 - [How many km is too many for a used car in Canada?](https://www.drivee.ca/blog/high-mileage-used-car-canada.html): How many km is too many for a used car in Canada? Average km per year, why service history matters more, model weak points and how to check the km are real.
