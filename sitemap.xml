@@ -59,7 +59,7 @@
 
   <url>
     <loc>https://www.drivee.ca/blog/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1200,6 +1200,14 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://www.drivee.ca/assets/img/blog/careless-driving-ticket-ontario.webp</image:loc></image:image>
+  </url>
+
+  <url>
+    <loc>https://www.drivee.ca/blog/nyc-parking-ticket-pay-dispute.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://www.drivee.ca/assets/img/blog/nyc-parking-ticket-pay-dispute.webp</image:loc></image:image>
   </url>
 
   <url>
